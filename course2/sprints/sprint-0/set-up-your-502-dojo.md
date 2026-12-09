@@ -17,8 +17,18 @@ completion_requirement: must_view
 Use a separate, private space on a free AI account you are permitted to use. Your Dojo will help you challenge a plan and make small pieces of a solution. You supply the real observations and decide what to do. Keep email, calendar, Drive and other apps disconnected.
 
 ```video
-{"src":"assets/preferences.mp4","title":"Where to put your coaching note (55 seconds)","captions":"assets/preferences.vtt"}
+{"src":"assets/preferences.mp4","title":"Where to put your coaching note","captions":"assets/preferences.vtt"}
 ```
+
+## Video transcript
+
+Open a fresh private chat on a free AI account you’re allowed to use. You can call it CIS 502 Dojo. Leave email, calendars, and file connections off.
+
+Paste the coaching note from this page. Add a line that will help you think. Mine says, ask one question at a time. Before suggesting a solution, ask what I’ve actually seen.
+
+Add a short, anonymous version of your problem. Here’s mine. At shift change, unfinished requests sometimes lose their owner. What would you need to know before we choose a solution?
+
+A useful reply asks about the last handoff. If it jumps straight to building an app, steer it back. Save your note for the next chat. Keep the full exchange private.
 
 ## Place the note where you will use it
 

@@ -125,22 +125,29 @@
       }
       return out + run(text.slice(pos));
     });
+    const styledDoc = config.linkEvidence === true;
+    const section = styledDoc ? '<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="1080" w:bottom="1080" w:left="1080" w:right="1080"/></w:sectPr>' : '<w:sectPr/>';
     const documentXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body>' +
-      body + '<w:sectPr/></w:body></w:document>';
+      body + section + '</w:body></w:document>';
     const types = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
       '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
       '<Default Extension="xml" ContentType="application/xml"/>' +
       '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>' +
-      '</Types>';
+      (styledDoc ? '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>' : '') + '</Types>';
     const relationships = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
       '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>' +
       '</Relationships>';
     const files = [['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]];
-    if (urls.length) files.push(['word/_rels/document.xml.rels',
+    if (styledDoc) {
+      const head = (id,name,size,before,level) => '<w:style w:type="paragraph" w:styleId="' + id + '"><w:name w:val="' + name + '"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:keepNext/><w:keepLines/><w:spacing w:before="' + before + '" w:after="100"/>' + (level == null ? '' : '<w:outlineLvl w:val="' + level + '"/>') + '</w:pPr><w:rPr><w:b/><w:color w:val="17344A"/><w:sz w:val="' + size + '"/></w:rPr></w:style>';
+      files.push(['word/styles.xml', '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="22"/></w:rPr></w:rPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:pPr><w:spacing w:after="80" w:line="265" w:lineRule="auto"/></w:pPr></w:style>' + head('Title','Title',36,0,null) + head('Heading1','heading 1',28,220,0) + head('Heading2','heading 2',24,140,1) + '</w:styles>']);
+    }
+    if (urls.length || styledDoc) files.push(['word/_rels/document.xml.rels',
       '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      (styledDoc ? '<Relationship Id="styles" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>' : '') +
       urls.map((url,i) => '<Relationship Id="link' + (i + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="' + url.replace(/"/g,'&quot;') + '" TargetMode="External"/>').join('') + '</Relationships>']);
     return zip(files);
   }

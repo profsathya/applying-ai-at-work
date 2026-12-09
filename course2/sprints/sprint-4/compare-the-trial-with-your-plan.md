@@ -36,4 +36,4 @@ Record the date or occasion, the version, the observed outcome and the assumptio
 
 Ask the person who tried the solution, “Where did you pause, or do something different from what you usually do?” Capture a short, anonymous account of what they actually said or did. If you are the only user, describe your own behavior on an actual occasion. An instructor can challenge your interpretation. Only the person there can report what happened.
 
-Write [your revision update](artifact:cis502-revision-update) before the next course-team conversation. A short note now gives you something reliable to revisit in week 8.
+Open [your revision update](artifact:cis502-revision-update) before the next course-team conversation. Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep this dated version for your week 8 report.

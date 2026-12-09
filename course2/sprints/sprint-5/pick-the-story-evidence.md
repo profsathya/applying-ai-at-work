@@ -34,6 +34,6 @@ These captions illustrate a fictional project. Use evidence of your own solution
 
 ## Write the outline yourself
 
-Before you open your Dojo, jot down **the problem**, **what you built**, **where the evidence shows real use**, and **what the evidence supports**. Write the story from that outline or use it as speaking notes. The Dojo may ask what is unclear in the story. Check every factual claim against your notes and decide what to keep. Write the separate reflection yourself.
+Before you open your Dojo, jot down **the problem**, **what you built**, **where the evidence shows real use**, and **what the evidence supports**. Write the story from that outline or use it as speaking notes. The Dojo may ask what is unclear in the story. Check every factual claim against your notes and decide what to keep. Write the separate reflection yourself. Keep the captions and any instructor-accessible links beside your outline. You will enter them in the final walkthrough’s evidence table and submit them in the same DOCX as the story.
 
 If you would like a week-9 review before you submit, send your outline and one evidence caption to your instructor through Canvas Inbox. Ask to talk it through or request written comments so you have time to revise.

@@ -31,8 +31,22 @@ Build the story around one occasion when your solution was actually used. Show w
 {"src":"assets/record-story.mp4","title":"Record and submit a short evidence story","captions":"assets/record-story.vtt"}
 ```
 
-## Send both parts in one Canvas submission
+## Video transcript
 
-Open **The story and the reflection**. For a written story, use the story response field. For video, enter its filename in that field. Add two or three captions in the document so the instructor can match each piece to its evidence. Write the reflection in its own field.
+Open the story and reflection assignment. You can write the story, or record a short demonstration. For a recording, show one change in action. Here, the shift lead finds the open request and writes down the next owner.
 
-Download the Word document. You can insert evidence into the document before uploading, or upload the evidence files alongside it. In Canvas, choose **Start Assignment** or **New Attempt**, choose **File Upload**, add your document and any video or evidence files to the **same** submission, then select **Submit Assignment**. Reopen the submission details and check the filenames. If you send a video link instead of an attachment, check that your course instructor has viewing access without making the video public.
+Put the recording’s instructor-accessible link in your story and check its sharing permissions. Caption the evidence. Two of three shifts recorded an owner. One still needed a follow-up. That tells us more than saying the card worked.
+
+Write your own reflection first. Request feedback on your response. Look for a question you can answer from what you observed. You decide what to change.
+
+I’d add why I moved the card to the front of the binder. One lead had missed it behind the sign-in sheet. That was my decision, and this observation explains it.
+
+Check both parts, then download the Word document. Open it and make sure your story, reflection, captions, and evidence link are all there.
+
+In Canvas, start the assignment and choose the exported DOCX file. Select Submit Assignment and check for confirmation. Your video or screenshots belong inside the document, either embedded or linked.
+
+## Submit one DOCX
+
+Open [The story and the reflection](artifact:cis502-the-story-and-the-reflection). Write your story in the first field, or enter the full link to your recording and say where to look. Set sharing so the instructor can open it without making the recording public. Add two or three evidence captions to the table. Write the reflection yourself in its own field. Optional AI feedback can ask about what you observed or decided. You choose how to revise.
+
+Download the Word document and open it. Check the story, evidence and reflection. Add any redacted images beside their captions and save. In Canvas, use **Start Assignment** or **New Attempt**, select **File Upload**, and attach only this DOCX. Select **Submit Assignment** and check that the receipt shows the correct filename.

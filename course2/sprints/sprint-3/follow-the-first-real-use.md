@@ -39,4 +39,4 @@ The message count fell, but only one card was read in time. Two shifts give the 
 
 Move among building, trying and looking at the evidence as your project needs. Across Sprints 3 and 4, show a version in real use, an actual user reaction or solo observation, evidence about the riskiest assumption and a comparison with your original sign of success. If time is tight, complete a small cycle: build something usable, try it, then review what happened. Mark an untried fix as a next step. A failed attempt can give you the most useful evidence.
 
-Next, open **Here’s my first version**. Keep the original file, redacted image or photo and the dated note from this trial. In Sprint 4 you will use both to decide what deserves another try.
+Next, open [Here’s my first version](artifact:cis502-heres-my-first-version). Use the dated trial note and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.

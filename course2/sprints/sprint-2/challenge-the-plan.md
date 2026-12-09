@@ -26,3 +26,5 @@ A useful challenge gives you something to check before you spend hours making th
 In the fictional handoff, the Dojo suggests adding more instructions. A course reviewer asks where an incoming lead will look first. The designer sees that adding a paragraph might increase the writing burden without making the card easier to find. They choose to keep two fields and watch whether the incoming lead finds the card without prompting.
 
 For a quick test, put a sample card where you intend to use it. Ask a willing lead to find the next task without pointing to the card. If they miss it, change the location before investing in a batch of printed cards. If they find it, note the conditions and check again during a busy shift. A rehearsal gives you an early clue. Sprint 3 still asks for real use.
+
+Use [Draft solution design](artifact:cis502-draft-solution-design) to record the decision and the test behind it. In Sprint 3, open this same Word file before the first ordinary use so you can compare your prediction with what happened.

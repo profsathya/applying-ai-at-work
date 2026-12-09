@@ -17,8 +17,18 @@ completion_requirement: must_view
 Bring the problem you framed in CIS 501. By week 10 you will have tried a version in a real situation, yourself or with the people it is for, and can show what happened. If it fell short, you can show where it broke down and what you learned.
 
 ```video
-{"src":"assets/welcome.mp4","title":"From a problem to a trial (43 seconds)","captions":"assets/welcome.vtt"}
+{"src":"assets/welcome.mp4","title":"From a problem to a trial","captions":"assets/welcome.vtt"}
 ```
+
+## Video transcript
+
+Open your Integrated Problem Document, Stakeholder Map, and Readiness Report from CIS 501. Find one thing that was getting in somebody’s way, and the next step you thought you could take.
+
+Suppose an incoming shift lead has to ask who owns an unfinished request. Two fields on a card in the handoff binder might be enough. Does the next lead actually look there? That’s something you can try.
+
+Compare options first. Then challenge your plan, try one rough version, and watch what happens in ordinary use. A missed handoff tells you something worth reporting.
+
+By week ten, show the version, what happened in use, and the decision you made because of it. For now, open the Dojo setup page and arrange your kickoff. There’s nothing to submit in sprint zero.
 
 ## How small can a solution be?
 
@@ -33,5 +43,7 @@ In weeks 1–2, check your 501 direction and choose an option. In weeks 3–4, h
 Short **Own your progress** assignments prepare you for feedback. They are required, marked Complete/Incomplete and worth zero points. Each of the five sprints ends with one graded assignment, also marked Complete/Incomplete. Your instructor reviews evidence and explains what it shows or what needs attention. In the final sprint you submit the story and your own reflection together.
 
 You can revise after feedback. To pass the course, every sprint deliverable must meet its requirements. Keep track of your progress in Canvas Modules and return to an assignment to submit a revision.
+
+For each later hand-in, write inside the Canvas walkthrough, use **Get AI feedback** when you want a question about your draft, and revise in your own words. Download one Word document (.docx). Open it to check that your evidence is there, then upload that file in Canvas. You can put a screenshot or a private, instructor-accessible video link inside the document.
 
 Before week 1, set up a separate 502 Dojo, gather your 501 work and arrange your kickoff. **There is no Sprint 0 assignment.**
