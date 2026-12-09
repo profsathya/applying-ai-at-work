@@ -1,0 +1,9 @@
+# CIS 502 course progress
+
+## December 9, 2026 post-build record
+
+Built the unpublished [CTI CIS 502 course](https://cti-courses.instructure.com/courses/286). The six modules contain 13 teaching pages and nine assignments. Four required progress updates carry zero points. Each of the five graded submissions uses Complete/Incomplete and its own instructor rubric. The last collects both the story and the reflection. Sprint 0 collects nothing.
+
+The [course deployment](https://github.com/profsathya/applying-ai-at-work/actions/runs/48389355200) created the native Canvas items and hosted their HTML under `deanza/course2/`. The [home-page update](https://github.com/profsathya/applying-ai-at-work/actions/runs/48390954178) aligned the orientation card and mobile heading with the reference course. Native navigation was reordered so Modules follows Home. The protected state branch records the course-specific Canvas IDs. No CIS 501 content was deployed.
+
+The [authoring review](reports/authoring/20261209T195330Z-cis502-designing-solutions.md) includes the artifact inventory, source fingerprints and validation results. The [instructor source-to-course map](https://cti-courses.instructure.com/courses/286/pages/instructor-source-to-course-map) in Canvas connects source decisions to the actual items. It is deliberately unavailable to students. No publication of the course or enrollment of real users was part of this release.
