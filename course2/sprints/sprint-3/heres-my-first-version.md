@@ -11,7 +11,6 @@ publish: true
 learner_labels: true
 points: 50
 grading_type: pass_fail
-walkthrough_after: cis502-follow-the-first-real-use
 submission_type: file_upload
 completion_requirement: must_submit
 delivery_mode: guided_assignment
@@ -19,6 +18,7 @@ learning_goal: Use the first version and a real observation to judge a design de
   next.
 guided_assignment:
   version: '1.0'
+  standalone: true
   presentation: walkthrough
   purpose: Show your first version and what its first encounter with real use taught you.
   export_filename: cis502-first-version-notes.docx

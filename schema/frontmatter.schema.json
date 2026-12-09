@@ -151,6 +151,10 @@
         "standing_instruction": {
           "type": "string"
         },
+        "standalone": {
+          "type": "boolean",
+          "description": "A newly authored walkthrough can stand on its own without replacing or retiring another course item."
+        },
         "criteria_open": {
           "type": "boolean",
           "description": "Reading presentation only: show the per-task self-check lists expanded initially, so scored expectations are visible."

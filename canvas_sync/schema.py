@@ -309,7 +309,9 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
                           and not (task.get('kind') == 'table' and task.get('read_only') is True)]
         if writable_tasks and not config.get('feedback_endpoint') and not config.get('feedback_omission_reason'):
             errors.append(f'{label}: walkthrough response tasks require feedback_endpoint or feedback_omission_reason')
-        if not payload.get('walkthrough_after'):
+        if config.get('standalone') and payload.get('walkthrough_after'):
+            errors.append(f'{label}: standalone walkthrough cannot replace another artifact')
+        if not payload.get('walkthrough_after') and not config.get('standalone'):
             errors.append(f'{label}: walkthrough requires walkthrough_after source artifact ID')
         if payload.get('type') != 'assignment':
             errors.append(f'{label}: walkthrough requires type assignment')

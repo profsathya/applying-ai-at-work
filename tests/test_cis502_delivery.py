@@ -23,3 +23,10 @@ class CourseDeliveryTests(unittest.TestCase):
             self.assertEqual(len(items), 1)
             self.assertTrue(items[0]['url'].endswith('.txt'))
             self.assertEqual(items[0]['payload'], b'Requirements and tradeoffs')
+
+    def test_new_walkthrough_can_stand_alone_without_retiring_a_source(self):
+        from canvas_sync.schema import validate_guided_assignment
+        fm = {"type":"assignment","artifact_id":"new","submission_type":"file_upload","delivery_mode":"guided_assignment","guided_assignment":{"presentation":"walkthrough","standalone":True,"feedback_omission_reason":"Human review","export_filename":"result.docx","tasks":[]}}
+        self.assertFalse(any("walkthrough_after" in e for e in validate_guided_assignment("new", fm)))
+        fm["walkthrough_after"] = "source"
+        self.assertTrue(any("cannot replace" in e for e in validate_guided_assignment("new", fm)))

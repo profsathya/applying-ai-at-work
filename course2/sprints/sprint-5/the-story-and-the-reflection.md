@@ -14,9 +14,9 @@ completion_requirement: must_submit
 points: 50
 grading_type: pass_fail
 submission_type: file_upload
-walkthrough_after: cis502-share-your-story
 guided_assignment:
   version: '1.0'
+  standalone: true
   presentation: walkthrough
   feedback_omission_reason: The instructor reviews the portfolio evidence and the author’s independent reflection
     together in Canvas.

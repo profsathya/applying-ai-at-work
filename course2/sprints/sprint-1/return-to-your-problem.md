@@ -16,7 +16,7 @@ learner_labels: true
 
 # What still holds after the break?
 
-Open your final Integrated Problem Document, Stakeholder Map and Readiness Report from CIS 501. Start with the direction you named in the report. What might have changed since you wrote it? A condition you left open or a reason you felt unready can be your first check. If you did not take CIS 501, cannot find a file, or need a different project, complete the one-page starter from Sprint 0. Use its problem, people, requirements, gap and next check here. Both paths lead to the same options assignment.
+Open your final Integrated Problem Document, Stakeholder Map and Readiness Report from CIS 501. Start with the direction you named in the report. What might have changed since you wrote it? A condition you left open or a reason you felt unready can be your first check. If you did not take CIS 501, cannot find a file, or need a different project, complete the one-page starter on [Bring your 501 work to the kickoff](artifact:cis502-prepare-for-your-kickoff). Use its problem, people, requirements, gap and next check here. Both paths lead to the same options assignment.
 
 ## Follow through on your next step
 
