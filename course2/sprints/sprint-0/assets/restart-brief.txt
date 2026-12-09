@@ -1,0 +1,29 @@
+CIS 502 | One-page restart brief
+Use this if your 501 documents are missing, outdated or hard to find.
+Keep it on your own device. Rough notes are enough; mark gaps unknown.
+
+1. The problem now
+What happens, to whom, in what setting? What does it cost them?
+
+2. People and evidence
+Who experiences it? Who influences it or sets a limit? What did you
+see or hear directly? What are you inferring?
+
+3. Two to four requirements
+What must any solution do? Where did each requirement come from?
+
+4. One conflict
+Where do needs pull in different directions? Who would bear the cost?
+
+5. What has already been tried
+Which requirement did an existing approach meet? Which did it miss?
+
+6. My next check
+What was my readiness verdict? Choose a useful first move: read up,
+look at what exists, talk to someone, watch and measure, or try
+something small. What result could change my choice of solution?
+
+7. Bring to kickoff
+What is ready? What did I try? Where am I stuck? What do I want to ask?
+
+No submission. Carry this brief into Sprint 1.

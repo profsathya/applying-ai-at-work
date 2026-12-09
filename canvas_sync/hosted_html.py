@@ -380,6 +380,8 @@ def _canvas_item_url(manifest: dict, frontmatter: dict, entry: dict) -> str | No
     course_id = instance.get("course_id")
     if not base_url or not course_id:
         return None
+    if manifest.get("hosted_html", {}).get("link_native_module_items") and entry.get("canvas_module_item_id"):
+        return f"{base_url}/courses/{course_id}/modules/items/{entry['canvas_module_item_id']}"
     artifact_type = entry.get("canvas_type") or frontmatter["type"]
     canvas_id = entry.get("canvas_id")
     if artifact_type == "page" and entry.get("canvas_page_url"):
@@ -546,7 +548,7 @@ def render_artifact_document(
     mermaid_script = _mermaid_script() if has_mermaid else ""
     partner_footer = (
         f'<footer aria-label="Course partners">{partner_brand_row(CTI_LOGO_URL, DE_ANZA_LOGO_URL)}</footer>'
-        if course_key_value == "course1"
+        if course_key_value in {"course1", "course2"}
         else f'<footer><img src="{CTI_LOGO_URL}" alt="Computing Talent Initiative" onerror="this.style.display=\'none\'"></footer>'
     )
 
@@ -1702,7 +1704,19 @@ def _career_homepage_document(
         back = f'<a class="back-link" href="{html_lib.escape(back_href, quote=True)}" data-keep-context>&larr; Back to course home</a>'
     progress_endpoint_json = json.dumps(progress_endpoint or DEFAULT_PROGRESS_ENDPOINT)
     course_key_json = json.dumps(str(course_meta.get("course_key") or ""))
-    course1_branding = str(course_meta.get("course_key") or "") == "course1"
+    home_styles = """
+      .course-header h1 {font-size:26px;line-height:1.25;color:#17344a;}
+      .course-header .lead {font-size:16px;line-height:1.65;margin-top:8px;}
+      @media(max-width:680px) {
+        .page {padding:16px 12px 40px;}
+        .course-header {flex-direction:column-reverse;gap:12px;}
+        .course-header .brand-logo,.course-header .brand-logo.deanza-logo {height:24px;}
+        .page-footer {flex-wrap:wrap;}
+        .module-head {flex-wrap:wrap;}
+        .module-head .name {flex:1 1 140px;min-width:0;}
+      }
+    """ if course_meta.get("course_key") == "course2" else ""
+    course1_branding = str(course_meta.get("course_key") or "") in {"course1", "course2"}
     header_brand = (
         partner_brand_row(CTI_LOGO_URL, DE_ANZA_LOGO_URL, cti_fallback=True)
         if course1_branding
@@ -1799,6 +1813,7 @@ def _career_homepage_document(
   .page-footer .brand-logo{{height:20px;width:auto;opacity:.55;object-fit:contain;}}
   .page-footer .brand-logo.deanza-logo{{height:24px;}}
   .page-footer .footer-copy{{flex:1 1 220px;}}
+{home_styles}
 </style>
 </head>
 <body>

@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 def apply_course_styles(document: str, course_key: str) -> str:
-    if course_key != "course1":
+    if course_key not in {"course1", "course2"}:
         return document
     marker = '<style data-course-theme="applying-ai-at-work">'
     if marker in document:

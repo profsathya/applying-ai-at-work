@@ -21,7 +21,7 @@ def apply_native_canvas(document: str, manifest: dict) -> str:
     # Scheduled navigation is generated from this deployment's manifest/state.
     # Keep its native module/item destinations separate from completion tracking.
     scheduled = 'id="course-schedule"' in document
-    if not scheduled:
+    if not scheduled and not manifest.get('hosted_html', {}).get('link_native_module_items'):
         document = re.sub(r'\sdata-canvas-(?:href|target)="[^"]*"', '', document)
     document = re.sub(r'<span class="progress-check"[^>]*><span class="progress-box"></span><span class="progress-label">.*?</span></span>', '', document, flags=re.S)
     document = re.sub(r'\sdata-(?:progress-id|progress-state|canvas-module-item-id|completion-requirement)="[^"]*"', '', document)

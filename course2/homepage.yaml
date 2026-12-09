@@ -1,0 +1,104 @@
+course:
+  title: CIS 502 · Designing Solutions with AI
+  lead: Start with the problem you framed in CIS 501. By week 10, show what happened when you tried your solution,
+    including what fell short and why. Open a sprint below to return to your work.
+  footer: Computing Talent Initiative · De Anza College · Designing Solutions with AI
+modules:
+- sprint: 0
+  title: Sprint 0 · Get set up
+  tag: Before week 1
+  open: true
+  goal: Set up your private 502 Dojo and decide what to bring to the kickoff.
+  prereq: Before week 1. Nothing to submit.
+  groups:
+  - label: Work through these in order
+    items:
+    - slug: welcome-to-cis-502
+      meta: Teaching page
+    - slug: set-up-your-502-dojo
+      meta: Teaching page
+    - slug: prepare-for-your-kickoff
+      meta: Teaching page
+- sprint: 1
+  title: Sprint 1 · Choose a direction
+  tag: Weeks 1–2
+  open: false
+  goal: Check your 501 direction against current evidence and choose a solution you have the resources to try.
+  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report.
+  groups:
+  - label: Work through these in order
+    items:
+    - slug: return-to-your-problem
+      meta: Teaching page
+    - slug: where-im-starting
+      meta: Required check-in · Zero points
+    - slug: compare-ways-to-close-the-gap
+      meta: Teaching page
+    - slug: options-and-direction
+      meta: Graded submission · Complete/Incomplete
+- sprint: 2
+  title: Sprint 2 · Plan and challenge the first version
+  tag: Weeks 3–4
+  open: false
+  goal: Turn the chosen direction into a first design and test its riskiest assumption before you invest.
+  prereq: Bring the option you chose and the requirement it should meet.
+  groups:
+  - label: Work through these in order
+    items:
+    - slug: plan-a-version-you-can-try
+      meta: Teaching page
+    - slug: first-draft-of-the-plan
+      meta: Required check-in · Zero points
+    - slug: challenge-the-plan
+      meta: Teaching page
+    - slug: draft-solution-design
+      meta: Graded submission · Complete/Incomplete
+- sprint: 3
+  title: Sprint 3 · Try the first version
+  tag: Weeks 5–6
+  open: false
+  goal: Put a first version into real use and show what you observed.
+  prereq: Bring your challenged design, early test and two signals.
+  groups:
+  - label: Work through these in order
+    items:
+    - slug: get-ready-for-the-first-trial
+      meta: Teaching page
+    - slug: own-your-progress-first-trial-update
+      meta: Required check-in · Zero points
+    - slug: follow-the-first-real-use
+      meta: Teaching page
+    - slug: heres-my-first-version
+      meta: Graded submission · Complete/Incomplete
+- sprint: 4
+  title: Sprint 4 · Change the solution using evidence
+  tag: Weeks 7–8
+  open: false
+  goal: Use the same outcome and assumption measures to decide what to change or keep.
+  prereq: Keep using the version you showed in Sprint 3 and bring your dated updates.
+  groups:
+  - label: Work through these in order
+    items:
+    - slug: compare-the-trial-with-your-plan
+      meta: Teaching page
+    - slug: revision-update
+      meta: Required check-in · Zero points
+    - slug: choose-the-next-change
+      meta: Teaching page
+    - slug: what-i-changed-and-why
+      meta: Graded submission · Complete/Incomplete
+- sprint: 5
+  title: Sprint 5 · Tell the story and reflect
+  tag: Weeks 9–10
+  open: false
+  goal: Show your actual solution, the evidence from use and the judgment you contributed.
+  prereq: Reuse your design, first version, trial evidence and change report.
+  groups:
+  - label: Work through these in order
+    items:
+    - slug: pick-the-story-evidence
+      meta: Teaching page
+    - slug: share-your-story
+      meta: Teaching page
+    - slug: the-story-and-the-reflection
+      meta: Graded submission · Complete/Incomplete

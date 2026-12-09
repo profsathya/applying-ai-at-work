@@ -1,0 +1,37 @@
+---
+type: page
+title: Set up your 502 Dojo
+slug: set-up-your-502-dojo
+artifact_id: cis502-set-up-your-502-dojo
+sprint: 0
+module: Sprint 0 · Get set up
+position: 3
+publish: true
+learner_labels: true
+page_presentation: reading
+completion_requirement: must_view
+---
+
+# Set up your 502 Dojo
+
+Use a separate, private space on a free AI account you are permitted to use. Your Dojo will help you challenge a plan and make small pieces of a solution. You supply the real observations and decide what to do. Keep email, calendar, Drive and other apps disconnected.
+
+```video
+{"src":"assets/preferences.mp4","title":"Where to put your coaching note (55 seconds)","captions":"assets/preferences.vtt"}
+```
+
+## Place the note where you will use it
+
+On any platform, including Gemini, open a fresh chat. Name it **CIS 502 Dojo** if naming is available. Paste the note below as the first message and keep a local copy for future chats. If you already use a project, you can save it in ChatGPT under **Project settings → Instructions** or in Claude under **Set project instructions**. A plain chat works throughout the course.
+
+> Coach me through designing a small solution to my CIS 501 problem. Ask for my thinking first. Help me compare options, challenge assumptions, break a build into small steps and check what the evidence supports. Ask what I observed before interpreting a trial. Leave the decision to me. Never invent a source, a result, or a stakeholder reaction.
+
+Add a line in your own words about **how you like to work**. For instance, “I do better with one question at a time. When you see a weak spot, ask me about it before suggesting a fix.” Paste a short anonymized summary of your problem and a requirement from 501. Keep identifying details, employer documents and other people's messages outside the chat. You can keep your original files on your own device.
+
+## Try it once
+
+Ask, “What would you need to know before we choose a solution?” Check whether it asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted.
+
+During each sprint, keep a dated private note with a short, safe excerpt from an AI exchange, what you used it for, and what you changed or decided yourself. A line or two is enough to find the decision again. Bring a redacted example to a check-in when useful. Keep full conversations private.
+
+Use **Next** to gather your 501 work and arrange the week-1 kickoff.

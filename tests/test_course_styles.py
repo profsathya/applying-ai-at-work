@@ -16,7 +16,8 @@ class CourseStyleTests(unittest.TestCase):
         themed = apply_course_styles(original, 'course1')
         self.assertEqual(re.sub(r'<style data-course-theme="applying-ai-at-work">.*?</style>\n', '', themed, flags=re.S), original)
         self.assertEqual(apply_course_styles(themed, 'course1'), themed)
-        self.assertEqual(apply_course_styles(original, 'course2'), original)
+        self.assertEqual(apply_course_styles(original, 'course2'), themed)
+        self.assertEqual(apply_course_styles(original, 'course3'), original)
 
     def test_regular_ai_and_index_delivery_preserve_non_style_bytes(self):
         with tempfile.TemporaryDirectory() as tmp:

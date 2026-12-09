@@ -1,0 +1,42 @@
+---
+type: page
+title: Follow the first real use
+slug: follow-the-first-real-use
+artifact_id: cis502-follow-the-first-real-use
+sprint: 3
+week: 5
+module: Sprint 3 · Try the first version
+position: 4
+publish: true
+learner_labels: true
+submission_type: none
+completion_requirement: must_view
+page_presentation: reading
+learning_goal: Read a first trial for evidence about both the intended outcome and the assumption behind it.
+---
+
+# Follow the first real use
+
+Put the version where the next real task happens. Invite the person who would normally do the task to use it. With their agreement, watch for one action you named in Sprint 2. Afterwards, ask, “Where did you pause?” Record what they actually did or said in your own notes. If you are the only intended user, try it in your own routine and record your own observation. Label who supplied each piece of evidence.
+
+## Keep two observations apart
+
+The volunteer team’s goal is fewer follow-up messages about ownership. Their riskiest assumption is that an incoming lead will find the card before they ask for help. Those are different questions. Here is their fictional first trial.
+
+| What they watched | What they saw |
+| --- | --- |
+| Follow-up messages over two comparable shifts | Six before the change and four in the first trial. That is three per shift before and two per shift during the trial. |
+| Was the card read before the first follow-up? | One of the two cards was read in time. A lead said the other card was buried in the binder. |
+
+The message count fell, but only one card was read in time. Two shifts give the team a reason to try a new location and keep counting. They still cannot tell how much of the change came from the card.
+
+## Choose the next move
+
+- **If the version is too big to try**, cut it down to one interaction and define what using it once will look like.
+- **If no one has used it**, schedule the next safe opportunity, or try your own genuine use if you are an intended user. A rehearsal or instructor’s opinion can inform the design. Label it accurately and keep seeking a real trial.
+- **If the result surprises you**, check how you counted. Ask the person what happened, change one thing you can explain and try again when possible.
+- **If the design seems to work**, keep the current version long enough to see whether the observation repeats. Record why you kept it.
+
+Move among building, trying and looking at the evidence as your project needs. Across Sprints 3 and 4, show a version in real use, an actual user reaction or solo observation, evidence about the riskiest assumption and a comparison with your original sign of success. If time is tight, complete a small cycle: build something usable, try it, then review what happened. Mark an untried fix as a next step. A failed attempt can give you the most useful evidence.
+
+Next, open **Here’s my first version**. Keep the original file, redacted image or photo and the dated note from this trial. In Sprint 4 you will use both to decide what deserves another try.

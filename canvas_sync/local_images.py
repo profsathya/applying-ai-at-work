@@ -14,6 +14,11 @@ class _Images(HTMLParser):
         self.tags = {}
 
     def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            href = dict(attrs).get('href', '')
+            if href.startswith('assets/') and href.lower().endswith('.txt') and href not in self.sources:
+                self.sources.append(href)
+                self.tags[href] = 'download'
         if tag in ('img', 'source', 'track'):
             source = dict(attrs).get('src', '')
             if source and source not in self.sources:
@@ -38,7 +43,7 @@ def local_image_assets(md_path: Path, rendered: str) -> list[dict]:
         path = (md_path.parent / unquote(url.path)).resolve()
         if not path.is_relative_to(root):
             raise ValueError(f'{md_path}: local image must be inside adjacent assets/: {source}')
-        formats = {'img': ('.png', '.jpg', '.jpeg', '.webp', '.gif'), 'source': ('.mp4',), 'track': ('.vtt',)}
+        formats = {'img': ('.png', '.jpg', '.jpeg', '.webp', '.gif'), 'source': ('.mp4',), 'track': ('.vtt',), 'download': ('.txt',)}
         if path.suffix.lower() not in formats[parser.tags[source]]:
             raise ValueError(f'{md_path}: unsupported local media format: {source}')
         if not path.is_file():

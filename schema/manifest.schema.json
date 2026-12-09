@@ -48,6 +48,10 @@
           "type": "boolean",
           "description": "Set false to remove generated assignment copy controls, retaining downloads and transcript prompt copying."
         },
+        "link_native_module_items": {
+          "type": "boolean",
+          "description": "Open items in this deployment’s native Canvas module context."
+        },
         "native_canvas_navigation": {
           "type": "boolean",
           "description": "Use native Canvas completion/submission controls without hosted Canvas-ID shortcuts or personalized progress."
