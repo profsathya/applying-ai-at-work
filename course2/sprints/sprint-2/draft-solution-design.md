@@ -13,50 +13,87 @@ delivery_mode: guided_assignment
 completion_requirement: must_submit
 points: 50
 grading_type: pass_fail
-submission_type: text_entry
+submission_type: file_upload
 guided_assignment:
-  version: '1.0'
-  presentation: reading
-  purpose: Show how challenge and early evidence shaped the first version.
-  builds_on: Bring your rough plan, AI and human feedback, and your quick-test notes.
-  standing_instruction: Submit the revised design in Canvas Text Entry. Keep a copy for your first real trial.
+  version: '1.1'
+  standalone: true
+  presentation: walkthrough
+  purpose: Use a challenge and a rough test to decide which first version to put into real use.
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_protocol: walkthrough-v1
+  export_filename: cis502-draft-solution-design.docx
   tasks:
-  - id: use
+  - id: version
     kind: response
-    instruction_section: The version you will put to work
-    prompt: How will the first version work in one real situation?
+    prompt: Describe the version you will try
+    instruction_section: One version in use
     criteria:
-    - The steps, resources, stakeholders, limits and costs make the version feasible.
-    - The way you will judge the outcome connects to a real stakeholder need.
-  - id: challenges
+    - Connect each key step to the person and requirement it serves. Name a limit and the tradeoff you accepted.
+  - id: challenge
     kind: response
-    instruction_section: The challenge and your decision
-    prompt: What did AI and your course-team reviewer challenge? What did you decide?
+    prompt: Explain one decision after two challenges
+    instruction_section: One design decision
     criteria:
-    - Both sources are distinguishable, and an actual design decision has a reason.
+    - Distinguish the AI question, the human challenge and your own reason for changing or retaining a choice.
   - id: tests
-    kind: response
-    instruction_section: The checks that go forward
-    prompt: Which assumptions matter most, what did your riskiest test show, and what will you check next?
+    kind: table
+    prompt: Plan several checks and interpret one rough test
+    instruction_section: The rough test
+    columns:
+    - id: field
+      label: Decision
+      width: 34
+    - id: answer
+      label: Your evidence or plan
+      width: 66
+    rows:
+    - id: assumptions
+      label: Three to five assumptions, each paired with a quick check
+      cells:
+      - text: Three to five assumptions, each paired with a quick check
+      - text: ''
+        response: true
+    - id: tested
+      label: Riskiest assumption, rough version tried and what actually happened
+      cells:
+      - text: Riskiest assumption, rough version tried and what actually happened
+      - text: ''
+        response: true
+    - id: signals
+      label: Outcome, comparison and separate assumption signal for the first real use
+      cells:
+      - text: Outcome, comparison and separate assumption signal for the first real use
+      - text: ''
+        response: true
     criteria:
-    - Top assumptions have specific checks. The highest risk has evidence or a clearly identified limit, a distinct
-      signal, and a next check.
+    - Separate tests you planned from the one you tried. State what the test supports, what remains unknown and the
+      signs to watch in real use.
+  final_check:
+  - Show one feasible version and a tradeoff.
+  - Show what AI and a human challenged and what you decided.
+  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals into Sprint 3.
+allowed_extensions:
+- docx
 ---
 
 # Draft solution design
 
-Submit the version of the plan you are actually going to try. Start from your rough draft so the instructor can see the change your checks prompted.
+Open your **First draft of the plan**, the short notes from your Dojo and instructor challenge, and the result of your rough test. You are choosing what to put into real use in Sprint 3. Include a disappointing result if that is what you observed.
 
-## The version you will put to work
+## One version in use
 
-Describe the smallest version you can make in a few hours. Walk through one use, naming the people, steps, resources and start time. Point to the stakeholder requirements your design meets. Who gains, who carries a cost, and why is that tradeoff worth trying? Say how you will measure the result and what you can compare it with.
+Walk through one ordinary use of the version you can make in hours. Who acts first? What does the next person need? Name how you could start, a resource or limit, who benefits and who pays a cost. Identify the requirement that matters most.
 
-## The challenge and your decision
+## One design decision
 
-Name a weak spot your Dojo raised and a question your course-team reviewer raised. Explain what you changed or kept and why. Record a short, redacted example of AI input and distinguish it from your decision. For instance, a reviewer asking where the lead looks might change the card's placement while the two-field format stays.
+Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. A brief, anonymized paraphrase is enough.
 
-## The checks that go forward
+**Worked example.** The Dojo suggested adding an instructions field. The instructor asked where the incoming lead looks first. The designer kept the card to two fields because outgoing leads have little time, and tested whether anyone could find it. A question about visibility changed the test, even though the card stayed the same.
 
-List your three to five highest-risk assumptions with a quick test for each. Mark the riskiest. Describe your reversible test of that one, what you observed, whether it held up and the evidence you still need. State the signal you will track separately from the overall outcome in Sprint 3. If a check remains open, say when you will do it.
+## The rough test
 
-Copy the three responses into Canvas Text Entry and select **Submit Assignment**. Keep this plan and your test notes. Your instructor reviews your work for Complete/Incomplete and gives specific feedback. They look for a workable design, a reasoned response to both challenges, and testable assumptions connected to observable evidence.
+Pair each of your top three to five assumptions with a quick way to check it. Explain why one poses the greatest risk. Describe the rough version you tried, what someone actually did, and how that evidence affected the version you will take into real use. Mark each remaining check as planned or tried.
+
+For example, a lead who finds a card **after a prompt** shows that its words may be clear, while discovery remains uncertain. On the next shift, record whether the lead finds it unprompted. Count follow-up questions separately. If a rough test has yet to happen, leave the result open, run a small safe check, then return to finish this task.
+
+Keep the design and both signals handy in Sprint 3. You’ll compare real use with what you expected here.

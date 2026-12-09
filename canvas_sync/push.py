@@ -262,7 +262,7 @@ def push_assignment(client: CanvasClient, fm: dict, html: str, existing_id: int 
         # Always explicit: a removed frontmatter due must CLEAR the Canvas due
         # date (due_at null), not silently keep the old one.
         "due_at": fm.get("due"),
-        **{key: fm[key] for key in ("grading_type", "omit_from_final_grade") if key in fm},
+        **{key: fm[key] for key in ("grading_type", "omit_from_final_grade", "allowed_extensions") if key in fm},
     }
 
     if existing_id:
@@ -292,7 +292,7 @@ def push_discussion(client: CanvasClient, fm: dict, html: str, existing_id: int 
         payload["assignment"] = {
             "points_possible": fm["points"],
             "due_at": fm.get("due"),
-            **{key: fm[key] for key in ("grading_type", "omit_from_final_grade") if key in fm},
+            **{key: fm[key] for key in ("grading_type", "omit_from_final_grade", "allowed_extensions") if key in fm},
         }
     if existing_id:
         return client.update_discussion(existing_id, payload)

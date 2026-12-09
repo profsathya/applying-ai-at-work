@@ -12,40 +12,71 @@ learner_labels: true
 delivery_mode: guided_assignment
 completion_requirement: must_submit
 points: 0
-submission_type: text_entry
+submission_type: file_upload
 grading_type: pass_fail
 omit_from_final_grade: true
 guided_assignment:
-  version: '1.0'
-  presentation: reading
-  purpose: Make a first plan you can put in front of a reviewer.
-  builds_on: Bring your Sprint 1 choice, stakeholder needs, requirements and available resources.
-  standing_instruction: Required · 0 points. Copy both responses into Canvas Text Entry and submit.
+  version: '1.1'
+  standalone: true
+  presentation: walkthrough
+  purpose: Make a first plan that another person can challenge.
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_protocol: walkthrough-v1
+  export_filename: cis502-first-draft-of-the-plan.docx
   tasks:
   - id: first-steps
     kind: response
-    instruction_section: How it will work
-    prompt: What will you make, and how will one use unfold?
+    prompt: Walk someone through one use
+    instruction_section: One use
     criteria:
-    - The draft connects people and steps to a need, a limit, a benefit and a cost, with a realistic start.
+    - A person can follow who takes each step, where it happens and what would make it worth the effort.
   - id: signals
-    kind: response
-    instruction_section: What you will watch
-    prompt: What will tell you how it is going and whether your riskiest assumption holds?
+    kind: table
+    prompt: Choose two things to watch
+    instruction_section: Two signals
+    columns:
+    - id: field
+      label: What to watch
+      width: 34
+    - id: answer
+      label: Your plan
+      width: 66
+    rows:
+    - id: outcome
+      label: Outcome for the person who has the problem
+      cells:
+      - text: Outcome for the person who has the problem
+      - text: ''
+        response: true
+    - id: assumption
+      label: Sign that the riskiest assumption holds or fails
+      cells:
+      - text: Sign that the riskiest assumption holds or fails
+      - text: ''
+        response: true
     criteria:
-    - There is an observable result and a separate sign that the assumption held or failed.
+    - The outcome can be observed and compared. The second signal checks something the solution depends on.
+  final_check:
+  - Name the need, the people, the steps, a constraint and the cost of trying your idea.
+  - Give one observable outcome and a separate signal for your riskiest assumption.
+allowed_extensions:
+- docx
 ---
 
 # Own your progress · First draft of the plan
 
-Write a rough plan in your own words before the challenge. Short phrases are enough if another person can follow the steps. This check-in is required, carries zero points and is reviewed for completion.
+Open **Options and direction** and the requirement from 501 that drove your choice. Write the plan you would bring to a short conversation with your instructor. A rough plan is enough to expose a weak assumption. This required progress update carries no course weight.
 
-## How it will work
+## One use
 
-Start with the option you chose, the need it meets and one limit from 501. Name who will make and use it, what each person does in order, who gains, who gives up time or effort, and when you could try it.
+Picture the first time your solution would be useful. In a few sentences, name who does what, when you could start, whose need it meets and who spends extra time or effort. Mention one constraint that limits what you can make.
 
-## What you will watch
+**Worked example.** At the end of a volunteer shift, the outgoing lead writes the next owner and action on a card in the existing binder. The incoming lead checks it before sending a question. Two fields make the card quick to fill out while the outgoing lead is still busy. The incoming lead gains time only if they look in the binder.
 
-Pick an outcome you can observe and your riskiest assumption. Give each a separate signal. In the volunteer example, the outcome is follow-ups per shift. The assumption signal is whether the incoming lead read the card before asking. State your baseline if you have one, or when you will begin collecting observations.
+## Two signals
 
-Save your responses, then copy them into Canvas Text Entry and select **Submit Assignment**. Keep your own copy for the AI and course-team challenge.
+For the outcome, say what you could count or observe, over what period, and what you could compare it with. For the assumption, say what someone would have to do and what you could see if they didn’t. If you lack a baseline, say when you will collect it.
+
+The handoff designer counted six follow-up messages over two earlier shifts. They’ll count messages per shift again. They’ll also watch whether each incoming lead opens the binder **before** asking. A quiet phone alone won’t show whether anyone read the card.
+
+Bring this DOCX and your biggest uncertainty to the plan challenge. Leave your own words in the fields after considering feedback.

@@ -14,47 +14,55 @@ grading_type: pass_fail
 submission_type: file_upload
 completion_requirement: must_submit
 delivery_mode: guided_assignment
-learning_goal: Use the first version and a real observation to judge a design decision and choose what to watch
-  next.
+learning_goal: Show a usable version, use evidence from a real occasion to judge a design decision, and choose what
+  to watch next.
 guided_assignment:
-  version: '1.0'
+  version: '1.1'
   standalone: true
   presentation: walkthrough
-  purpose: Show your first version and what its first encounter with real use taught you.
+  purpose: Show a usable version, use evidence from a real occasion to judge a design decision, and choose what to
+    watch next.
+  feedback_protocol: walkthrough-v1
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   export_filename: cis502-first-version-notes.docx
-  feedback_omission_reason: The instructor reviews the actual version and the account of its use together.
   tasks:
   - id: version-decision
     kind: response
-    prompt: What does the attached version show? What stayed or changed from your design, and what did the
-      walkthrough help you fix?
-    instruction_section: Show the version and one design decision
+    prompt: Show the version you tried
+    instruction_section: Identify one design decision
     criteria:
-    - The reader can identify the version and connect a concrete change to a person’s experience.
+    - A reader can see or reproduce the version and tell how its use connects to the need you named.
+    - One decision is explained with something you learned while walking through use.
+    feedback_enabled: true
   - id: first-use
     kind: response
-    prompt: What happened the first time? What will you watch next, and why?
-    instruction_section: Describe the first use and the next check
+    prompt: What happened when the version met real use?
+    instruction_section: Read your first trial note
     criteria:
-    - An observed result or reaction is distinguished from a prediction.
-    - The next check connects to the original sign of success.
+    - The occasion, user action or reaction and resulting observation are specific.
+    - The next check follows from the outcome or assumption signal in your plan.
+    feedback_enabled: true
   final_check:
-  - Include your actual first version, or a clear redacted photo or screenshot.
-  - You can place the redacted photo or screenshot inside the downloaded document, or attach it as a second file in the same Canvas submission. Confirm that Canvas received the complete set.
+  - My DOCX shows the version in words, as embedded evidence or through a tested link.
+  - I included a design decision, an observation from use, its limits and a next check.
+allowed_extensions:
+- docx
 ---
 
 # Here’s my first version
 
-Show the first version you put to work by the end of Sprint 3. A photo of a card in its usual place, a screenshot of a working tracker or the actual agreement you tried can show the version. Remove names and confidential details. Save a version you can share even if your design has already changed. Your instructor marks the submission Complete or Incomplete, looking for the version, the reason for a design decision, evidence from the first encounter and a next check.
+Open your Sprint 2 design and first-trial update. Put the version you actually tried beside them. By the end of week 6, show what someone could use and what you learned when they used it. Your instructor looks for the version, your design decision, evidence from use and the next check. If essential evidence is missing, you’ll see Incomplete and a revision to make.
 
-## Show the version and one design decision
+## Identify one design decision
 
-Identify what your file, photo or screenshot shows. Compare it with your Sprint 2 design. Name what stayed, what changed and why. Explain one thing you noticed walking through it from the people’s point of view and what you fixed. On a personal project, describe your walkthrough on a busy day.
+Show the actual fields on your tracker, the steps of your routine or the language of your agreement. You can describe them here, paste a link your instructor can open, or insert a redacted image into the DOCX after export. Name the need this version addresses. What did you keep or change from your plan after walking through the task from a user’s point of view?
 
-## Describe the first use and the next check
+**For example**, a card that said “lead/action” left two leads unsure who was responsible. Changing its fields to “next owner/next action” gave the incoming lead something they could act on. That rehearsal explained the wording change. The next handoff tested whether anyone would find the card.
 
-Identify who really used it and what you saw or heard. If you only showed it to someone, distinguish their reaction from use and name the next real trial. State what you will watch next using your Sprint 2 sign of success. A snag is useful evidence.
+## Read your first trial note
 
-**Fictional example.** “One of two incoming leads read the card before asking. The other lead said it was buried in the binder. We counted four follow-ups in two shifts, compared with six before. Next I’ll watch whether the lead sees the card earlier if we put it on the cover.”
+Give the occasion, who used the version and one thing they actually did or said. For a personal routine, describe your own actual use. Compare what happened with the outcome and assumption signals you chose in Sprint 2. If you have only shown a demo, say so and return after the first real occasion to add what happened.
 
-Keep the version and those observations for Sprint 4, including anything that went wrong.
+**Fictional trial note.** One of two incoming leads read the card before asking. The other said it was buried in the binder. Follow-ups fell from six in two shifts to four in two shifts. The count changed, but we cannot say why from two shifts. Next time we’ll put the card on the cover and watch whether the incoming lead reads it first.
+
+Keep the version and this record for Sprint 4. A failed attempt can supply exactly the evidence you need to decide what to change.

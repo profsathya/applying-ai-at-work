@@ -313,6 +313,15 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                            'Select Download as Word document below. In Canvas, select Start Assignment, attach '
                            'the Word document and any other files named in the instructions above, then select '
                            'Submit Assignment. Saving or downloading here does not submit your work.')
+        if word_upload and frontmatter.get('allowed_extensions') == ['docx']:
+            intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
+                     'Use Get AI feedback to check a draft, then revise it in your own words. Share only anonymized information with the feedback service.')
+            final_direction = ('Select Download as Word document. Open the DOCX to check your answers. Put any required '
+                               'evidence, including images or instructor-accessible links, inside this document. In Canvas, '
+                               'select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment '
+                               'and look for the submission confirmation. Downloading alone does not submit your work.')
+            final_direction += (' Your instructor marks Complete when each essential task has its required evidence. '
+                                'For Incomplete, they will name the revision you need. Read their written feedback in Submission Details.')
         copy_label = 'Copy work into your document' if pdf_from_document else 'Copy work for your records'
         download_label = 'Download Word backup' if pdf_from_document else 'Download as Word document'
     else:
@@ -355,6 +364,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
         'feedbackOmissionReason': config.get('feedback_omission_reason'),
         'exportFilename': config.get('export_filename'), 'submissionType': submission,
         'pdfFromDocument': pdf_from_document,
+        'linkEvidence': frontmatter.get('allowed_extensions') == ['docx'],
         'documentPrefix': config.get('document_prefix', []),
         'documentSuffix': config.get('document_suffix', []),
     }

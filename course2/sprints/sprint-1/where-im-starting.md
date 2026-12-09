@@ -9,37 +9,61 @@ module: Sprint 1 · Choose a direction
 position: 3
 publish: true
 delivery_mode: guided_assignment
-submission_type: text_entry
+submission_type: file_upload
 completion_requirement: must_submit
 learner_labels: true
 guided_assignment:
-  version: '1.0'
-  presentation: reading
-  purpose: Check the direction you chose before committing to a solution.
-  builds_on: Bring your 501 direction and current observation.
-  standing_instruction: Required check-in · 0 points · Complete or incomplete. Select Copy my answers, paste into
-    the Canvas text-entry box for this assignment, then select Submit Assignment. Keep a copy for the next sprint.
-  criteria_open: true
+  version: '1.1'
+  standalone: true
+  presentation: walkthrough
+  purpose: Decide what your latest observation means for the problem you brought from CIS 501.
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_protocol: walkthrough-v1
+  export_filename: cis502-s1-starting-point.docx
   tasks:
   - id: starting-point
-    kind: response
-    instruction_section: Your starting point
-    prompt: What changed, what you checked, and what you are tracking
+    kind: table
+    prompt: What did your first check tell you?
+    instruction_section: Record your starting point
+    feedback_enabled: true
+    columns:
+    - id: question
+      label: Focus
+    - id: answer
+      label: Your notes
+    rows:
+    - id: occasion
+      label: Current problem, 501 direction and action taken
+      cells:
+      - text: Current problem, 501 direction and action taken
+      - text: ''
+        response: true
+    - id: decision
+      label: Finding or known obstacle, judgment and next signal
+      cells:
+      - text: Finding or known obstacle, judgment and next signal
+      - text: ''
+        response: true
     criteria:
-    - A complete check-in identifies the current problem, an action taken on the 501 direction and the available
-      finding or specific unknown.
-    - It states whether you are tracking anything. An unfinished investigation can be described as unfinished.
+    - Identify a specific action and distinguish its result from your interpretation. Give a measure with its
+      unit, an observation to watch, or a reason to wait.
+  final_check:
+  - I named my current problem, my 501 direction and one real action or attempted check.
+  - I said what I learned or still lack, whether the framing holds and what I am tracking or why I am waiting.
 points: 0
 grading_type: pass_fail
 omit_from_final_grade: true
+allowed_extensions:
+- docx
+learning_goal: Decide what your latest observation means for the problem you brought from CIS 501.
 ---
 
 # Own your progress · Where I’m starting
 
-Bring your 501 Readiness Report or your Sprint 0 starter brief. A few plain sentences are enough for this week 1 check-in.
+Open the last part of your CIS 501 Readiness Report and the current version of your Integrated Problem Document. If you used the Sprint 0 restart brief, open that instead. In week 1, make one small move on the direction you chose in 501. Bring the result here, even if the result is that you are still waiting. This required check-in carries no course weight.
 
-## Your starting point
+## Record your starting point
 
-Does the problem still look the same? Give the next step you chose in 501 or on your starter brief, the action you actually took and what you learned. If a result is pending, say what you have so far. Name anything you are tracking, including the unit or observation, or explain why you do not need a baseline yet.
+A volunteer left 501 planning to watch one shift change. “The lead skipped the old checklist during Tuesday’s handoff” is something they saw. “The checklist is too long” is their explanation, which they still need to check. They kept the problem and began counting follow-up messages per shift.
 
-For example, the volunteer saw the shift lead skip the long checklist on a busy handoff. They began counting the extra messages needed to find the next owner. They still need to hear from the incoming lead.
+Use a sentence or two in each row. If you switch problems, label the new starting point. If your action is blocked, name what you tried, the obstacle and the next reachable check. You can return to this document when you compare solutions in week 2.

@@ -15,55 +15,91 @@ points: 50
 grading_type: pass_fail
 submission_type: file_upload
 guided_assignment:
-  version: '1.0'
+  version: '1.1'
   standalone: true
   presentation: walkthrough
-  feedback_omission_reason: The instructor reviews the portfolio evidence and the author’s independent reflection
-    together in Canvas.
+  purpose: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
+  feedback_protocol: walkthrough-v1
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   export_filename: cis502-story-and-reflection.docx
-  purpose: Show your solution in use and explain the human judgments the evidence called for.
-  standing_instruction: Submit both parts and any accompanying evidence together in Canvas. Your instructor reviews
-    both parts for Complete/Incomplete.
-  final_check:
-  - My written or recorded story shows what I built and includes two or three captioned pieces from real use.
-  - I distinguish what the evidence supports from what is still uncertain.
-  - My own reflection names the stakeholder response, the change, a judgment, a tradeoff, my sources of ideas, how
-    I combined them and what I would try next.
-  - My files are readable, private details are removed, and the story and reflection are in the same submission.
   tasks:
   - id: story
     kind: response
-    instruction_section: Part 1 · The story
-    prompt: Part 1 · Write your story or identify the video. Include the evidence captions.
+    prompt: Part 1 · Tell the story of one real use
+    instruction_section: Show the solution in context
     criteria:
-    - The story shows the actual solution, connects it to the original need and uses two or three captioned pieces
-      of evidence to show use, outcomes and limits.
+    - The written or recorded story connects the original need, the actual version, what someone did and the result
+      you can support.
+    feedback_enabled: true
+  - id: evidence
+    kind: table
+    prompt: Part 1 · Connect each piece of evidence to a claim
+    instruction_section: Build the evidence index
+    columns:
+    - id: piece
+      label: Piece
+    - id: caption
+      label: Evidence, caption and access
+    header_rows: 1
+    rows:
+    - id: piece-one
+      label: Piece 1
+      cells:
+      - text: Piece 1
+      - text: ''
+        response: true
+    - id: piece-two
+      label: Piece 2
+      cells:
+      - text: Piece 2
+      - text: ''
+        response: true
+    - id: piece-three
+      label: Piece 3 (optional)
+      cells:
+      - text: Piece 3 (optional)
+      - text: ''
+        response: true
+    criteria:
+    - Each caption names the item, the detail it shows and the claim that detail supports.
+    feedback_enabled: true
   - id: reflection
     kind: response
-    instruction_section: Part 2 · The reflection
-    prompt: Part 2 · Explain what happened and which judgments were yours.
+    prompt: Part 2 · What judgment was yours?
+    instruction_section: Reflect in your own words
     criteria:
-    - The reflection identifies outcomes, changes, uncertainties and the stakeholder’s real reaction.
-    - Concrete decisions show steering, tradeoffs, sources of ideas, synthesis and a next step.
+    - Explain a specific steering decision, the evidence that shaped it, a tradeoff and whose needs it affected.
+    - Trace the origin of an idea, how you combined inputs, what remains open and what you would do next.
+    feedback_enabled: true
+  final_check:
+  - My DOCX contains both my story (or an accessible recording link) and my own reflection.
+  - Two or three captioned pieces let the instructor see what was tried and what the evidence supports. I tested any
+    links and removed private details.
+allowed_extensions:
+- docx
+learning_goal: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
 ---
 
 # The story and the reflection
 
-Bring your working version, the evidence from your trials and a few notes on your decisions. Turn in both parts together. A disappointing result is worth showing when you can explain what occurred and point to the evidence.
+Open your own outline, the version you tried, and your Sprint 3 and 4 notes. You will use the same evidence twice. First, show a reader what happened. Then explain how you made a decision that mattered. Submit **one DOCX** with both parts by the end of week 10. Your instructor marks it Complete when each part has its required evidence. An Incomplete comes with a specific revision.
 
-## Part 1 · The story
+## Show the solution in context
 
-Write a short account or attach a short video that shows what you built. Start from your own outline. Introduce the problem and who needed a change, then take the reader through one real use of your solution. Show the version itself, or how the routine or agreement worked in practice. If you recorded your story, enter the filename or an instructor-accessible link here.
+Start with your own outline. Introduce the problem and who experienced it. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use.
 
-Include two or three pieces of evidence from earlier sprints. Label each one and add a brief caption explaining what it shows. A photo, demonstration, tracking note or stakeholder observation can work. For example, a card on the binder cover shows the revised design. The accompanying shift tally shows what users did. Include the measurable result you can support and the limits of your comparison. Describe a failed or incomplete trial honestly.
+Write the story here, or enter the full instructor-accessible link to your short recorded story and a sentence telling the viewer what to watch. Test sharing without making private work public. A filename alone will not give your reader access.
 
-## Part 2 · The reflection
+## Build the evidence index
 
-Write this part in your own words. Look back at the story and explain what happened, what changed, what remains open and what a stakeholder said or did. If you were the only user, recall a real occasion and report your own observed reaction. Use those details to answer four questions. You can connect the answers in a few paragraphs.
+Choose two or three items that support the story. For each, name the item and write a caption explaining which detail supports which claim. You can put an instructor-accessible link in that row, include the relevant data in words, or insert a redacted image next to its caption after exporting. If you have two pieces, leave the third row empty.
 
-- **Judgment.** When did you steer the work, disagree with AI or change course? Point to an actual decision and why you made it.
-- **Tradeoffs.** Which needs pulled against each other? Who bore the cost of your choice, and why was that tradeoff worth making or reconsidering?
-- **Sources of ideas.** Did an approach from a different field, a past job or another activity help? If it did not, explain where your idea actually came from.
-- **Putting it together.** How did you combine what people showed you, what AI offered and what you knew yourself? End with something you would take on next and a first step informed by this trial.
+**Fictional captions.** “Photo of the binder cover. The two-field card is visible next to the sign-in sheet, where the incoming lead looks first.” “Shift tally. Before the card, there were six follow-ups in two shifts. In the first trial there were four in two. The tally shows fewer questions on those shifts. We cannot tell what caused the drop.”
 
-Download the Word document, add any images you want to show in it, and upload it in Canvas with any separate video or evidence files in the same submission. Select **Submit Assignment** and check the receipt. Your instructor reviews both the evidence-backed story and the reflection for Complete/Incomplete and gives feedback on the next useful change.
+## Reflect in your own words
+
+Choose a moment when you steered the work. Which decision was yours? Use a specific observation or stakeholder reaction to explain why you made it. Name the needs in tension, who bore the cost and what changed. Where did your idea come from, and how did you combine your own knowledge with what people and AI offered? Close with what remains uncertain and the first thing you would try next.
+
+In the volunteer project, one lead missed the card inside the binder. That observation explains why its maker chose to move it. The count alone would leave that choice unexplained. Find the equivalent decision in your own work. Write the reflection yourself. If you request feedback, use its question to reconsider your own answer.
+
+After exporting, open the DOCX and check that the story, captions and reflection travel together. Insert any remaining images and save the file before uploading it. Keep this copy as your portfolio record.

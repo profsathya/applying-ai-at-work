@@ -106,9 +106,28 @@
       for (const line of task.document_after || []) blocks.push(paragraph(line));
     }
     for (const line of config.documentSuffix || []) blocks.push(paragraph(line));
+    // Preserve actual web links as Word hyperlinks, including in table cells.
+    // Only HTTP(S) links become external relationships. No remote content is fetched.
+    const urls = [], linkId = value => {
+      if (!urls.includes(value)) urls.push(value);
+      return 'link' + (urls.indexOf(value) + 1);
+    };
+    let body = blocks.join('');
+    if (config.linkEvidence) body = body.replace(/<w:r><w:t xml:space="preserve">([^<]*)<\/w:t><\/w:r>/g, (whole, text) => {
+      if (!/https?:\/\//i.test(text)) return whole;
+      const run = t => '<w:r><w:t xml:space="preserve">' + t + '</w:t></w:r>';
+      let out = '', pos = 0;
+      for (const m of text.matchAll(/https?:\/\/[^\s<>]+/gi)) {
+        const url = m[0].replace(/[.,;!]+$/, '');
+        if (m.index > pos) out += run(text.slice(pos,m.index));
+        out += '<w:hyperlink r:id="' + linkId(url) + '"><w:r><w:rPr><w:color w:val="204B76"/><w:u w:val="single"/></w:rPr><w:t>' + url + '</w:t></w:r></w:hyperlink>';
+        pos = m.index + url.length;
+      }
+      return out + run(text.slice(pos));
+    });
     const documentXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
-      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' +
-      blocks.join('') + '<w:sectPr/></w:body></w:document>';
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body>' +
+      body + '<w:sectPr/></w:body></w:document>';
     const types = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
       '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
@@ -119,7 +138,11 @@
       '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
       '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>' +
       '</Relationships>';
-    return zip([['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]]);
+    const files = [['[Content_Types].xml', types], ['_rels/.rels', relationships], ['word/document.xml', documentXml]];
+    if (urls.length) files.push(['word/_rels/document.xml.rels',
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      urls.map((url,i) => '<Relationship Id="link' + (i + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink" Target="' + url.replace(/"/g,'&quot;') + '" TargetMode="External"/>').join('') + '</Relationships>']);
+    return zip(files);
   }
   root.WalkthroughDocx = {build};
 }(globalThis));

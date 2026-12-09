@@ -9,47 +9,80 @@ module: Sprint 1 · Choose a direction
 position: 5
 publish: true
 delivery_mode: guided_assignment
-submission_type: text_entry
+submission_type: file_upload
 completion_requirement: must_submit
 learner_labels: true
 guided_assignment:
-  version: '1.0'
-  presentation: reading
-  purpose: Choose a feasible direction using evidence and limits from your setting.
-  builds_on: Use your Integrated Problem Document or starter brief and the week 1 check-in.
-  standing_instruction: Select Copy my answers, paste into the Canvas text-entry box for this assignment, then select
-    Submit Assignment. Keep a copy for the next sprint.
-  criteria_open: true
+  version: '1.1'
+  standalone: true
+  presentation: walkthrough
+  purpose: Choose a direction you can try and explain why it fits your evidence and constraints.
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_protocol: walkthrough-v1
+  export_filename: cis502-s1-options-and-direction.docx
   tasks:
-  - id: candidates
-    kind: response
-    instruction_section: What you considered
-    prompt: Your options and their sources
+  - id: options
+    kind: table
+    prompt: How would each option close the gap?
+    instruction_section: Compare two or three options
+    feedback_enabled: true
+    columns:
+    - id: question
+      label: Focus
+    - id: answer
+      label: Your notes
+    rows:
+    - id: one
+      label: Option 1 · operation, source, fit and cost
+      cells:
+      - text: Option 1 · operation, source, fit and cost
+      - text: ''
+        response: true
+    - id: two
+      label: Option 2 · operation, source, fit and cost
+      cells:
+      - text: Option 2 · operation, source, fit and cost
+      - text: ''
+        response: true
+    - id: three
+      label: Option 3 · optional
+      cells:
+      - text: Option 3 · optional
+      - text: ''
+        response: true
     criteria:
-    - The alternatives are distinct ways to address the same gap. Sources and limits are visible.
+    - Each option should be a different response to the same gap. Make its source and fit clear enough to check.
   - id: choice
     kind: response
-    instruction_section: Your choice and its cost
-    prompt: Your decision, resources and starting evidence
+    prompt: Which option will you try, what does that choice cost, and where are you starting?
+    instruction_section: Choose a direction
+    feedback_enabled: true
     criteria:
-    - The decision uses a requirement, a tradeoff and the resources actually available. The reader can see why another
-      option was set aside.
+    - Use a requirement, a conflict, available resources and the starting evidence to explain a feasible choice
+      over a named alternative.
+  final_check:
+  - I compared at least two distinct options and identified a source I checked.
+  - I explained my choice against a real requirement, a competing need and the resources I have.
+  - I recorded the starting evidence or the next occasion when I can capture it.
 points: 50
 grading_type: pass_fail
+allowed_extensions:
+- docx
+learning_goal: Choose a direction you can try and explain why it fits your evidence and constraints.
 ---
 
 # Options and direction
 
-Use the requirements, conflict and remaining gap from your Integrated Problem Document or starter brief and the evidence from your week 1 check. By the end of week 2, choose a direction you can try in your setting.
+Open your Integrated Problem Document at sections 4a–4c, your Stakeholder Map and your week 1 check-in. Your Sprint 0 starter brief can stand in for the 501 documents. By the end of week 2, use a requirement, a conflict and the gap left by an existing approach to make one choice. A routine or an agreement can be a candidate.
 
-## What you considered
+## Compare two or three options
 
-Describe two or three possible solutions. Say where each idea came from and how it would work for the person affected. Identify something you checked in your field or another field, what you learned and what may transfer. Mark an unchecked AI suggestion as uncertain.
+Give each option a short name. Explain what would actually happen, which need it serves, where the idea came from and what it costs the people involved. Include one source or observation you checked in your field or another field. Label anything suggested by AI that you have not checked. Two options are enough. Leave the last row empty unless you have a third direction to compare.
 
-## Your choice and its cost
+For example, an incoming lead needs to see who owns the next action, while the outgoing lead has little time to write. A paper order slip described by a café worker suggested a two-field binder card. A chat message could use the same fields without paper, but the team’s shift log shows older messages get buried. Both options name an owner. Only one leaves the reminder at the handoff station.
 
-Choose one option. Explain how it meets a requirement that an existing approach missed, how you handled a conflict, and why another option fits less well. Name the time, materials and people you actually have. End with the baseline you can carry forward, or how you will recognize the current situation without one.
+## Choose a direction
 
-For example, two volunteer leads can try a paper card using the binder already at their station. This makes the next owner explicit and requires only one short action line. A new tracking tool would add training during busy shifts. The team can compare follow-ups with its starting rate of three per shift.
+Which requirement mattered most? Explain why one option is worth trying and what you give up by choosing it. Name the time, tools and people available. Bring forward a starting count with its unit or a dated observation. If you have neither, identify the first occasion when you can capture one.
 
-Your instructor marks this assignment Complete or Incomplete. A complete submission shows a comparison rooted in your setting and a choice you could carry out. If a reason is still a guess, identify the check that would strengthen it. Keep the choice and starting evidence for your Sprint 2 design.
+The volunteer chose the card because the binder and two willing leads were already there. Keeping it on paper sacrifices remote visibility. Three follow-up messages per shift gives the pair a starting measure. Whether the next lead will actually read the card is the question they take into Sprint 2. Take your chosen option, constraint and starting evidence into your own Sprint 2 design.

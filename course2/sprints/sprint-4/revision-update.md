@@ -9,36 +9,45 @@ module: Sprint 4 · Change the solution using evidence
 position: 3
 publish: true
 delivery_mode: guided_assignment
-submission_type: text_entry
+submission_type: file_upload
 completion_requirement: must_submit
 learner_labels: true
 guided_assignment:
-  version: '1.0'
-  presentation: reading
-  purpose: Decide the next useful move from a recent real trial.
-  builds_on: Use your first version and current notes.
-  standing_instruction: Required check-in · 0 points · Complete or incomplete. Select Copy my answers, paste into
-    the Canvas text-entry box for this assignment, then select Submit Assignment. Keep a copy for the next sprint.
-  criteria_open: true
+  version: '1.1'
+  standalone: true
+  presentation: walkthrough
+  purpose: Use one recent trial or obstacle to decide what to check next.
+  feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_protocol: walkthrough-v1
+  export_filename: cis502-s4-revision-update.docx
   tasks:
   - id: update
     kind: response
-    instruction_section: Your latest trial
-    prompt: Date, attempt, result, next move and any help needed
+    prompt: What happened on this occasion, what does it suggest, and what will you do next?
+    instruction_section: Take stock before feedback
+    feedback_enabled: true
     criteria:
-    - A complete update ties a dated attempt or specific obstacle to a result or open question, a judgment about
-      the assumption and a concrete next move.
+    - Tie a dated attempt or obstacle to a finding or open question. Describe how it bears on the assumption and
+      identify a feasible next move.
+  final_check:
+  - I named the occasion and version, the observed result or a specific obstacle, and what remains uncertain.
+  - I picked my next check or adjustment and identified any help I need.
 points: 0
 grading_type: pass_fail
 omit_from_final_grade: true
+allowed_extensions:
+- docx
+learning_goal: Use one recent trial or obstacle to decide what to check next.
 ---
 
 # Own your progress · Revision update
 
-Use this same check-in every week or two during weeks 7–8, before your feedback conversation. For a later update, submit a new attempt here and date the note. You can also request written feedback through Canvas Inbox. If your instructor is unavailable, ask for another member of the teaching team. Keep using the version when it is safe to do so while you wait.
+Open your Sprint 3 first-version document and the most recent dated notes from real use. Open your Sprint 2 design if you need the original assumption and measure. In weeks 7–8, use this brief required check-in before feedback every week or two. For a later update, date your new note and upload a new DOCX attempt here. It carries no course weight.
 
-## Your latest trial
+## Take stock before feedback
 
-In a few lines, say what you tried, what happened, whether the riskiest assumption held up, and what you will change or check next. Include a question if you need help. If you used the Dojo, keep a dated, anonymized excerpt and your own decision in your private record. Mention the decision here if it changed the test.
+Give the occasion and version, what someone did or what stopped the trial, and what that means for your riskiest assumption. If you alone use the solution, describe your own action. End with one next move and any question for your instructor. If a Dojo exchange changed the test, mention your decision and keep the dated, anonymized exchange in your own notes.
 
-For example, “Two shifts, two cards. Only one lead read the card before asking. The incoming lead said they hadn't seen it inside the binder. I’ll try moving it to the cover. How can I tell whether the second shift was just quieter?”
+For example, the volunteer saw one of two incoming leads read the card before asking for help. The other said, “I didn’t see it inside the binder.” That puts the card’s placement in doubt. Moving it to the cover is a proposed change until someone has used it there.
+
+Keep this note for the week 8 change report. If you need feedback without a meeting, request written feedback through Canvas Inbox. Ask the course team for another reviewer if your instructor is away.

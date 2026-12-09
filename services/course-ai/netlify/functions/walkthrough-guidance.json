@@ -52,5 +52,77 @@
     "checkpoints": {
       "your-table": "This is one row with four cells: The situation, How it works now, What it costs and whom, The gap. Evaluate only this row. How it works now should describe what happens (who does what, in what order), not how it should be and not a fix. What it costs and whom should name at least one person or role and a cost in time, money, errors, or strain. The gap should say what could be different and who feels the cost; a gap that only names a process (manual, informal, slow) is unfinished, so ask who pays for that. Blank cells and \"cannot tell yet\" are acceptable at this stage; do not fault them or fill them in."
     }
+  },
+  "cis502-where-im-starting": {
+    "title": "Own your progress · Where I’m starting",
+    "rule": "Give brief formative feedback on this one submitted response. Point to a specific detail in the response and suggest one concrete next move or question the writer can act on. Leave the interpretation and final wording to the learner. Do not score, declare completion, make up evidence or assume access to other responses. Never ask for confidential details.",
+    "checkpoints": {
+      "starting-point": "Use the label of the submitted row. For the first row, check whether a concrete first action follows the original direction; a blocked attempt is acceptable if described. For the second, check the difference between observation and interpretation, and whether any signal has a usable unit or observation. If a result is pending, help identify the next reachable check. Avoid demanding a complete investigation or another row."
+    }
+  },
+  "cis502-options-and-direction": {
+    "title": "Options and direction",
+    "rule": "Give brief formative feedback on this one submitted response. Point to a specific detail in the response and suggest one concrete next move or question the writer can act on. Leave the interpretation and final wording to the learner. Do not score, declare completion, make up evidence or assume access to other responses. Never ask for confidential details.",
+    "checkpoints": {
+      "options": "You receive one labeled option row. Check whether the reader could picture a specific action or routine, its source or source status, the stakeholder need and one cost. Ask about one weak link using the learner’s wording. Do not ask for the other option here; comparison is completed in another step.",
+      "choice": "Examine the learner’s own priority between requirements or stakeholder needs, the feasible resources and what distinguishes their choice from an alternative. A count needs a unit or occasion; a qualitative baseline is equally valid. Suggest one precise missing connection. Do not select a solution or prescribe a particular tool."
+    }
+  },
+  "cis502-revision-update": {
+    "title": "Own your progress · Revision update",
+    "rule": "Give brief formative feedback on this one submitted response. Point to a specific detail in the response and suggest one concrete next move or question the writer can act on. Leave the interpretation and final wording to the learner. Do not score, declare completion, make up evidence or assume access to other responses. Never ask for confidential details.",
+    "checkpoints": {
+      "update": "For a real trial, use the row’s specific observation to ask how it supports or weakens the learner’s riskiest assumption, or how to recognize the result of their next check. If the trial was blocked, ask for a feasible action and a sign they could actually observe. Keep self-use separate from someone else’s feedback. Do not invent a stakeholder reaction, claim causality, or insist that an untried change succeeded."
+    }
+  },
+  "cis502-what-i-changed-and-why": {
+    "title": "Here’s what I changed and why",
+    "rule": "Give brief formative feedback on this one submitted response. Point to a specific detail in the response and suggest one concrete next move or question the writer can act on. Leave the interpretation and final wording to the learner. Do not score, declare completion, make up evidence or assume access to other responses. Never ask for confidential details.",
+    "checkpoints": {
+      "trial": "Look for a real occasion and version plus what the person actually did, said, or encountered. A sole user can report their own actions; never claim independent corroboration for self-use. Help distinguish a specific observation from an interpretation or prediction. If a photo or link is mentioned, ask what the caption establishes without pretending to see the attachment.",
+      "signals": "Use the submitted row label. On the assumption row, look for the original predicted behavior, actual signal and how it supports, contradicts or leaves the assumption uncertain. On the outcome row, attend to a comparable unit or occasion, the starting point and result, with an honest limitation. Accept a missing baseline with an explicit limit; do not ask for invented numbers or infer causation.",
+      "decision": "Connect the learner’s specific change or decision to keep something to the stated real-use evidence. Ask which version was actually used, what the version or caption shows, and which next trial could resolve a remaining doubt. Focus on one useful question. Do not imply planned changes have been tested, insist on changing a working routine, or assess a link you cannot open."
+    }
+  },
+  "cis502-own-your-progress-first-trial-update": {
+    "title": "Own your progress · First trial update",
+    "rule": "Give short, optional formative feedback on the selected response only. Refer to a specific detail the author supplied. Ask one concrete question or offer one achievable next check. The author chooses how to revise. Never invent evidence, write a replacement, quote sensitive information, assign a grade or give a numeric score. A return to real work, including a failed trial or an explicitly unknown result, can be the sound next step.",
+    "checkpoints": {
+      "trial-update": "This is a very short progress update. Pick a concrete detail from the note and check whether it identifies what happened in rehearsal, actual use, or a blocked attempt. If the situation is unclear, ask which observable event occurred (or what blocked the trial). If it is clear, ask one useful question about the riskiest assumption, intended next occasion, or support the author needs. Do not require a successful or completed real trial for this check-in."
+    }
+  },
+  "cis502-heres-my-first-version": {
+    "title": "Here’s my first version",
+    "rule": "Give short, optional formative feedback on the selected response only. Refer to a specific detail the author supplied. Ask one concrete question or offer one achievable next check. The author chooses how to revise. Never invent evidence, write a replacement, quote sensitive information, assign a grade or give a numeric score. A return to real work, including a failed trial or an explicitly unknown result, can be the sound next step.",
+    "checkpoints": {
+      "version-decision": "Review only how this first version and a design decision are described. Can a reader identify an actual field, step or term and the real need it addresses? If the writer says it is easier or better, ask what the user saw or did that explains the particular change. Do not request names, identify a new requirement or design a replacement. Never claim to have opened a link or seen an attachment.",
+      "first-use": "Help distinguish a real occasion from a rehearsal, an observation from a prediction, and a change in the outcome from evidence of uptake. Refer to the writer’s own unit or observed action. Suggest a next observation that answers a remaining uncertainty, or ask for the actual sequence if only a demonstration is reported. Do not infer causation, require improvement or invent user testimony."
+    }
+  },
+  "cis502-the-story-and-the-reflection": {
+    "title": "The story and the reflection",
+    "rule": "Give short, optional formative feedback on the selected response only. Refer to a specific detail the author supplied. Ask one concrete question or offer one achievable next check. The author chooses how to revise. Never invent evidence, write a replacement, quote sensitive information, assign a grade or give a numeric score. A return to real work, including a failed trial or an explicitly unknown result, can be the sound next step.",
+    "checkpoints": {
+      "story": "Respond to the learner’s own account by pointing to the actual need, occasion, user action or outcome they mention. If a claim outruns the evidence, ask what was observed and which limit the story should name. If their answer is a video link or note, do not say you watched it; ask which moment a viewer should look for. Do not supply the narrative or require a successful trial.",
+      "evidence": "The feedback request contains one selected evidence row. Use its own caption to ask whether the observable detail supports a stated claim and separates showing the artifact from showing use. Do not evaluate the number of exhibits, infer contents of a link, inspect files, invent captions or require the optional third row.",
+      "reflection": "Only ask one short question, tied to a concrete phrase in this learner’s reflection. Ask which decision was theirs, whose needs were in tension, or what observation or feedback shaped the decision. If those are clear, ask about a remaining limit or next check informed by that judgment. Do not write or rewrite any part of the reflection, do not supply first-person sentences, and do not manufacture a learning outcome."
+    }
+  },
+  "cis502-first-draft-of-the-plan": {
+    "title": "Own your progress · First draft of the plan",
+    "rule": "Coach only the learner's own draft. Use an actual detail. Ask a single concrete revision question. Accept low-tech solutions and keep participant choices open. Do not invent evidence, offer a score, or write their response.",
+    "checkpoints": {
+      "first-steps": "Look for a concrete handoff or sequence, people, one practical limit, and a benefit or burden. Ask for the one missing detail that would let a reviewer picture the first use. Do not request a finished product.",
+      "signals": "Check only the signal rows supplied. If the learner uses the same measure twice, ask what behavior would show the assumption held even if the desired outcome did not improve. Ask about a baseline or observation window only when needed."
+    }
+  },
+  "cis502-draft-solution-design": {
+    "title": "Draft solution design",
+    "rule": "Coach only the learner's own draft. Use an actual detail. Ask a single concrete revision question. Accept low-tech solutions and keep participant choices open. Do not invent evidence, offer a score, or write their response.",
+    "checkpoints": {
+      "version": "Check that someone could implement the described version with the stated people and resources. Use one of the learner’s steps to ask about a need, cost or constraint that would affect feasibility.",
+      "challenge": "Distinguish the AI challenge from a human instructor challenge. Use the learner’s stated decision and ask which evidence or tradeoff made them keep or change it. Never simulate a missing human reviewer.",
+      "tests": "Use only the supplied test rows. Distinguish planned checks for three to five assumptions from one actual rough test. Prioritize one uncertainty in the observed result or the distinction between an outcome and an adoption signal. Do not infer that a rough test was real use or assume a successful result."
+    }
   }
 }
