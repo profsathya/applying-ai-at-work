@@ -23,6 +23,18 @@ from canvas_sync.hosted_html import (
 from canvas_sync.state import state_path_for_manifest
 
 
+class CourseTwoOrientationTest(unittest.TestCase):
+    def test_orientation_uses_deployment_links_only_on_the_course_two_home(self):
+        from canvas_sync.hosted_html import _career_homepage_document
+        cfg = {"course_key": "course2", "title": "CIS 502", "lead": "Try your idea.", "footer": "CTI"}
+        targets = ("activities/welcome.html?context=web", "https://example.edu/courses/286/modules/items/1")
+        home = _career_homepage_document(cfg, "", orientation_link=targets)
+        self.assertIn(f'href="{targets[0]}" data-canvas-href="{targets[1]}" data-canvas-target="_top"', home)
+        self.assertIn('class="orientation-title"', home)
+        self.assertNotIn('class="orientation-title"', _career_homepage_document(dict(cfg, course_key="course1"), "", orientation_link=targets))
+        self.assertNotIn('class="orientation-title"', _career_homepage_document(cfg, "", orientation_link=targets, back_href="home.html"))
+
+
 @contextmanager
 def chdir(path: Path):
     old_cwd = Path.cwd()

@@ -1696,6 +1696,7 @@ def _career_homepage_document(
     modules_html: str,
     *,
     title_suffix: str = "Home",
+    orientation_link: tuple[str, str | None] | None = None,
     back_href: str | None = None,
     progress_endpoint: str | None = None,
 ) -> str:
@@ -1731,6 +1732,43 @@ def _career_homepage_document(
         if course1_branding
         else f'<img src="{CTI_LOGO_URL}" alt="" onerror="this.style.display=\'none\'">'
     )
+    page_header = f'''    <div class="course-header">
+      <div>
+        <h1>{html_lib.escape(course_meta["title"])}</h1>
+        <div class="lead">{html_lib.escape(course_meta["lead"])}</div>
+      </div>
+      <div>{header_brand}</div>
+    </div>'''
+    if orientation_link is not None and course_meta.get("course_key") == "course2" and back_href is None:
+        href, canvas_href = orientation_link
+        attrs = (f' data-canvas-href="{html_lib.escape(canvas_href, quote=True)}" data-canvas-target="_top"'
+                 if canvas_href else "")
+        page_header = f'''<header class="orientation-brand">{header_brand}</header>
+    <h1 class="orientation-title">{html_lib.escape(course_meta["title"])}</h1>
+    <section class="orientation-card" aria-labelledby="orientation-heading">
+      <p class="orientation-label">Before week 1 · Sprint 0</p>
+      <h2 id="orientation-heading">Get ready for your first trial</h2>
+      <p>{html_lib.escape(course_meta["lead"])}</p>
+      <a class="orientation-action" href="{html_lib.escape(href, quote=True)}"{attrs}>Open the welcome page <span aria-hidden="true">→</span></a>
+    </section>
+    <h2 class="sprints-heading">Course modules</h2>'''
+        home_styles += """
+      .page {max-width:920px;padding:24px 28px 36px;}
+      .orientation-brand {border-bottom:1px solid #dce4e7;padding-bottom:20px;}
+      .orientation-brand .brand-row {display:flex;align-items:center;gap:16px;}
+      .orientation-brand .brand-logo {display:block;height:auto;width:108px;}
+      .orientation-brand .deanza-logo {width:112px;}
+      .orientation-title {font-size:26px;line-height:1.25;letter-spacing:-.4px;margin:24px 0;}
+      .orientation-card {background:#eff5f8;border-radius:6px;padding:24px;font-size:16px;line-height:1.55;}
+      .orientation-card p {margin:0;}
+      .orientation-card .orientation-label {color:#52636c;font-size:15px;}
+      .orientation-card h2 {font-size:23px;line-height:1.3;margin:7px 0 10px;}
+      .orientation-action {display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:12px 24px;margin-top:18px;border-radius:5px;background:#24577b;color:white;font-weight:600;}
+      .orientation-action:hover {color:white;background:#194a6c;text-decoration:underline;}
+      .orientation-action:focus-visible {outline:3px solid #24577b;outline-offset:4px;}
+      .sprints-heading {margin:30px 0 12px;font-size:21px;}
+      @media(max-width:520px){.page,.orientation-card{padding:18px;}.orientation-title{font-size:24px;}.orientation-card h2{font-size:22px;}}
+        """
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1819,13 +1857,7 @@ def _career_homepage_document(
 <body>
   <div class="page">
     {back}
-    <div class="course-header">
-      <div>
-        <h1>{html_lib.escape(course_meta["title"])}</h1>
-        <div class="lead">{html_lib.escape(course_meta["lead"])}</div>
-      </div>
-      <div>{header_brand}</div>
-    </div>
+{page_header}
     <div class="progress-status" id="progress-status" hidden></div>
     {modules_html}
     <footer class="page-footer">
@@ -2015,9 +2047,16 @@ def _render_career_course_index(
                 first=index == 1,
             )
         )
+    orientation_link = None
+    if course_key == "course2" and 0 in visible_sprints and items_by_sprint[0]:
+        path, first = min(items_by_sprint[0], key=lambda entry: entry[1].get("position", 0))
+        entry = _state_entry_for_artifact(path, manifest_path, first, state or manifest)
+        orientation_link = (f"{_artifact_course_relative_path(first)}?context=web",
+                            _canvas_item_url(manifest, first, entry))
     document = _career_homepage_document(
         course_meta,
         "\n".join(modules),
+        orientation_link=orientation_link,
         progress_endpoint=hosted_config_from_manifest(manifest).progress_endpoint,
     )
     if homepage and homepage.get("schedule"):
