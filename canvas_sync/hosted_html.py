@@ -1665,9 +1665,15 @@ def _render_career_module(
     *,
     first: bool,
     force_open: bool = False,
+    include_support_milestone: bool = False,
 ) -> str:
     module_title = str(module_config.get("title") or sprint_items[0][1].get("module") or f"Sprint {sprint}")
     tag = str(module_config.get("tag") or f"Sprint {sprint}")
+    milestone = module_config.get("support_milestone") if include_support_milestone else None
+    milestone_html = (
+        f'<span class="support-milestone">{html_lib.escape(str(milestone))}</span>'
+        if milestone else ""
+    )
     open_attr = " open" if force_open or module_config.get("open") else ""
     muted = bool(module_config.get("muted")) and not force_open
     module_class = "module module--muted" if muted else "module"
@@ -1680,7 +1686,7 @@ def _render_career_module(
     return (
         f'<details class="{module_class}"{open_attr}>'
         '<summary class="module-head">'
-        f'<span class="name">{html_lib.escape(module_title)}</span>'
+        f'<span class="name">{html_lib.escape(module_title)}{milestone_html}</span>'
         f'<span class="tag">{html_lib.escape(tag)}</span>{not_ready}<span class="chev">&#9656;</span>'
         '</summary>'
         f'{_render_goal_block(module_config)}'
@@ -1697,6 +1703,7 @@ def _career_homepage_document(
     *,
     title_suffix: str = "Home",
     orientation_link: tuple[str, str | None] | None = None,
+    checkin_help_link: tuple[str, str | None] | None = None,
     back_href: str | None = None,
     progress_endpoint: str | None = None,
 ) -> str:
@@ -1743,14 +1750,27 @@ def _career_homepage_document(
         href, canvas_href = orientation_link
         attrs = (f' data-canvas-href="{html_lib.escape(canvas_href, quote=True)}" data-canvas-target="_top"'
                  if canvas_href else "")
+        help_link = ""
+        if checkin_help_link is not None:
+            help_href, help_canvas_href = checkin_help_link
+            help_attrs = (
+                f' data-canvas-href="{html_lib.escape(help_canvas_href, quote=True)}" data-canvas-target="_top"'
+                if help_canvas_href else ""
+            )
+            help_link = (
+                '<nav class="orientation-support" aria-label="Course support">'
+                f'<a href="{html_lib.escape(help_href, quote=True)}"{help_attrs}>'
+                'How to arrange a check-in or request written feedback</a></nav>'
+            )
         page_header = f'''<header class="orientation-brand">{header_brand}</header>
     <h1 class="orientation-title">{html_lib.escape(course_meta["title"])}</h1>
     <section class="orientation-card" aria-labelledby="orientation-heading">
       <p class="orientation-label">Before week 1 · Sprint 0</p>
-      <h2 id="orientation-heading">Get ready for your first trial</h2>
+      <h2 id="orientation-heading">Get set up for your first sprint</h2>
       <p>{html_lib.escape(course_meta["lead"])}</p>
       <a class="orientation-action" href="{html_lib.escape(href, quote=True)}"{attrs}>Open the welcome page <span aria-hidden="true">→</span></a>
     </section>
+    {help_link}
     <h2 class="sprints-heading">Course modules</h2>'''
         home_styles += """
       .page {max-width:920px;padding:24px 28px 36px;}
@@ -1766,7 +1786,21 @@ def _career_homepage_document(
       .orientation-action {display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:12px 24px;margin-top:18px;border-radius:5px;background:#24577b;color:white;font-weight:600;}
       .orientation-action:hover {color:white;background:#194a6c;text-decoration:underline;}
       .orientation-action:focus-visible {outline:3px solid #24577b;outline-offset:4px;}
-      .sprints-heading {margin:30px 0 12px;font-size:21px;}
+      .orientation-support {margin-top:12px;}
+      .orientation-support a {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;}
+      .sprints-heading {margin:20px 0 12px;font-size:21px;}
+      .module {border:0;border-radius:0;border-bottom:1px solid var(--course-border);margin-bottom:0;overflow:visible;}
+      .module-head {background:transparent;padding:12px 0;min-height:64px;}
+      .module-head .name {font-size:16px;color:var(--course-accent);}
+      .module-head .support-milestone {display:block;color:var(--course-muted);font-size:13px;font-weight:400;}
+      .module-head .tag {font-size:14px;color:var(--course-muted);}
+      .module-head .chev {display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--course-border);border-radius:5px;}
+      .module-head .chev {font-size:14px;}
+      .module-head:hover {background:var(--course-soft);}
+      .goal,.prereq,.items {margin-left:4px;}
+      .item .title a,.item .meta {overflow-wrap:anywhere;}
+      .item .title a {text-decoration:underline;text-underline-offset:3px;}
+      .page-footer {flex-wrap:wrap;font-size:14px;}
       @media(max-width:520px){.page,.orientation-card{padding:18px;}.orientation-title{font-size:24px;}.orientation-card h2{font-size:22px;}}
         """
     return f"""<!doctype html>
@@ -2045,18 +2079,28 @@ def _render_career_course_index(
                 manifest,
                 state,
                 first=index == 1,
+                include_support_milestone=course_key == "course2",
             )
         )
     orientation_link = None
-    if course_key == "course2" and 0 in visible_sprints and items_by_sprint[0]:
-        path, first = min(items_by_sprint[0], key=lambda entry: entry[1].get("position", 0))
-        entry = _state_entry_for_artifact(path, manifest_path, first, state or manifest)
-        orientation_link = (f"{_artifact_course_relative_path(first)}?context=web",
-                            _canvas_item_url(manifest, first, entry))
+    checkin_help_link = None
+    if course_key == "course2" and 0 in visible_sprints:
+        for path, fm in items_by_sprint[0]:
+            slug = fm["slug"]
+            if slug not in {"welcome-to-cis-502", "prepare-for-your-kickoff"}:
+                continue
+            entry = _state_entry_for_artifact(path, manifest_path, fm, state or manifest)
+            link = (f"{_artifact_course_relative_path(fm)}?context=web",
+                    _canvas_item_url(manifest, fm, entry))
+            if slug == "welcome-to-cis-502":
+                orientation_link = link
+            else:
+                checkin_help_link = link
     document = _career_homepage_document(
         course_meta,
         "\n".join(modules),
         orientation_link=orientation_link,
+        checkin_help_link=checkin_help_link,
         progress_endpoint=hosted_config_from_manifest(manifest).progress_endpoint,
     )
     if homepage and homepage.get("schedule"):
