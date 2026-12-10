@@ -134,6 +134,25 @@ def _table_row(task_id: str, repeat: int, field: dict, *, with_evidence: bool,
             f'Your answer for {label}</label>{answer}</td>{status}</tr>')
 
 
+PEOPLE_CHECKLIST = (
+    'Use roles, not names, for example "incoming lead" or "my manager."',
+    'Write other people\'s words as a labeled paraphrase, such as "Paraphrase, incoming lead: ...". No direct quotes.',
+    'Leave out contact details, workplace names and anything else that would identify someone.',
+    'Keep what the person did or said separate from your explanation of why.',
+)
+
+
+def _people_check(item: dict, where: str, ident: str) -> str:
+    """Self-check shown instead of AI feedback where a field reports on other people.
+
+    Nothing typed in these fields is sent to the feedback service, so the checklist is the review."""
+    items = ''.join(f'<li>{html.escape(line)}</li>' for line in (*PEOPLE_CHECKLIST, *item.get('self_check', [])))
+    return (f'<div class="walk-people-check" id="walk-people-check-{html.escape(ident, quote=True)}">'
+            f'<p><strong>Check this yourself.</strong> AI feedback is off for {where} because it asks about other '
+            'people, so nothing you write there is sent to the AI service. It still saves and goes into your Word '
+            f'document.</p><ul>{items}</ul></div>')
+
+
 def _source_table(task: dict, *, has_feedback: bool,
                   labels: tuple[tuple[str, str], ...] = GUIDANCE_LABELS,
                   field_names_only: bool = False) -> str:
@@ -148,6 +167,7 @@ def _source_table(task: dict, *, has_feedback: bool,
     header = f'<thead><tr>{headings}</tr></thead>' if task.get('header_rows', 1) else ''
     rows = []
     controls = []
+    people_rows = []
     response_number = 0
     for row in task['rows']:
         cells = []
@@ -155,7 +175,11 @@ def _source_table(task: dict, *, has_feedback: bool,
         if response_row:
             response_number += 1
         row_label = row.get('label') or f'Row {response_number}'
-        feedback_key = html.escape(f'{ident}.{row["id"]}', quote=True) if response_row and has_feedback else ''
+        withheld = bool(response_row and has_feedback and row.get('reports_on_people'))
+        if withheld:
+            people_rows.append(row)
+        feedback_key = (html.escape(f'{ident}.{row["id"]}', quote=True)
+                        if response_row and has_feedback and not withheld else '')
         feedback_result_id = f'walk-feedback-{ident}-{row["id"]}' if feedback_key else ''
         for column_index, (column, cell) in enumerate(zip(columns, row['cells'])):
             if column_index == 0 and field_names_only and cell['text']:
@@ -186,6 +210,10 @@ def _source_table(task: dict, *, has_feedback: bool,
                             f'aria-label="Get AI feedback on {html.escape(row_label, quote=True)}" '
                             f'aria-controls="{feedback_result_id}" disabled>'
                             f'<span>AI feedback</span><small>{html.escape(row_label)}</small></button></div>')
+            if withheld and column_index == len(columns) - 1:
+                classes.append('walk-feedback-anchor')
+                content += ('<div class="walk-row-feedback-control walk-row-feedback-off">'
+                            f'<span>No AI feedback</span><small>{html.escape(row_label)}: checklist below</small></div>')
             cell_class = f' class="{" ".join(classes)}"' if classes else ''
             cells.append(f'<td{cell_class}>{content}</td>')
         row_class = 'walk-source-response-row' if response_row else 'walk-source-static-row'
@@ -196,7 +224,7 @@ def _source_table(task: dict, *, has_feedback: bool,
                 f'<p id="{feedback_result_id}" class="walk-feedback" '
                 f'data-walk-feedback-result="{feedback_key}" role="status" '
                 'aria-live="polite"></p></div>')
-    scroll_class = 'walk-table-scroll walk-table-with-feedback' if controls else 'walk-table-scroll'
+    scroll_class = 'walk-table-scroll walk-table-with-feedback' if controls or people_rows else 'walk-table-scroll'
     help_text = ('Use this table as a reference.' if task.get('read_only') else
                  'Write in the open cells. Use the AI feedback control beside a row after you write in it.'
                  if controls else 'Write in the open cells. Each row grows as you type.')
@@ -208,7 +236,14 @@ def _source_table(task: dict, *, has_feedback: bool,
              f'<tbody>{"".join(rows)}</tbody></table></div>')
     feedback = (f'<section class="walk-row-feedback-results" aria-label="AI feedback results">'
                 f'{"".join(controls)}</section>' if controls else '')
-    return table + feedback
+    people = ''
+    if people_rows:
+        names = [f'“{row["label"]}”' for row in people_rows]
+        where = ('the row ' + names[0]) if len(names) == 1 else (
+            'the rows ' + ', '.join(names[:-1]) + ' and ' + names[-1])
+        extra = {'self_check': [line for row in people_rows for line in row.get('self_check', [])]}
+        people = _people_check(extra, where, ident)
+    return table + feedback + people
 
 
 def _repeated_step(task: dict, number: int, teaching: str, response: str, guide: str) -> str:
@@ -239,7 +274,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
         self_check = (f'<details class="walk-check"><summary>What to check in your work</summary>'
                       f'<ul>{criteria}</ul></details>') if criteria else ''
         has_feedback = (bool(config.get('feedback_endpoint')) and task.get('feedback_enabled', True)
-                        and not task.get('read_only'))
+                        and not task.get('read_only') and not task.get('reports_on_people'))
         kind = task.get('kind', 'response')
         repeated = ident in group_ids
         if kind == 'table':
@@ -266,6 +301,8 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
             key = html.escape(ident, quote=True)
             feedback = (f'<button type="button" data-walk-feedback="{key}" data-checkpoint="{key}" disabled>Get AI feedback</button>'
                         f'<p class="walk-feedback" data-walk-feedback-result="{key}" role="status" aria-live="polite"></p>') if has_feedback else ''
+            if task.get('reports_on_people') and config.get('feedback_endpoint'):
+                feedback = _people_check(task, 'this response', ident)
             response = f'''<label class="walk-field" for="walk-{key}"><span>Your response</span>
 <textarea id="walk-{key}" data-walk-answer="{key}" maxlength="16000" rows="6"></textarea></label>
 {feedback}'''

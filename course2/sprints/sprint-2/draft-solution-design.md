@@ -94,6 +94,9 @@ guided_assignment:
     - The requirement is linked to the part of the version that serves it.
   - id: challenge
     kind: response
+    reports_on_people: true
+    self_check:
+    - 'Say which question came from the Dojo, which from your instructor, and which decision was yours.'
     prompt: Explain one decision after two challenges
     instruction_section: One design decision
     criteria:
@@ -140,6 +143,9 @@ guided_assignment:
         avoid: Choosing the easiest assumption to test instead of the one that would do the most damage.
     - id: tested
       label: Rough test and what happened
+      reports_on_people: true
+      self_check:
+      - 'Report what the person did, or what the record shows, separately from what you expected.'
       cells:
       - text: 'Rough test and what happened
 
@@ -168,23 +174,25 @@ guided_assignment:
       cells:
       - text: 'The two signals for the first real use
 
-          Which outcome and assumption signals will you watch in real use, kept or revised after the rough test,
-          and what is your baseline?'
+          Which outcome and assumption signals will you watch in real use, kept or revised after the rough test?
+          Give your baseline and your prediction for the outcome.'
       - text: ''
         response: true
       guidance:
         example: 'Outcome: follow-up messages per shift, baseline three per shift over two comparable shifts.
-          Assumption: cards read before the first question, out of cards offered. Unchanged after the test.'
+          Prediction: two or fewer per shift over the first two shifts with the card. Assumption: cards read before
+          the first question, out of cards offered. Unchanged after the test.'
         avoid: Folding both into one measure. Fewer messages cannot show that anyone read the card.
     criteria:
     - Three to five assumptions each have a quick check marked planned or tried.
     - The rough test reports what a person did or what a record shows, separate from what you expected.
-    - The result names what it supports and what remains unknown. Two distinct signals and a baseline carry into
-      real use.
+    - The result names what it supports and what remains unknown. Two distinct signals, a baseline and a prediction
+      are recorded before the first real use.
   final_check:
   - Show one feasible version, who it asks for effort and the requirement it serves.
   - Show what AI and your instructor challenged and what you decided.
-  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals into Sprint 3.
+  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals and your
+    prediction into Sprint 3.
 allowed_extensions:
 - docx
 ---
@@ -199,7 +207,7 @@ Walk through one ordinary use of the version you can make in hours, one field at
 
 ## One design decision
 
-Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names before you request feedback. If your instructor challenge hasn't happened yet, request written comments in Canvas Inbox and note the date you asked.
+Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names. AI feedback is off for this step because it reports what other people said; use the checklist under the box. If your instructor challenge hasn't happened yet, request written comments in Canvas Inbox and note the date you asked.
 
 **Worked example.** The Dojo suggested adding an instructions field. The instructor asked where the incoming lead looks first. The designer kept the card to two fields because outgoing leads have little time, and tested whether anyone could find it. A question about visibility changed the test, even though the card stayed the same.
 
@@ -209,4 +217,4 @@ Pair each of your top three to five assumptions with a quick way to check it, an
 
 For example, a lead who finds a card **after a prompt** shows that its words may be clear, while discovery remains uncertain. On the next shift, record whether the lead finds it unprompted. Count follow-up questions separately. If a rough test has yet to happen, leave those rows open, run a small safe check, then return to finish this task.
 
-For the last row, open **Own your progress · First draft of the plan** at Step 2, **Choose two signals and name your uncertainty**. Keep both signals as they were or revise them after the test, and keep this file handy in Sprint 3. You'll compare real use with what you expected here.
+For the last row, open **Own your progress · First draft of the plan** at Step 2, **Choose two signals, predict the outcome and name your uncertainty**, row “Your prediction.” Keep both signals as they were or revise them after the test. Copy your prediction, or revise it and say why, before the first real use. Keep this file handy in Sprint 3. In Sprint 4 you'll copy this prediction beside what actually happened, so leave it as written once real use begins.

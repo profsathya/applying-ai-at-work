@@ -31,13 +31,16 @@ guided_assignment:
   tasks:
   - id: story
     kind: response
+    reports_on_people: true
+    self_check:
+    - 'Connect the original need, the version, what someone did and the result your evidence supports.'
+    - 'If you link a recording, say which moment to watch.'
     prompt: Part 1 · Tell the story of one real use
     instruction_section: Show the solution in context
     criteria:
     - The written or recorded story connects the original need, the actual version, what someone did and the result
       you can support.
     - Other people’s words appear as labeled paraphrases with names removed.
-    feedback_enabled: true
   - id: evidence
     kind: table
     prompt: Part 1 · Connect each piece of evidence to a claim
@@ -110,13 +113,15 @@ guided_assignment:
     feedback_enabled: true
   - id: reflection
     kind: response
+    reports_on_people: true
+    self_check:
+    - 'Write it yourself. Say what changed, what is still open and what your stakeholder said, or what you noticed as the only user.'
     prompt: Part 2 · What judgment was yours?
     instruction_section: Reflect in your own words
     criteria:
     - Say what changed, what is still open and what your stakeholder said (or what you noticed as the only user).
     - Explain a decision that was yours, a tradeoff and where your ideas came from, including a moment you and AI
       differed or you changed course, and what you would take on next.
-    feedback_enabled: true
   final_check:
   - My DOCX contains both my story (or an accessible recording link) and the reflection I wrote myself.
   - Two or three items show what was tried and what the evidence supports, each inserted after export or linked.
@@ -132,7 +137,7 @@ Open your own outline, the version you tried, your project log and **Here’s wh
 
 ## Show the solution in context
 
-Start with your own outline. Introduce the problem and who experienced it. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use. If you include what someone said, paraphrase it and remove names before you request feedback.
+Start with your own outline. Introduce the problem and who experienced it. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use. If you include what someone said, paraphrase it and remove names. AI feedback is off for the story and the reflection because they report on other people; check them with the list under each box.
 
 Write the story here, or enter the full link to your short recorded story and a sentence telling the viewer what to watch. Store the recording on a drive you already use, share it with your instructor only, and test the link in a private browser window. A filename alone will not give your reader access.
 

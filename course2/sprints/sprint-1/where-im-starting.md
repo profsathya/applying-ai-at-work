@@ -64,6 +64,9 @@ guided_assignment:
         avoid: Naming the direction without an action. "Watch and measure" is the plan; the shift you watched is what you did.
     - id: finding
       label: What you found or what blocked you
+      reports_on_people: true
+      self_check:
+      - 'Say what you saw, heard or read, and label anything someone told you as a paraphrase.'
       cells:
       - text: 'What you found or what blocked you
 
@@ -120,4 +123,4 @@ Open your CIS 501 **Readiness Report** at **Part 5: My direction**, the current 
 
 A volunteer left 501 planning to watch one shift change. “The lead skipped the old checklist during Tuesday’s handoff” is something they saw. “The checklist is too long” is their explanation, which they still need to check. They kept the problem and began counting follow-up messages per shift.
 
-Use a sentence or two in each row. If you switch problems, label the new starting point. If your action is blocked, say what you tried, the obstacle and the next check you can reach. If a row repeats what someone told you, write a labeled paraphrase and leave out names before you request feedback. You will return to this document when you compare solutions in week 2.
+Use a sentence or two in each row. If you switch problems, label the new starting point. If your action is blocked, say what you tried, the obstacle and the next check you can reach. If a row repeats what someone told you, write a labeled paraphrase and leave out names. AI feedback is off for the row “What you found or what blocked you,” so check it with the list under the table. You will return to this document when you compare solutions in week 2.
