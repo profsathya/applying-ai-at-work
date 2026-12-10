@@ -16,6 +16,8 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
+  criteria_open: true
+  stacked_tables: true
   purpose: Choose a direction you can try and explain why it fits your evidence and constraints.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1

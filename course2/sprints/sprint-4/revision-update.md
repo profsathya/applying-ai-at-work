@@ -16,6 +16,8 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
+  criteria_open: true
+  stacked_tables: true
   purpose: Use one recent trial or obstacle to decide what to check next.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1

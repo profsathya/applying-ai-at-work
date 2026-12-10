@@ -155,7 +155,7 @@ def _people_check(item: dict, where: str, ident: str) -> str:
 
 def _source_table(task: dict, *, has_feedback: bool,
                   labels: tuple[tuple[str, str], ...] = GUIDANCE_LABELS,
-                  field_names_only: bool = False) -> str:
+                  field_names_only: bool = False, stacked: bool = False) -> str:
     ident = task['id']
     columns = task['columns']
     minimum_width = len(columns) * 180
@@ -200,8 +200,11 @@ def _source_table(task: dict, *, has_feedback: bool,
                             f'<textarea id="{control_id}" data-walk-answer="{key}" maxlength="16000"'
                             f' rows="2"{placeholder}></textarea>')
             classes = []
+            label_attr = ''
             if cell.get('response'):
                 classes.append('walk-source-input-cell')
+                if stacked:
+                    label_attr = f' data-label="{html.escape(column["label"], quote=True)}"'
             if feedback_key and column_index == len(columns) - 1:
                 classes.append('walk-feedback-anchor')
                 content += (f'<div class="walk-row-feedback-control"><button type="button" '
@@ -215,7 +218,7 @@ def _source_table(task: dict, *, has_feedback: bool,
                 content += ('<div class="walk-row-feedback-control walk-row-feedback-off">'
                             f'<span>No AI feedback</span><small>{html.escape(row_label)}: checklist below</small></div>')
             cell_class = f' class="{" ".join(classes)}"' if classes else ''
-            cells.append(f'<td{cell_class}>{content}</td>')
+            cells.append(f'<td{cell_class}{label_attr}>{content}</td>')
         row_class = 'walk-source-response-row' if response_row else 'walk-source-static-row'
         rows.append(f'<tr class="{row_class}">' + ''.join(cells) + '</tr>')
         if feedback_key:
@@ -225,8 +228,11 @@ def _source_table(task: dict, *, has_feedback: bool,
                 f'data-walk-feedback-result="{feedback_key}" role="status" '
                 'aria-live="polite"></p></div>')
     scroll_class = 'walk-table-scroll walk-table-with-feedback' if controls or people_rows else 'walk-table-scroll'
+    if stacked:
+        scroll_class += ' walk-table-stacked'
+    row_control = 'Use the AI feedback button for a row' if stacked else 'Use the AI feedback control beside a row'
     help_text = ('Use this table as a reference.' if task.get('read_only') else
-                 'Write in the open cells. Use the AI feedback control beside a row after you write in it.'
+                 f'Write in the open cells. {row_control} after you write in it.'
                  if controls else 'Write in the open cells. Each row grows as you type.')
     table = (f'<p class="walk-table-help">{help_text}</p>'
              '<p class="walk-table-scroll-hint">Scroll sideways to see all columns.</p>'
@@ -271,7 +277,8 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
         teaching = task_sections.get(ident, '')
         teaching = re.sub(r'^\s*<h2(?:\s[^>]*)?>.*?</h2>', '', teaching, count=1, flags=re.IGNORECASE | re.DOTALL)
         criteria = ''.join(f'<li>{html.escape(item)}</li>' for item in task.get('criteria', []))
-        self_check = (f'<details class="walk-check"><summary>What to check in your work</summary>'
+        check_open = ' open' if config.get('criteria_open') else ''
+        self_check = (f'<details class="walk-check"{check_open}><summary>What to check in your work</summary>'
                       f'<ul>{criteria}</ul></details>') if criteria else ''
         has_feedback = (bool(config.get('feedback_endpoint')) and task.get('feedback_enabled', True)
                         and not task.get('read_only') and not task.get('reports_on_people'))
@@ -279,7 +286,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
         repeated = ident in group_ids
         if kind == 'table':
             response = _source_table(task, has_feedback=has_feedback, labels=label_pairs,
-                                     field_names_only=repeated)
+                                     field_names_only=repeated, stacked=bool(config.get('stacked_tables')))
         elif kind == 'group':
             labels = task.get('repeat_labels') or [f'Entry {i}' for i in range(1, task['repeat_count'] + 1)]
             entries = []
@@ -411,6 +418,8 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
     docx_script = (ASSETS / 'walkthrough-docx.js').read_text() if config.get('export_filename') else ''
     table_script = (ASSETS / 'walkthrough-tables.js').read_text() if has_table else ''
     step_style = f"<style>{(ASSETS / 'walkthrough-steps.css').read_text()}</style>" if group_ids else ''
+    if config.get('stacked_tables'):
+        step_style += f"<style>{(ASSETS / 'walkthrough-stacked-tables.css').read_text()}</style>"
     step_script = f"<script>{(ASSETS / 'walkthrough-steps.js').read_text()}</script>" if group_ids else ''
     plain_output = ('<details class="walk-plain-output"' + (' hidden' if word_upload else '') + '><summary>Plain text backup</summary>'
                     '<label for="walk-output">Your assembled responses as text</label><textarea id="walk-output" readonly rows="12"></textarea></details>'

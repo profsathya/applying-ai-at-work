@@ -16,6 +16,8 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
+  criteria_open: true
+  stacked_tables: true
   purpose: Use evidence from a real trial to judge the assumption and explain a change or a decision to keep the
     version.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback

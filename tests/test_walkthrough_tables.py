@@ -205,6 +205,33 @@ class WalkthroughTableTests(unittest.TestCase):
         task['rows'][1]['cells'].pop()
         self.assertTrue(any('column count' in error for error in validate_guided_assignment('fixture', fm)))
 
+    def test_stacked_tables_and_open_criteria_are_opt_in(self):
+        task = candidate_task()
+        config = {'version': '1', 'presentation': 'walkthrough', 'export_filename': 'candidate-log.docx',
+                  'feedback_endpoint': 'https://example.invalid/.netlify/functions/walkthrough-feedback',
+                  'feedback_protocol': 'walkthrough-v1',
+                  'tasks': [task]}
+        fm = {'type': 'assignment', 'title': 'Candidate Log', 'artifact_id': 'candidate-log-example',
+              'submission_type': 'text_entry', 'delivery_mode': 'guided_assignment',
+              'walkthrough_after': 'source-example', 'guided_assignment': config}
+        default = render_walkthrough_body(fm, '', {})
+        for marker in ('walk-table-stacked', 'data-label=', 'walk-row-feedback-control { position: static'):
+            self.assertNotIn(marker, default)
+        self.assertIn('Use the AI feedback control beside a row', default)
+        self.assertIn('<details class="walk-check"><summary>', default)
+        config.update(stacked_tables=True, criteria_open=True)
+        jsonschema.validate(config, load_schema('frontmatter')['properties']['guided_assignment'])
+        self.assertEqual(validate_guided_assignment('fixture', fm), [])
+        opted = render_walkthrough_body(fm, '', {})
+        self.assertIn('walk-table-scroll walk-table-with-feedback walk-table-stacked', opted)
+        self.assertIn('data-label="The situation"', opted)
+        self.assertIn('walk-row-feedback-control { position: static', opted)
+        self.assertIn('Use the AI feedback button for a row', opted)
+        self.assertIn('<details class="walk-check" open><summary>', opted)
+        config['presentation'] = 'standard'
+        errors = validate_guided_assignment('fixture', fm)
+        self.assertTrue(any('stacked_tables requires walkthrough' in error for error in errors))
+
     def test_non_table_walkthrough_submission_routes(self):
         task = {'id': 'reflection', 'kind': 'response', 'prompt': 'Reflect',
                 'criteria': ['Be specific.']}
