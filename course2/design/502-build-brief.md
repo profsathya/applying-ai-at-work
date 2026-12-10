@@ -20,7 +20,32 @@ Open decision for the header of each record: whether the student sees the points
 
 ## 2. Self-check records
 
-(Pending. Sprint 1 lines proposed to Leslie 9 December; the rest follow in order.)
+Sprint 1 settled with Leslie, 10 December. Sprints 2 to 5 pending.
+
+### Sprint 1. Options and direction, 50 points
+
+Graded at the end of Sprint 1. The zero-point "Where I'm starting" check-in in week 1 carries the 501 direction follow-through (did you do the quick look your Readiness Report said you would, and what did it tell you) and whether the problem still holds after the break; neither is scored here.
+
+Gate: fewer than two options, or no direction chosen, is not a pass, whatever the other lines score.
+
+| # | On the page | Pts | 3 rung (pts) | 1 rung (pts) | Rank | Tag |
+|---|---|---|---|---|---|---|
+| 1 | You compared two or three options, each a different way to close the gap, and each says in a sentence what would happen and when. | 14 | Two options, but one is the same idea in different clothes, or one is a label with no how. Each option should change something different, and say what happens. (10) | One option, or none says how it would work. (3) | 2 | completeness |
+| 2 | You chose a direction and said why this option over the others, pointing to the requirements it meets that they do not. | 18 | A choice with a reason, but the others are not compared, or no requirement is pointed to. A choice is only a choice against something. (13) | A choice with no reason, or the reason is a feeling or "AI recommended it." (4) | 1 | judgment |
+| 3 | You name any people or tools this solution depends on you having access to, and whether you have that access now. | 8 | Named, but without saying whether you have it. The gap between "my partner" and "my partner has agreed" is the point. (6) | Missing. (2) | 4 | specificity |
+| 4 | You identify a specific metric that should be different once your solution is working, and say where that metric stands today. | 10 | A metric is named but not where it stands today, or what is named cannot be counted or measured. (7) | No metric. (2) | 3 | honesty |
+
+Total 50. Passing 35. Partial on every line gives 36. Four lines, under the guide's target of five, because the item is a decision, not a document.
+
+Grading note. A line tests only what is on the page in front of the grader. Where the sprint wants students to use earlier work (start from the 4c rows of the Integrated Problem Document), the page says where to look and the sample shows it; the line tests the result, not the source. Two reasonable options that appear nowhere in the student's 501 work are not marked down. Read for meaning. Rungs only.
+
+Page guidance that goes with the lines, not scored: this is the first time the course asks for a solution, and 501 kept them away from solutions on purpose, so say so; start from the 4c rows, since each one that met most requirements is half an option ("adopt this and add what it misses"); a solution can be a routine, an agreement between people, a practice plan, a tool you adopt, or a decision, and the sample shows a non-tool option; "metric" gets a plain gloss and three examples (months over budget, deadlines missed, pauses to translate in a debate); the metric can change in Sprint 2 when the plan is written, so no one is locked in by a week-1 guess; costs and benefits wait for Sprint 2; time estimates are not asked for.
+
+Decisions on the way to these lines (Leslie, 10 December): "drawn from what already exists in 501" is page guidance, not a scoring test, because the grader cannot check provenance without the 501 document open and should not dock new ideas. "Go and look" (checking the chosen option) moved to Sprint 2, because a student cannot know what to check until the plan exists; in Sprint 1 the look available is at the problem, and the zero-point check-in carries it. "Over the strongest alternative" became "over the others," since one alternative was a floor, not a ceiling. "One thing that should be different" became "a specific metric," which rules out feelings.
+
+### Sprints 2 to 5
+
+(Pending. Sprint 2, Draft solution design, next: the arc names eight things for five lines, so the first decision is which merge.)
 
 ## 3. Exemplar pages and the moves to reproduce
 
