@@ -315,7 +315,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                            'Submit Assignment. Saving or downloading here does not submit your work.')
         if word_upload and frontmatter.get('allowed_extensions') == ['docx']:
             intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
-                     'Use Get AI feedback to check a draft, then revise it in your own words. Share only anonymized information with the feedback service.')
+                     'Write your own answer first. Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.')
             final_direction = ('Select Download as Word document. Open the DOCX to check your answers. Put any required '
                                'evidence, including images or instructor-accessible links, inside this document. In Canvas, '
                                'select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment '

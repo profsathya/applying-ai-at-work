@@ -1,5 +1,6 @@
-CIS 502 | One-page restart brief
-Use this if your 501 documents are missing, outdated or hard to find.
+CIS 502 | Restart brief
+Use this if you are new to this sequence, your 501 documents are missing
+or outdated, or you are returning with a changed problem.
 Keep it on your own device. Rough notes are enough; mark gaps unknown.
 
 1. The problem now
@@ -20,8 +21,8 @@ Which requirement did an existing approach meet? Which did it miss?
 
 6. My next check
 What was my readiness verdict? Choose a useful first move: read up,
-look at what exists, talk to someone, watch and measure, or try
-something small. What result could change my choice of solution?
+investigate what's out there, talk to someone, watch and measure, or
+try something small. What result could change my choice of solution?
 
 7. Bring to kickoff
 What is ready? What did I try? Where am I stuck? What do I want to ask?

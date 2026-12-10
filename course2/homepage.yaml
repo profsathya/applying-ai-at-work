@@ -8,7 +8,7 @@ modules:
   title: Sprint 0 · Get set up
   tag: Before week 1
   open: true
-  goal: Set up your private 502 Dojo and decide what to bring to the kickoff.
+  goal: Set up your private 502 Dojo, gather your 501 work or restart brief, and arrange your week-1 kickoff.
   prereq: Before week 1. Nothing to submit.
   groups:
   - label: Work through these in order
@@ -24,14 +24,15 @@ modules:
   tag: Weeks 1–2
   open: false
   goal: Check your 501 direction against current evidence and choose a solution you have the resources to try.
-  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report.
+  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report, or the Sprint 0 restart brief
+    if you are new to this sequence or missing a file.
   groups:
   - label: Work through these in order
     items:
     - slug: return-to-your-problem
       meta: Teaching page
     - slug: where-im-starting
-      meta: Required check-in · Zero points
+      meta: Required check-in · Not counted in your grade
     - slug: compare-ways-to-close-the-gap
       meta: Teaching page
     - slug: options-and-direction
@@ -41,14 +42,14 @@ modules:
   tag: Weeks 3–4
   open: false
   goal: Turn the chosen direction into a first design and test its riskiest assumption before you invest.
-  prereq: Bring the option you chose and the requirement it should meet.
+  prereq: Bring the option you chose, the requirement it should meet and your project log.
   groups:
   - label: Work through these in order
     items:
     - slug: plan-a-version-you-can-try
       meta: Teaching page
     - slug: first-draft-of-the-plan
-      meta: Required check-in · Zero points
+      meta: Required check-in · Not counted in your grade
     - slug: challenge-the-plan
       meta: Teaching page
     - slug: draft-solution-design
@@ -58,14 +59,14 @@ modules:
   tag: Weeks 5–6
   open: false
   goal: Put a first version into real use and show what you observed.
-  prereq: Bring your challenged design, early test and two signals.
+  prereq: Bring your Draft solution design, with its rough test and two signals, and your project log.
   groups:
   - label: Work through these in order
     items:
     - slug: get-ready-for-the-first-trial
       meta: Teaching page
     - slug: own-your-progress-first-trial-update
-      meta: Required check-in · Zero points
+      meta: Required check-in · Not counted in your grade
     - slug: follow-the-first-real-use
       meta: Teaching page
     - slug: heres-my-first-version
@@ -75,14 +76,14 @@ modules:
   tag: Weeks 7–8
   open: false
   goal: Use the same outcome and assumption measures to decide what to change or keep.
-  prereq: Keep using the version you showed in Sprint 3 and bring your dated updates.
+  prereq: Keep using the version from Here’s my first version and record each new use in your project log.
   groups:
   - label: Work through these in order
     items:
     - slug: compare-the-trial-with-your-plan
       meta: Teaching page
     - slug: revision-update
-      meta: Required check-in · Zero points
+      meta: Required check-in · Not counted in your grade
     - slug: choose-the-next-change
       meta: Teaching page
     - slug: what-i-changed-and-why
@@ -92,7 +93,7 @@ modules:
   tag: Weeks 9–10
   open: false
   goal: Show your actual solution, the evidence from use and the judgment you contributed.
-  prereq: Reuse your design, first version, trial evidence and change report.
+  prereq: Bring your project log and Here’s what I changed and why from Sprint 4.
   groups:
   - label: Work through these in order
     items:

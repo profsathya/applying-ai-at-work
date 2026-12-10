@@ -13,4 +13,4 @@ submission_type: none
 
 # Sprint 4 · Change the solution using evidence
 
-Use what people actually did with your first version to decide what should change. Keep the evidence that supports your decision for the final story.
+Use what people actually did with your first version to decide what should change. Keep the evidence that supports your decision in your project log for the final story.
