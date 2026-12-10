@@ -11,3 +11,7 @@ The [authoring review](reports/authoring/20261209T195330Z-cis502-designing-solut
 ## December 9, 2026 walkthrough and media revision
 
 The nine existing submissions now use short guided DOCX walkthroughs with live AI feedback. Four check-ins retain zero course weight. Staff score all nine privately and post the separate Complete/Incomplete mark and a written comment in Canvas. All three instructional films now use the existing instructor voice profile, timed captions and an on-page transcript. The [revision review](reports/authoring/20261209T203434Z-cis502-walkthrough-revision.md) records the final tests. Course 286 remains unpublished.
+
+## December 10, 2026 third review
+
+A third pass compared every 502 item with the strongest 501 walkthroughs, Leslie's arc tab and its comment threads. Sprint 4 now requires a real use after Sprint 3, the fictional example follows one consistent timeline, every walkthrough field asks one question with an example and a trap to avoid, check-ins are dated, and the Sprint 5 reflection uses Leslie's prompts. The [publish run](https://github.com/profsathya/applying-ai-at-work/actions/runs/48590284829) updated 26 items. Student View confirmed the 22-item path, DOCX acceptance, PDF rejection and Complete/Incomplete display without numeric scores; the Test Student was reset. The [review record](reports/authoring/20261210T163414Z-cis502-third-pass-review.md) lists the checks and what remains. Course 286 remains unpublished.
