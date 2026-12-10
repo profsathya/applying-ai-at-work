@@ -14,7 +14,7 @@ completion_requirement: must_view
 
 # Welcome to CIS 502
 
-Bring the problem you framed in CIS 501. By week 10 you will have tried a version in a real situation, yourself or with the people it is for, and can show what happened. If it fell short, you can show where it broke down and what you learned.
+Bring the problem you framed in CIS 501, or start with the [restart brief](artifact:cis502-prepare-for-your-kickoff) if you don’t have that work. By week 10 you will have tried a version in a real situation, yourself or with the people it is for, and can show what happened. If it fell short, you can show where it broke down and what you learned.
 
 ```video
 {"src":"assets/welcome.mp4","title":"From a problem to a trial","captions":"assets/welcome.vtt"}
@@ -46,6 +46,12 @@ Short **Own your progress** assignments prepare you for those conversations. The
 
 You can revise after feedback. To pass the course, every sprint deliverable must meet its requirements. Keep track of your progress in Canvas Modules and return to an assignment to submit a revision.
 
-For each later hand-in, write your own answer inside the Canvas walkthrough first. As in 501, you think first and bring something tangible. **Get AI feedback** is optional: it asks a question about a draft you have already written, and it does not grade your work. You decide what to revise, in your own words. Then download one Word document (.docx), open it to check that your evidence is there, and upload that file in Canvas. You can put a screenshot or a private, instructor-accessible video link inside the document.
+## How to turn in a Canvas Walkthrough
 
-Before week 1, set up a separate 502 Dojo, gather your 501 work and arrange your kickoff. **There is no Sprint 0 assignment.**
+**Can I finish later?** Yes. Write in the walkthrough; the draft stays in the same browser on the same device if storage is available. Before switching devices, download a Word copy. **Get AI feedback** is optional. It can ask you about a draft, but it doesn’t submit or grade your work.
+
+**How do I know it went through?** Open the downloaded .docx and check your answers. In the Canvas assignment, choose **Start Assignment** (or **New Attempt**), **File Upload**, then **Submit Assignment**. Look for your filename in the submission details. Seeing your answers in the walkthrough is not a submission receipt.
+
+**Where do I go next?** If there’s no **Next** button, open **Modules**, expand your current sprint and choose the next item. For a check-in you can’t attend live, [ask your instructor for written feedback](artifact:cis502-prepare-for-your-kickoff).
+
+For now, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo) and arrange your kickoff. **There is no Sprint 0 assignment.**

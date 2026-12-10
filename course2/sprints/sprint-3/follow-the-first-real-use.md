@@ -19,16 +19,19 @@ learning_goal: Read a first trial for evidence about both the intended outcome a
 
 Put the version where the next real task happens. Invite the person who would normally do the task, or the group that does it, to use it. With their agreement, watch for one action you named in your **Draft solution design**. If you can't watch, use the record the task already leaves (a message thread, a ticket log, a sign-in sheet, meeting notes), with permission. Afterwards, ask, “Where did you pause?” Record what they actually did or said in your project log, as a labeled paraphrase without names. If you are the only intended user, try it in your own routine and record your own observation. Label who supplied each piece of evidence.
 
-## Keep two observations apart
+## A solo trial that missed its target
 
-The volunteer team’s goal is fewer follow-up messages about ownership. Their riskiest assumption is that an incoming lead will find the card before they ask for help. Those are different questions. Here is their fictional first trial.
+In this fictional shop, the person packing pickup orders is also the person testing the slip. Running an old order through a slip organized by shelf was a **rehearsal**: it showed whether the items fit on the page. Packing five actual pickups on Friday was **real use**: those bags had to go to customers.
 
-| What they watched | What they saw |
-| --- | --- |
-| Follow-up messages over two comparable shifts | Six before the change and four in the first trial. That is three per shift before and two per shift during the trial. |
-| Was the card read before the first follow-up? | One of the two cards was read in time. A lead said the other card was buried in the binder. |
+> **Project log · Friday, week 5 · packer’s own tally**
+>
+> **Version:** Items listed by shelf, with a row of checkboxes at the bottom.
+>
+> **What the packer did:** Used the slip for all five orders, but checked every line before sealing the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
+>
+> **What happened to the orders:** Two of the five sealed bags had to be reopened to add a missing item. The previous five had also needed two reopened. The target was zero of the next five.
 
-The message count fell, but only one card was read in time. Two shifts give the team a reason to try a new location and keep counting. They still cannot tell how much of the change came from the card.
+Five slips on the counter show what the routine produced. They do not tell you *when* the checks happened or whether a bag had to be reopened. The packer’s note answers those questions without copying a single customer order. In your own log, what would let you distinguish using the version from getting the result you wanted?
 
 ## Choose the next move
 

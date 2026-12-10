@@ -27,4 +27,12 @@ In the fictional handoff, the Dojo suggests adding more instructions. The instru
 
 For a quick test, put a sample card where you intend to use it. Ask a willing lead to find the next task without pointing to the card. If they miss it, change the location before investing in a batch of printed cards. If they find it, note the conditions and check again during a busy shift. A rehearsal gives you an early clue. Sprint 3 still asks for real use.
 
+## Try the choice: advice or a test?
+
+**Optional, nothing to submit.** The shop worker can redesign every pickup slip tonight. First, which check would tell the worker whether the slip will be used as intended: (A) ask someone if the sample looks easy to follow, or (B) use one handwritten slip to pack a practice bag from an old order and notice when each line gets marked?
+
+> **B** puts the risky step in reach. If the worker packs the bag, then ticks every line from memory, the design missed its chance to catch a skipped item. A compliment about the layout can't reveal that. If the worker checks as they pack, keep the sample for an ordinary shift. One rehearsal is a clue about the design, not a result from the next five real pickups.
+
+For your own riskiest assumption, what could you see in one small test that would change what you build?
+
 Use [Draft solution design](artifact:cis502-draft-solution-design) to record the decision and the test behind it. In Sprint 3, open its exported file, `cis502-s2-draft-solution-design.docx`, before the first ordinary use so you can compare your prediction with what happened.

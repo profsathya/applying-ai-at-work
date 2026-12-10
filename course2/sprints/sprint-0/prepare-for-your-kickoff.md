@@ -14,7 +14,7 @@ completion_requirement: must_view
 
 # Bring your 501 work to the kickoff
 
-Put the latest copies of these 501 documents somewhere you can open during your week-1 conversation. Use revisions you made after feedback in 501.
+If you have CIS 501 work, open your latest copies, including any revisions you made after feedback. If you are starting without those files or your problem has changed, use the restart brief below instead. Both routes prepare you for the same week-1 conversation.
 
 | Bring | Find the part you will use first |
 |---|---|
@@ -23,7 +23,21 @@ Put the latest copies of these 501 documents somewhere you can open during your 
 | **Readiness Report** | Your verdict, and the direction you chose in **Part 5: My direction**. You may still have conditions to check before a solution decision. |
 | **Learning Plan** (if you have it) | Part D, Results for CIS 502, which you left blank in 501. Record those results in your project log as your 502 checks return them. |
 
-New to this sequence, missing a file, or returning with a changed problem? Use the [restart brief (plain text)](assets/restart-brief.txt). Save a local copy and fill in what you can. Mark gaps *unknown*. A short reconstruction is enough to start the conversation. Nothing to upload.
+## Starting without 501 files
+
+Save a local copy of the [restart brief (plain text)](assets/restart-brief.txt). Use a problem you can observe yourself, even if only one person does the work. Short notes are enough. Mark gaps *unknown*. The filled-in example shows what one shop worker could bring without an earlier course project.
+
+**Worked restart brief · Preparing pickup orders (fictional)**
+
+1. **The problem now.** Yesterday I sealed a pickup bag, then had to reopen it to add an item. The customer waited while I went back to the shelf.
+2. **People and evidence.** I pack the orders and work the pickup counter. I saw the missing item on the printed order when I handed over the bag. I suspect I skip lines when I go back and forth between shelves; I haven't checked that yet.
+3. **Requirements.** Every item on the order needs to reach the customer. I also need to be able to do this alone: I'm the only person on pickup during my shift. How long customers can wait is unknown.
+4. **One conflict.** Reading the whole order again at pickup could catch a missing item. The customer would have to wait while I checked every bag, even a complete one.
+5. **What I've tried.** I already use the printed order. It lists what belongs in the bag, but the lines follow the order the customer added items, so two items on one shelf can be far apart on the page.
+6. **My next check.** Ready to investigate; too early to choose a fix. I'll watch and measure my next five pickups without changing the routine. If I keep finding missing items from the same shelf, I'll look more closely at how I pack them.
+7. **Bring to kickoff.** I have a recent example and the printed slip I've been using. I don't yet know how often I reopen a bag. My question: what should count if I reopen the same order twice?
+
+Keep your brief on your own device. It feeds the first Sprint 1 check-in; there is nothing to upload here.
 
 ## Arrange the kickoff
 

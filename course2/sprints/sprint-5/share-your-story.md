@@ -25,7 +25,7 @@ Build the story around one occasion when your solution was actually used. Show w
 
 1. Set out the solution or a redacted image. Close private tabs and notifications. Put your own outline in front of you.
 2. Use a phone camera or a recorder already on your computer. Show the solution in use, tell the viewer what to look at, and speak the key numbers or observations. You can point the camera at the work and keep your face off screen.
-3. Play the file back. Make sure the work is visible and the sound is understandable. Upload it to a drive you already use (for example your college Google Drive or OneDrive), share it with your instructor only, and test the link in a private browser window. Put the link in your DOCX. A written account is always an option if recording or uploading is difficult.
+3. Play the file back. Make sure the work is visible and the sound is understandable. Upload it to a drive you already use (for example your college Google Drive or OneDrive), give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. Put the link in your DOCX. A written account is always an option if recording or uploading is difficult.
 
 **About the video.** Its example differs from this page: the card moves to the front of the binder rather than the cover, and the tally counts shifts that recorded an owner rather than follow-up messages. “Write your own reflection first” means write it yourself. The video’s “Request feedback on your response” no longer applies: AI feedback is off for the story and the reflection, so check each with the list under its box. In the assignment, Part 1 (story and evidence) still comes before Part 2 (reflection).
 

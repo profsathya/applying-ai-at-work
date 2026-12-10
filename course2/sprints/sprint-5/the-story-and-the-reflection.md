@@ -130,7 +130,7 @@ guided_assignment:
     written in its row.
   - My reflection explains a decision that was mine, a tradeoff, where my ideas came from, a moment AI and I differed
     or I changed course, and what I would take on next.
-  - I tested any links in a private browser window, paraphrased other people’s words and removed private details.
+  - I checked that my instructor has access to any linked files, paraphrased other people’s words and removed private details.
 allowed_extensions:
 - docx
 learning_goal: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
@@ -144,14 +144,14 @@ Open your own outline, the version you tried, your project log and **Here’s wh
 
 Start with your own outline. Introduce the problem and who experienced it. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use. If you include what someone said, paraphrase it and remove names. AI feedback is off for the story and the reflection because they report on other people; check them with the list under each box.
 
-Write the story here, or enter the full link to your short recorded story and a sentence telling the viewer what to watch. Store the recording on a drive you already use, share it with your instructor only, and test the link in a private browser window. A filename alone will not give your reader access.
+Write the story here, or enter the full link to your short recorded story and a sentence telling the viewer what to watch. Store the recording on a drive you already use, give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. A filename alone will not give your reader access.
 
 ## Build the evidence index
 
 Choose two or three items that support the story. In each row, name the item, say what detail it shows and name the one claim that detail supports. Then show the reader how to see it:
 
 - **A screenshot, photo or demo still:** after you download the DOCX, insert the redacted image next to its row and write “inserted after export” in its row.
-- **A video or longer demo:** paste a link your instructor can open, tested in a private browser window.
+- **A video or longer demo:** paste the link to the file you shared with your instructor.
 - **A count or a short note:** write the relevant data in the row itself.
 
 If you have two pieces, leave the third row empty.
