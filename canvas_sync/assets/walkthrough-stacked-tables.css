@@ -1,0 +1,19 @@
+/* Opt-in (guided_assignment.stacked_tables): on phones each source-table row stacks as one card. Answer cells
+   show their column name and the row's AI feedback control sits under the row, so nothing needs sideways
+   scrolling. Pages without the option never load this file. */
+@media (max-width: 650px) {
+  .guided-walkthrough .walk-table-scroll-hint { display: none; }
+  .guided-walkthrough .walk-table-stacked.walk-table-with-feedback { padding-right: 0; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table { min-width: 0; display: block; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table colgroup { display: none; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+  .guided-walkthrough .walk-table-stacked .walk-source-table tbody, .guided-walkthrough .walk-table-stacked .walk-source-table tr,
+  .guided-walkthrough .walk-table-stacked .walk-source-table td { display: block; box-sizing: border-box; width: 100%; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table tr { margin-bottom: 12px; border: 1px solid #aebdc9; border-radius: 7px; overflow: hidden; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table td { border: 0; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table td + td { border-top: 1px solid #d4dee5; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table td.walk-source-input-cell[data-label]::before { content: attr(data-label); display: block; padding: 10px 12px 0; font-size: .83rem; font-weight: 700; color: #47677d; }
+  .guided-walkthrough .walk-table-stacked .walk-source-table td textarea { border: 1px solid #8095a7; border-radius: 5px; background: #fff; margin: 6px 12px 10px; width: calc(100% - 24px); }
+  .guided-walkthrough .walk-table-stacked .walk-source-table td.walk-feedback-anchor { padding-bottom: 12px; }
+  .guided-walkthrough .walk-table-stacked .walk-row-feedback-control { position: static; transform: none; width: auto; margin: 0 12px; }
+}

@@ -21,6 +21,7 @@ guided_assignment:
   standalone: true
   presentation: walkthrough
   criteria_open: true
+  stacked_tables: true
   purpose: Show a usable version, use evidence from a real occasion to judge a design decision, and choose what to
     watch next.
   feedback_protocol: walkthrough-v1

@@ -81,21 +81,7 @@
 .guided-walkthrough #walk-output { margin: 8px 0 12px; min-height: 200px; }
 .guided-walkthrough #walk-clear { background: #fff; color: #315f7c; }
 @media (max-width: 650px) {
-  /* Source-grid tables stack one card per row on phones: answer cells keep their column name, and the row's
-     AI feedback control sits under the row instead of beside it, so nothing needs sideways scrolling. */
-  .guided-walkthrough .walk-table-with-feedback { padding-right: 0; }
-  .guided-walkthrough .walk-source-table { min-width: 0; display: block; }
-  .guided-walkthrough .walk-source-table colgroup { display: none; }
-  .guided-walkthrough .walk-source-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
-  .guided-walkthrough .walk-source-table tbody, .guided-walkthrough .walk-source-table tr,
-  .guided-walkthrough .walk-source-table td { display: block; box-sizing: border-box; width: 100%; }
-  .guided-walkthrough .walk-source-table tr { margin-bottom: 12px; border: 1px solid #aebdc9; border-radius: 7px; overflow: hidden; }
-  .guided-walkthrough .walk-source-table td { border: 0; }
-  .guided-walkthrough .walk-source-table td + td { border-top: 1px solid #d4dee5; }
-  .guided-walkthrough .walk-source-table td.walk-source-input-cell[data-label]::before { content: attr(data-label); display: block; padding: 10px 12px 0; font-size: .83rem; font-weight: 700; color: #47677d; }
-  .guided-walkthrough .walk-source-table td textarea { border: 1px solid #8095a7; border-radius: 5px; background: #fff; margin: 6px 12px 10px; width: calc(100% - 24px); }
-  .guided-walkthrough .walk-source-table td.walk-feedback-anchor { padding-bottom: 12px; }
-  .guided-walkthrough .walk-row-feedback-control { position: static; transform: none; width: auto; margin: 0 12px; }
+  .guided-walkthrough .walk-table-scroll-hint { display: block; }
   .guided-walkthrough .walk-step, .guided-walkthrough .walk-entry { padding: 14px; }
   .guided-walkthrough button { width: 100%; }
   .guided-walkthrough .walk-response-table { min-width: 0; display: block; }

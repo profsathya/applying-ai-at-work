@@ -152,19 +152,30 @@ async function run() {
           await page.setViewportSize({width, height: 900});
           assert(!(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)), 'Page overflow at ' + width);
           if (currentWalkthrough && current.tasks.some(task => task.kind === 'table') && width === 390) {
-            // On narrow screens each source-table row stacks as a card, with its AI feedback control under the row.
             const scrollers = await page.locator('.walk-table-scroll').evaluateAll(elements =>
-              elements.filter(element => element.querySelector('.walk-source-table')).map(element =>
-                ({client: element.clientWidth, scroll: element.scrollWidth})));
-            assert(scrollers.every(item => item.scroll <= item.client + 1),
-              'Source tables should stack without sideways scrolling on narrow screens');
-            const offscreen = await page.locator('.walk-source-table textarea, .walk-row-feedback-control').evaluateAll(elements =>
-              elements.filter(element => {
-                const box = element.getBoundingClientRect();
-                return box.width > 0 && (box.left < -0.5 || box.right > innerWidth + 0.5);
-              }).length);
-            assert.equal(offscreen, 0, 'Table answers and feedback controls should be on screen on narrow screens');
-            recordCheck('stacked tables on narrow screens');
+              elements.filter(element => element.querySelector('.walk-source-table')).map(element => {
+                const style = getComputedStyle(element);
+                const minimum = parseFloat(style.getPropertyValue('--walk-table-min-width')) + parseFloat(style.paddingRight);
+                return {client: element.clientWidth, scroll: element.scrollWidth, minimum,
+                  stacked: element.classList.contains('walk-table-stacked')};
+              }));
+            const sideways = scrollers.filter(item => !item.stacked);
+            assert(sideways.every(item => item.minimum <= item.client || item.scroll > item.client),
+              'Wide source tables should scroll inside the page on narrow screens');
+            if (sideways.length) recordCheck('table horizontal scrolling on narrow screens');
+            // Opt-in stacked tables: one card per row, answers and AI feedback controls on screen.
+            const stacked = scrollers.filter(item => item.stacked);
+            if (stacked.length) {
+              assert(stacked.every(item => item.scroll <= item.client + 1),
+                'Stacked source tables should not scroll sideways on narrow screens');
+              const offscreen = await page.locator('.walk-table-stacked textarea, .walk-table-stacked .walk-row-feedback-control')
+                .evaluateAll(elements => elements.filter(element => {
+                  const box = element.getBoundingClientRect();
+                  return box.width > 0 && (box.left < -0.5 || box.right > innerWidth + 0.5);
+                }).length);
+              assert.equal(offscreen, 0, 'Stacked table answers and feedback controls should be on screen');
+              recordCheck('stacked tables on narrow screens');
+            }
           }
           const file = `screenshots/${index + 1}-${width}.png`;
           await page.screenshot({path: path.join(directory, file), fullPage: true}); result.screenshots.push(file);

@@ -19,6 +19,7 @@ guided_assignment:
   standalone: true
   presentation: walkthrough
   criteria_open: true
+  stacked_tables: true
   purpose: Use a challenge and a rough test to decide which first version to put into real use.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1

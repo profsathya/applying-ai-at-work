@@ -20,6 +20,7 @@ guided_assignment:
   standalone: true
   presentation: walkthrough
   criteria_open: true
+  stacked_tables: true
   purpose: Distinguish what the current trial shows from what you still need to learn, and ask for useful help.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback

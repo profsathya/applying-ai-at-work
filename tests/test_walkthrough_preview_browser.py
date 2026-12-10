@@ -77,7 +77,7 @@ class WalkthroughPreviewBrowserTests(unittest.TestCase):
             self.assertIn('row feedback preview and below-table result', table_checks)
             self.assertIn('rich clipboard tables and plain text retain grid, answers, and source text', table_checks)
             self.assertIn('Word export retains table grids and answers', table_checks)
-            self.assertIn('stacked tables on narrow screens', table_checks)
+            self.assertIn('table horizontal scrolling on narrow screens', table_checks)
             self.assertIn('desktop/mobile overflow and enlarged base text', table_checks)
             self.assertIn('clipboard-denial text fallback', report['results'][1]['checks'])
             self.assertIn('non-table step feedback preview', report['results'][1]['checks'])
