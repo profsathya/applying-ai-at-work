@@ -20,41 +20,84 @@ guided_assignment:
     version.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1
-  export_filename: cis502-s4-assumption-and-change-report.docx
+  export_filename: cis502-s4-what-i-changed-and-why.docx
+  guidance_labels:
+    avoid: Trap to avoid
+  document_prefix:
+  - 'CIS 502 · Sprint 4 graded submission: Here’s what I changed and why.'
+  - It reports the most recent real use since Sprint 3, compares the riskiest assumption and the outcome with the
+    Sprint 2 plan, and shows the version in use now.
   tasks:
   - id: trial
     kind: response
-    prompt: What happened with this version, and what did the person using it say or do?
-    instruction_section: Describe a real use
+    prompt: What happened in the most recent real use since Sprint 3?
+    instruction_section: Describe the most recent real use
     feedback_enabled: true
     criteria:
-    - Include the real occasion, observable action or reaction, and a caption for evidence the reader can interpret.
+    - Name the version and an occasion after your Sprint 3 submission, or say what stopped use and when the next
+      occasion is.
+    - Describe what the person actually did, with a labeled paraphrase and no names.
+    - Caption one piece of evidence so a reader knows what it shows and what it cannot show.
   - id: signals
     kind: table
     prompt: What did you predict and what did you observe?
     instruction_section: Compare the two signals
     feedback_enabled: true
+    bold_field_names: true
+    label_field_questions: true
     columns:
     - id: question
-      label: Focus
+      label: Signal
+      width: 3
+    - id: predicted
+      label: What you predicted in Sprint 2
+      width: 4
+    - id: observed
+      label: What you observed
+      width: 4
     - id: answer
-      label: Your notes
+      label: Held, failed or unclear
+      width: 4
     rows:
     - id: assumption
-      label: Riskiest assumption · predicted signal, observed signal and verdict
+      label: Riskiest assumption
       cells:
-      - text: Riskiest assumption · predicted signal, observed signal and verdict
+      - text: 'Riskiest assumption
+
+          Did people use the version the way you expected?'
       - text: ''
         response: true
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+      guidance:
+        example: 'Predicted: the incoming lead reads the card before asking who follows up. Observed: inside the
+          binder, 1 of 2 leads read it first; on the cover, 2 of 2. Verdict: failed inside the binder, held on the
+          cover for two shifts.'
+        avoid: Calling a change validated because the count fell, when nobody was seen using it. Fewer messages
+          is an outcome; reading the card is the assumption.
     - id: outcome
-      label: Outcome · starting point, result in the same unit and limit
+      label: Outcome
       cells:
-      - text: Outcome · starting point, result in the same unit and limit
+      - text: 'Outcome
+
+          What changed for the person doing the work, in your original unit?'
       - text: ''
         response: true
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+      guidance:
+        example: 'Predicted: fewer than the starting 3 follow-up messages per shift (6 in two shifts). Observed: 2
+          per shift with the card inside the binder, 1.5 per shift on the cover. Verdict: unclear. The count fell,
+          but four shifts and a quieter queue cannot show why.'
+        avoid: Switching units, such as messages per week before and per shift after, or leaving out the starting
+          point.
     criteria:
-    - Judge the assumption as held, failed or still unclear using a specific observation. Interpret the outcome
-      in its original unit or explain the gap.
+    - Judge the assumption as held, failed or unclear using something you saw someone do.
+    - Compare the outcome with its starting point in the same unit, or say why you can't, and name one limit.
   - id: decision
     kind: response
     prompt: What did you keep or change, what does the current version look like, and what remains to test?
@@ -64,7 +107,8 @@ guided_assignment:
     - Make the decision traceable to trial evidence. Show the working version or its operation, and clearly label
       any change that has not yet been tried.
   final_check:
-  - I showed a real trial and the stakeholder’s reaction or my own behavior during actual use.
+  - I reported a use after Sprint 3, or explained why none happened.
+  - I described what the person did with a labeled paraphrase and no names, and captioned one piece of evidence.
   - I judged the riskiest assumption separately from the outcome and stated the limits of the comparison.
   - I showed my version and decision, identified what remains untested, and kept the evidence or accessible link
     inside this DOCX.
@@ -78,20 +122,22 @@ learning_goal: Use evidence from a real trial to judge the assumption and explai
 
 # Here’s what I changed and why
 
-Open your Sprint 2 design, the first version you showed in Sprint 3 and your dated progress updates. This week 8 report is your assumption validation report. You are showing what happened in use. A solution that fell short can provide strong evidence.
+Open **Draft solution design** at Step 3, row “The two signals for the first real use”; **Here’s my first version** at Step 2, your first real use; your **Own your progress · Revision update** and your project log. You are showing what happened when the version was used again after Sprint 3. A solution that fell short can provide strong evidence. Your instructor marks this Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
 
-## Describe a real use
+## Describe the most recent real use
 
-Identify the version and occasion. Describe what the person actually did and give a short quote or labeled paraphrase of their reaction. If you are the only user, report your own observed behavior. Caption one piece of evidence, such as a dated note, count or redacted photo. A useful caption tells a reader what it shows and what it cannot show. Protect names and identifying details.
+Describe the most recent real use since your Sprint 3 submission: the version, the occasion and what the person did. If the version hasn’t been used again since Sprint 3, say what stopped it and when the next occasion is. If you are the only user, report your own observed behavior.
+
+Give a labeled paraphrase of the person’s reaction, such as “Paraphrase, incoming lead: …”. Paraphrase other people’s words and remove names before you request feedback. Then caption one piece of evidence, such as a dated note, count or redacted photo. A useful caption tells a reader what it shows and what it cannot show.
+
+**Fictional caption.** “Dated tally from two shifts after the card moved to the cover. It shows both incoming leads read the card before asking; it cannot show whether the quieter queue also helped.”
 
 ## Compare the two signals
 
-Use the same unit or kind of observation from your original design. The assumption asks whether the design worked the way you expected. The outcome asks what changed for the person doing the work. A result can move in the hoped-for direction while the assumption fails.
-
-In the volunteer trial, only one of two leads read the card before asking. That weakened the assumption that placing it inside the binder was enough. Follow-up messages fell from three to two per shift. Two shifts with a quieter queue cannot establish why. Record a missing baseline or an uneven comparison honestly.
+Use the same unit or kind of observation you chose in Sprint 2. The assumption asks whether people used the version the way you expected. The outcome asks what changed for the person doing the work. A result can move in the hoped-for direction while the assumption fails, so fill in each row separately. If you have no starting count, say so rather than inventing one, and record an uneven comparison honestly.
 
 ## Show the version you would use now
 
-What did the evidence lead you to change or keep? Show the current version or its operation. You can reproduce the fields, paste a short agreement, or add a captioned link your instructor can open. If you use a screenshot or photo instead, insert it into the exported Word file and add a caption there. Submit that single DOCX. Keep sensitive material out of linked evidence, too.
+What did the evidence lead you to change or keep? Show the current version or its operation. You can reproduce the fields, paste a short agreement, or add a captioned link your instructor can open. If you use a screenshot or photo instead, insert it into the exported Word file and add a caption there. Submit that single DOCX, **cis502-s4-what-i-changed-and-why.docx**. Keep sensitive material out of linked evidence, too.
 
-The volunteer moved the card to the cover. On its next two uses both leads read it before asking. That supports trying the cover again on a busy shift. If you have only proposed an adjustment, show the last version actually used, name the proposed change and identify the next chance to test it. Keep this account and its caption for your Sprint 5 story.
+The volunteer kept the card on the cover. Both leads reading it on two shifts supports trying the cover again on a busy shift. If you have only proposed an adjustment, show the last version actually used, name the proposed change and identify the next chance to test it. Keep this account and its caption in your project log for your Sprint 5 story.

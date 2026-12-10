@@ -17,7 +17,7 @@ learning_goal: Read a first trial for evidence about both the intended outcome a
 
 # Follow the first real use
 
-Put the version where the next real task happens. Invite the person who would normally do the task to use it. With their agreement, watch for one action you named in Sprint 2. Afterwards, ask, “Where did you pause?” Record what they actually did or said in your own notes. If you are the only intended user, try it in your own routine and record your own observation. Label who supplied each piece of evidence.
+Put the version where the next real task happens. Invite the person who would normally do the task, or the group that does it, to use it. With their agreement, watch for one action you named in your **Draft solution design**. If you can't watch, use the record the task already leaves (a message thread, a ticket log, a sign-in sheet, meeting notes), with permission. Afterwards, ask, “Where did you pause?” Record what they actually did or said in your project log, as a labeled paraphrase without names. If you are the only intended user, try it in your own routine and record your own observation. Label who supplied each piece of evidence.
 
 ## Keep two observations apart
 
@@ -39,4 +39,4 @@ The message count fell, but only one card was read in time. Two shifts give the 
 
 Move among building, trying and looking at the evidence as your project needs. Across Sprints 3 and 4, show a version in real use, an actual user reaction or solo observation, evidence about the riskiest assumption and a comparison with your original sign of success. If time is tight, complete a small cycle: build something usable, try it, then review what happened. Mark an untried fix as a next step. A failed attempt can give you the most useful evidence.
 
-Next, open [Here’s my first version](artifact:cis502-heres-my-first-version). Use the dated trial note and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.
+Next, open [Here’s my first version](artifact:cis502-heres-my-first-version). Use the dated entries in your project log and your **Own your progress · First trial update**, and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.

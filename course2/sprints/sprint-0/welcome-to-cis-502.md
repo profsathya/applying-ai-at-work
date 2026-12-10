@@ -34,16 +34,18 @@ By week ten, show the version, what happened in use, and the decision you made b
 
 Imagine that at each volunteer shift change, someone has to send a string of messages to find out who owns an unfinished request. An incoming lead needs a name. The outgoing lead has seconds to spare. A two-field card in the existing binder could be a whole first version. One shift would tell you something a polished design could miss: does anyone open the binder?
 
-Your own solution might be a routine, a tracker, a practice plan or an agreement. Choose something you can try during ordinary life. A real attempt that exposes a flaw gives you evidence you can use.
+Your own solution might be a routine, a message template, a checklist, a tracker, a practice plan or an agreement. Choose something you can try during ordinary life. A real attempt that exposes a flaw gives you evidence you can use.
 
-## What changes from 501
+## How the ten weeks run
 
 In weeks 1–2, check your 501 direction and choose an option. In weeks 3–4, have your Dojo and then a person challenge your plan. Get a small version into real use around week 5. Keep using and adjusting it through week 8. In weeks 9–10, show what you built and reflect on your contribution.
 
-Short **Own your progress** assignments prepare you for feedback. They are required, marked Complete/Incomplete and worth zero points. Each of the five sprints ends with one graded assignment, also marked Complete/Incomplete. Your instructor reviews evidence and explains what it shows or what needs attention. In the final sprint you submit the story and your own reflection together.
+Along the way you talk with your instructor: a kickoff in week 1, a plan challenge in late week 3 or early week 4, trial check-ins in weeks 5 and 7, and an optional review in week 9. Request each one through Canvas Inbox, and ask for written feedback instead if you cannot meet live.
+
+Short **Own your progress** assignments prepare you for those conversations. They are required, not counted in your grade, and marked Complete/Incomplete. Sprints 1 through 5 each end with one graded assignment, also marked Complete/Incomplete. An assignment is Complete when each essential task has the required evidence. Otherwise it is marked Incomplete, and your instructor's written comment names the revision needed. In the final sprint you submit the story and your own reflection together.
 
 You can revise after feedback. To pass the course, every sprint deliverable must meet its requirements. Keep track of your progress in Canvas Modules and return to an assignment to submit a revision.
 
-For each later hand-in, write inside the Canvas walkthrough, use **Get AI feedback** when you want a question about your draft, and revise in your own words. Download one Word document (.docx). Open it to check that your evidence is there, then upload that file in Canvas. You can put a screenshot or a private, instructor-accessible video link inside the document.
+For each later hand-in, write your own answer inside the Canvas walkthrough first. As in 501, you think first and bring something tangible. **Get AI feedback** is optional: it asks a question about a draft you have already written, and it does not grade your work. You decide what to revise, in your own words. Then download one Word document (.docx), open it to check that your evidence is there, and upload that file in Canvas. You can put a screenshot or a private, instructor-accessible video link inside the document.
 
 Before week 1, set up a separate 502 Dojo, gather your 501 work and arrange your kickoff. **There is no Sprint 0 assignment.**

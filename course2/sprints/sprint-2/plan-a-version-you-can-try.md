@@ -15,7 +15,7 @@ completion_requirement: must_view
 
 # Plan a version you can try
 
-Open the 501 requirement that mattered most when you chose your direction. Picture the first time someone will use your idea. What happens first? Who takes over? What would make it worth their time?
+Open **Options and direction** at Step 2, row “Your choice,” and find the requirement that mattered most. Picture the first time someone will use your idea. What happens first? Who takes over? What would make it worth their time?
 
 ## Follow one use from start to finish
 
@@ -39,6 +39,6 @@ List three to five things your idea depends on. For each, name a quick check and
 
 Pick one signal for the result you want, and another for whether your riskiest assumption holds. In the handoff example, count **follow-up messages per shift** for the result and **cards read before the first question out of cards offered** for the assumption. The earlier baseline was six messages in two comparable shifts, or three per shift. A change in the message count alone cannot tell you whether anyone read the card.
 
-In a small log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can. Take your draft into the zero-point check-in.
+In your project log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can.
 
-Open [First draft of the plan](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. Bring the exported draft to your instructor challenge.
+Open [First draft of the plan](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. The check-in is required, not counted in your grade. Bring the exported draft to your instructor challenge.
