@@ -137,7 +137,7 @@ Open your **Draft solution design** at Step 3, row “The two signals for the fi
 
 ## Identify one design decision
 
-Show the version itself: the wording of a message or card, the steps of a routine or meeting, the terms of an agreement, or the fields of a form or tracker. You can describe it here, paste a link your instructor can open, or insert a redacted image into the DOCX after export. Name the need this version addresses. What did you keep or change from your plan after walking through the task from a user’s point of view?
+Show the version itself: the wording of a message or card, the steps of a routine or meeting, the terms of an agreement, or the fields of a form or tracker. You can describe it here, paste a link your instructor can open, or insert a redacted image into the DOCX after export. Name the need this version addresses. Compare it with your **Draft solution design**: what stayed the same, what changed and why? Walk through the task from each user’s point of view. If you are the only user, walk through it as yourself on a busy week.
 
 **For example**, a sample card whose next action said only “call back” left the incoming lead unsure whom to call. Naming the person in the action field gave them something to act on. That rehearsal explained the wording change; the next handoff tested whether anyone would find the card.
 

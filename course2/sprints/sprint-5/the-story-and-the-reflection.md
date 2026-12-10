@@ -113,9 +113,9 @@ guided_assignment:
     prompt: Part 2 · What judgment was yours?
     instruction_section: Reflect in your own words
     criteria:
-    - Name a decision that was yours and the evidence you used to make it.
-    - Name the tradeoff, where the idea came from (including what AI contributed and what you rejected) and what
-      you’ll do next.
+    - Say what changed, what is still open and what your stakeholder said (or what you noticed as the only user).
+    - Explain a decision that was yours, a tradeoff and where your ideas came from, including a moment you and AI
+      differed or you changed course, and what you would take on next.
     feedback_enabled: true
   final_check:
   - My DOCX contains both my story (or an accessible recording link) and the reflection I wrote myself.
@@ -148,13 +148,14 @@ If you have two pieces, leave the third row empty.
 
 ## Reflect in your own words
 
-Write this part yourself. In a few short paragraphs, cover:
+Write this part yourself. Your story already says what happened. In a few short paragraphs, cover:
 
-1. The decision that was yours.
-2. The evidence you used.
-3. The tradeoff.
-4. Where the idea came from, including what people and AI contributed and what you rejected.
-5. What you’ll do next.
+1. What changed, and what is still open.
+2. What your stakeholder said along the way, paraphrased. If you were the only user, what you noticed in your own use.
+3. A moment when you and AI saw things differently, or when you changed course. What did you notice, and what did you decide?
+4. A tradeoff: where things pulled in different directions, between people or between your own needs, and how you decided.
+5. Where your ideas came from, and how you combined what you learned from people, AI and your own experience.
+6. What you would take on next.
 
 In the volunteer project, one lead missed the card inside the binder. That observation explains why its maker moved the card to the cover; the count alone would leave the choice unexplained. Earlier, the Dojo suggested adding an instructions field, and the maker rejected it to keep the card quick to fill in at the end of a shift. Find the equivalent decision in your own work.
 
