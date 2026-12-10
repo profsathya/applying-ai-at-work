@@ -56,6 +56,9 @@ guided_assignment:
         example: Monday, week 5. A practice handoff with a sample card. The first real shift is tonight.
     - id: tried
       label: What you tried
+      reports_on_people: true
+      self_check:
+      - 'Describe the place by type, such as “the front desk binder,” not by organization.'
       cells:
       - text: 'What you tried
 
@@ -64,6 +67,9 @@ guided_assignment:
         response: true
     - id: observed
       label: What someone did or said
+      reports_on_people: true
+      self_check:
+      - 'If nobody has used it yet, name what held up the trial.'
       cells:
       - text: 'What someone did or said
 
@@ -122,6 +128,6 @@ Open your **Draft solution design** at Step 3, row “What the test supports and
 
 ## Give your instructor a dated update
 
-Answer each row in a sentence or two. If nobody has used the version yet, say what is ready, what held up the trial and the next real occasion. When you report what someone said, write a labeled paraphrase and remove names before you request feedback.
+Answer each row in a sentence or two. If nobody has used the version yet, say what is ready, what held up the trial and the next real occasion. When you report what someone said, write a labeled paraphrase and remove names. AI feedback is off for the two rows about people; check them with the list under the table.
 
 Bring the exported `cis502-s3-first-trial-update.docx` to your feedback conversation. Keep each downloaded file. For your next dated update, edit the same draft and submit it as a New Attempt.

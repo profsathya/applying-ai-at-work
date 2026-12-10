@@ -57,6 +57,9 @@ guided_assignment:
         avoid: Re-reporting your Sprint 3 occasion as if it were new, or a rehearsal reported as real use.
     - id: happened
       label: What happened
+      reports_on_people: true
+      self_check:
+      - 'If the trial stopped, say what stopped it.'
       cells:
       - text: 'What happened
 
@@ -66,7 +69,7 @@ guided_assignment:
       guidance:
         example: 'Week 5: one of two incoming leads read the card before asking who owned the open request. Paraphrase,
           the other lead: the card was buried in the binder, so she asked first.'
-        avoid: Quoting a colleague by name. Paraphrase and remove names before you request feedback.
+        avoid: Quoting a colleague by name. Write a labeled paraphrase with names removed.
     - id: meaning
       label: What it suggests
       cells:
@@ -114,6 +117,6 @@ Submit one update in week 7 before your instructor conversation. If you have ano
 
 ## Take stock before feedback
 
-Answer each row in a sentence or two. If you alone use the solution, describe your own action. If you report what someone said, write a labeled paraphrase and remove names before you request feedback. If a Dojo exchange changed the test, mention your decision and keep the dated, anonymized exchange in your project log.
+Answer each row in a sentence or two. If you alone use the solution, describe your own action. If you report what someone said, write a labeled paraphrase and remove names. AI feedback is off for the row “What happened”; check it with the list under the table. If a Dojo exchange changed the test, mention your decision and keep the dated, anonymized exchange in your project log.
 
 Keep the downloaded file for **Here’s what I changed and why** in week 8. If a live conversation can’t happen, request written feedback through Canvas Inbox. If your instructor is away, ask the teaching team for another reviewer.

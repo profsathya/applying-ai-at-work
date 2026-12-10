@@ -30,12 +30,16 @@ guided_assignment:
   tasks:
   - id: trial
     kind: response
+    reports_on_people: true
+    self_check:
+    - 'Give the date and say whether it came before or after you submitted Here’s my first version.'
+    - 'If it is the use you reported there, say so and explain what you changed because of it. That evidence counts; it is not a second trial.'
+    - 'Caption one piece of evidence: what it shows and what it cannot show.'
     prompt: What happened in your most recent real use, and when?
     instruction_section: Describe the most recent real use
-    feedback_enabled: true
     criteria:
-    - Name the version and a dated occasion after Here’s my first version, or say what stopped use and when the
-      next occasion is.
+    - Date your most recent real use and say whether it came before or after Here’s my first version. If it is the
+      use you reported there, say so and explain what you changed because of it.
     - Describe what the person actually did, with a labeled paraphrase and no names.
     - Caption one piece of evidence so a reader knows what it shows and what it cannot show.
   - id: signals
@@ -61,6 +65,9 @@ guided_assignment:
     rows:
     - id: assumption
       label: Riskiest assumption
+      reports_on_people: true
+      self_check:
+      - 'Copy your Sprint 2 assumption signal as written, then report what someone was seen doing, not an outcome count.'
       cells:
       - text: 'Riskiest assumption
 
@@ -106,8 +113,8 @@ guided_assignment:
     instruction_section: Show the version you would use now
     feedback_enabled: true
     criteria:
-    - Make the decision traceable to trial evidence. Show the working version or its operation, and clearly label
-      any change that has not yet been tried.
+    - Make the decision traceable to trial evidence, which can be the use you reported in Here’s my first version.
+      Show the working version or its operation, and clearly label any change that has not yet been tried.
   final_check:
   - I dated my most recent real use and said whether it came before or after I submitted Here’s my first version,
     or explained why there has been no new use.
@@ -131,11 +138,11 @@ Open **Draft solution design** at Step 3, row “The two signals for the first r
 
 ## Describe the most recent real use
 
-Describe your most recent real use: its date, the version, the occasion and what the person did. Say whether that date falls before or after you submitted **Here’s my first version**. If it falls before, or the version has not been used at all, say so, say what stopped it and name the next occasion. Do not report your Sprint 3 occasion as a new one. If you are the only user, report your own observed behavior.
+Describe your most recent real use: its date, the version, the occasion and what the person did. Say whether that date falls before or after you submitted **Here’s my first version**. If your most recent use is the one you reported there, say so and explain what you changed because of it. That evidence counts; it is not a second trial, so do not present it as a new one. If the version has not been used at all, say what stopped it and name the next occasion. If you are the only user, report your own observed behavior.
 
 At least once across Sprints 3 and 4, your instructor looks for a real use, the person’s reaction (your own if you are the only user), what you saw about your riskiest assumption and a comparison with the baseline and prediction you recorded in Sprint 2. It is due in **Here’s my first version** or, at the latest, in this submission. A use that went badly counts. A demo or rehearsal does not.
 
-Give a labeled paraphrase of the person’s reaction, such as “Paraphrase, incoming lead: …”. Paraphrase other people’s words and remove names before you request feedback. Then caption one piece of evidence, such as a dated note, count or redacted photo. A useful caption tells a reader what it shows and what it cannot show.
+Give a labeled paraphrase of the person’s reaction, such as “Paraphrase, incoming lead: …”, with names removed. AI feedback is off for this step because it asks about other people; use the checklist under the box. Then caption one piece of evidence, such as a dated note, count or redacted photo. A useful caption tells a reader what it shows and what it cannot show.
 
 **Fictional caption.** “Dated tally from two shifts after the card moved to the cover. It shows both incoming leads read the card before asking; it cannot show whether the quieter queue also helped.”
 

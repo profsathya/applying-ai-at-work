@@ -29,6 +29,23 @@ export function feedbackRevision(guidance = WALKTHROUGH_GUIDANCE): string {
     .digest('hex').slice(0, 12);
 }
 
+const WITHHELD_MESSAGE = 'AI feedback is off for this field because it asks about other people. Nothing was sent to the AI service. Use the checklist on the page.';
+const plainText = (text: string) => text.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').trim().toLowerCase();
+
+/** A table row arrives as "<first column label>: <row label>\n<question>\n...". */
+function rowLabel(response: string): string {
+  const first = response.split('\n', 1)[0];
+  const colon = first.indexOf(': ');
+  return colon === -1 ? '' : first.slice(colon + 2);
+}
+
+export function isWithheld(withheld: Record<string, string[]> | undefined, checkpoint: string, response: string): boolean {
+  const rules = withheld && Object.hasOwn(withheld, checkpoint) ? withheld[checkpoint] : undefined;
+  if (!rules) return false;
+  const label = plainText(rowLabel(response));
+  return rules.some(rule => rule === '*' || plainText(rule) === label);
+}
+
 function reply(status: number, body: object, origin = '', revision = '') {
   const headers: Record<string, string> = {'Content-Type': 'application/json', 'Cache-Control': 'no-store', Vary: 'Origin'};
   if (revision) headers['X-Guidance-Revision'] = revision;
@@ -77,6 +94,8 @@ export function createHandler(
       return respond(400, {error: 'Invalid activity, checkpoint, or response.'}, origin);
     }
     const approved = Object.hasOwn(guidance, activity) ? guidance[activity] : undefined;
+    // Fields that ask about other people are refused before anything else, with no provider call.
+    if (approved && isWithheld(approved.withheld, checkpoint, response)) return respond(422, {error: WITHHELD_MESSAGE}, origin);
     const criteria = approved && Object.hasOwn(approved.checkpoints, checkpoint)
       ? approved.checkpoints[checkpoint] : undefined;
     if (!approved || !criteria) return respond(404, {error: 'This feedback checkpoint is not configured.'}, origin);

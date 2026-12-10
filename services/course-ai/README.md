@@ -22,6 +22,10 @@ After deploying changed guidance, run `canvas_sync/walkthrough_feedback_check.py
 
 ### Safeguards for activities that report other people
 
+**Fields that ask about other people are never sent.** A table row or response task marked `reports_on_people: true` in its Markdown has no AI feedback button. The page shows a self-check list in its place (the shared list in `canvas_sync/walkthrough.py` plus any `self_check` lines), and the text still saves in the browser and goes into the Word document. The registry entry's `withheld` lists the same fields (`"*"` for a whole response, or row labels), and the service refuses them with a 422 before any provider call, so a page published before the change cannot send them either. `tests/test_cis502_feedback_alignment.py` fails if the page source and the registry disagree.
+
+The name screen below is a second layer for the fields that stay open.
+
 A registry entry can set `"safeguards": true` (all nine `cis502-*` entries do; CIS 501 entries are unchanged and their provider requests are byte-identical to before). For those activities the service:
 
 - replaces likely personal or organization names, email addresses, phone numbers and @handles with `[name]` or `[contact]`, and links with `[link]`, **before** the response is sent to the provider (`netlify/lib/walkthrough-people.mts`). It appends a one-sentence note to the feedback saying how many details were replaced. The removed words are never logged, stored or returned;

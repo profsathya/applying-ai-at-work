@@ -94,6 +94,9 @@ guided_assignment:
     - The requirement is linked to the part of the version that serves it.
   - id: challenge
     kind: response
+    reports_on_people: true
+    self_check:
+    - 'Say which question came from the Dojo, which from your instructor, and which decision was yours.'
     prompt: Explain one decision after two challenges
     instruction_section: One design decision
     criteria:
@@ -140,6 +143,9 @@ guided_assignment:
         avoid: Choosing the easiest assumption to test instead of the one that would do the most damage.
     - id: tested
       label: Rough test and what happened
+      reports_on_people: true
+      self_check:
+      - 'Report what the person did, or what the record shows, separately from what you expected.'
       cells:
       - text: 'Rough test and what happened
 
@@ -201,7 +207,7 @@ Walk through one ordinary use of the version you can make in hours, one field at
 
 ## One design decision
 
-Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names before you request feedback. If your instructor challenge hasn't happened yet, request written comments in Canvas Inbox and note the date you asked.
+Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names. AI feedback is off for this step because it reports what other people said; use the checklist under the box. If your instructor challenge hasn't happened yet, request written comments in Canvas Inbox and note the date you asked.
 
 **Worked example.** The Dojo suggested adding an instructions field. The instructor asked where the incoming lead looks first. The designer kept the card to two fields because outgoing leads have little time, and tested whether anyone could find it. A question about visibility changed the test, even though the card stayed the same.
 

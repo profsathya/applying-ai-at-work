@@ -60,8 +60,13 @@
     "people_checkpoints": [
       "starting-point"
     ],
+    "withheld": {
+      "starting-point": [
+        "What you found or what blocked you"
+      ]
+    },
     "checkpoints": {
-      "starting-point": "Review only the selected row and its label. Date: if a date is present, say so briefly and add nothing else. What you did this week: check that a named direction (from the 501 Readiness Report or the restart brief) is tied to one real action (observing an occasion, checking a source or record, asking a person, or a small reversible try); a direction named without an action is a plan, not an action. Recognize a reported action as complete; do not ask for a second action or a conclusion here. What you found or what blocked you: help the learner separate what they saw, heard or read from their explanation of why; an explanation stated as a finding is the main thing to question. A genuine blocker with what was tried is a valid finding. Keep, update or switch the problem: check that the decision points to something from the check, not habit. What you'll count or watch next: a count needs a unit and period (per shift, per request, per meeting) so it can be compared later; a qualitative observation at a fixed point in a routine, or a stated start date, is equally valid. Ask one question only."
+      "starting-point": "Review only the selected row and its label. Date: if a date is present, say so briefly and add nothing else. What you did this week: check that a named direction (from the 501 Readiness Report or the restart brief) is tied to one real action (observing an occasion, checking a source or record, asking a person, or a small reversible try); a direction named without an action is a plan, not an action. Recognize a reported action as complete; do not ask for a second action or a conclusion here. Keep, update or switch the problem: check that the decision points to something from the check, not habit. What you'll count or watch next: a count needs a unit and period (per shift, per request, per meeting) so it can be compared later; a qualitative observation at a fixed point in a routine, or a stated start date, is equally valid. Ask one question only."
     }
   },
   "cis502-options-and-direction": {
@@ -80,8 +85,13 @@
     "people_checkpoints": [
       "update"
     ],
+    "withheld": {
+      "update": [
+        "What happened"
+      ]
+    },
     "checkpoints": {
-      "update": "The response is one labeled row of a four-row update: Date and occasion, What happened, What it suggests, or Next move. Review only the row sent. Date and occasion: check that it names a date or course week and a real occasion, and says whether that occasion is new since Here's my first version. Here's my first version reports use from Sprint 3 (weeks 5 and 6). Decide in this order and ask one question only. (1) If the learner says the occasion is the earlier one, or that there has been no new use, accept that and ask about the next occasion. (2) If the response itself places the occasion after that submission (for example 'after I submitted Here's my first version', 'since my first version', week 7 or week 8), treat it as new and do not ask for dates as well. (3) If the learner presents the occasion as new but describes it as a week 5 or 6 occasion without saying it came after the submission, or as the same occasion already reported, do not call it new: say it reads as the earlier occasion and ask whether the version has been used since. (4) If nothing in the response shows whether the occasion came before or after the submission (for example a calendar date alone, or no date), you cannot tell: say so and ask which it was instead of assuming. If it describes a rehearsal or demo, ask the learner to label it as such. What happened: look for what a person actually did or said, or what stopped the trial; self-use is valid but is not someone else's feedback; if another person's words appear inside quotation marks, ask the learner for a labeled paraphrase with names removed, and do not praise or repeat the quote. Do not ask about dates or newness on this row. What it suggests: ask how the observation supports, weakens or leaves open the riskiest assumption; a drop in an outcome count is not evidence that people used the version as expected. Next move: ask for a feasible action and a sign the learner could actually observe; a proposed change stays proposed until someone uses it. Do not invent a stakeholder reaction, claim causality or demand details that belong to another row."
+      "update": "The response is one labeled row of the update: Date and occasion, What it suggests, or Next move (the What happened row is never sent). Review only the row sent. Date and occasion: check that it names a date or course week and a real occasion, and says whether that occasion is new since Here's my first version. Here's my first version reports use from Sprint 3 (weeks 5 and 6). Decide in this order and ask one question only. (1) If the learner says the occasion is the earlier one, or that there has been no new use, accept that and ask about the next occasion. (2) If the response itself places the occasion after that submission (for example 'after I submitted Here's my first version', 'since my first version', week 7 or week 8), treat it as new and do not ask for dates as well. (3) If the learner presents the occasion as new but describes it as a week 5 or 6 occasion without saying it came after the submission, or as the same occasion already reported, do not call it new: say it reads as the earlier occasion and ask whether the version has been used since. (4) If nothing in the response shows whether the occasion came before or after the submission (for example a calendar date alone, or no date), you cannot tell: say so and ask which it was instead of assuming. If it describes a rehearsal or demo, ask the learner to label it as such. What it suggests: ask how the observation supports, weakens or leaves open the riskiest assumption; a drop in an outcome count is not evidence that people used the version as expected. Next move: ask for a feasible action and a sign the learner could actually observe; a proposed change stays proposed until someone uses it. Do not invent a stakeholder reaction, claim causality or demand details that belong to another row."
     }
   },
   "cis502-what-i-changed-and-why": {
@@ -89,13 +99,20 @@
     "rule": "The learner is reporting their most recent real use of the solution and whether it came after Here's my first version, judging their riskiest assumption separately from the outcome against the prediction they recorded in Sprint 2, and showing the version they would use now. Give brief formative feedback on the selected response or row only. Refer to a specific detail the author supplied. Ask one concrete question or offer one achievable next check. The author revises. Never invent evidence, write a replacement, quote sensitive information, grade or give a numeric score. A failed trial, an untried proposal or an explicitly unknown result can be sound evidence.",
     "safeguards": true,
     "people_checkpoints": [
-      "trial",
-      "signals"
+      "signals",
+      "decision"
     ],
+    "withheld": {
+      "trial": [
+        "*"
+      ],
+      "signals": [
+        "Riskiest assumption"
+      ]
+    },
     "checkpoints": {
-      "trial": "Look for when the most recent real use happened, the version used and what the person actually did. The page asks the learner to say whether that use came before or after they submitted Here's my first version. Here's my first version reports use from Sprint 3 (weeks 5 and 6). Decide in this order and ask one question only. (1) If the learner says the occasion is the earlier one, or that there has been no new use, accept that and ask about the next occasion. (2) If the response itself places the occasion after that submission (for example 'after I submitted Here's my first version', 'since my first version', week 7 or week 8), treat it as new and do not ask for dates as well. (3) If the learner presents the occasion as new but describes it as a week 5 or 6 occasion without saying it came after the submission, or as the same occasion already reported, do not call it new: say it reads as the earlier occasion and ask whether the version has been used since. (4) If nothing in the response shows whether the occasion came before or after the submission (for example a calendar date alone, or no date), you cannot tell: say so and ask which it was instead of assuming. If the version has not been used at all, the response should say what stopped it and when the next occasion is; accept that and ask about the next occasion rather than demanding a trial. Never ask for a second round of use. A use that went badly is a valid report; never ask for a better result. A sole user can report their own actions; never treat self-use as independent corroboration. Other people's words should be labeled paraphrases without names. If the timing is clear and another person's words appear inside quotation marks, ask for a labeled paraphrase with names removed and do not repeat the quote; if the timing is unclear, ask about the timing instead. If a caption is included, ask what it shows and what it cannot show; do not claim to see an attachment or open a link.",
-      "signals": "The response is one row of a table with the columns Signal, Your Sprint 2 prediction, copied, What you observed, and Held, failed or unclear. The Signal column names the row: Riskiest assumption or Outcome. Review only that row. The prediction cell should be the learner's original record from Draft solution design, copied, not rewritten after the result. If it reads 'none recorded', accept that and ask what the learner now uses as a starting point; do not ask them to supply a prediction after the fact. If the observed cell reads 'not used yet', accept that and ask when the next real occasion is. If the prediction cell cites results that could only be known after the trial, or simply restates the observed cell, ask whether it is the original wording. You cannot see the Sprint 2 file, so never state that the prediction matches or does not match it. For Riskiest assumption, compare the predicted behavior with what someone was actually seen doing, and check that the verdict follows from that observation. An outcome count (fewer interruptions, faster turnaround) is not an adoption signal; if the observed cell offers only a count, ask what was seen that shows people used the version as intended. For Outcome, check that the prediction includes a starting point and that the observed result uses the same unit, or that the learner explains why it cannot; then ask about one limit, such as few occasions or another change at the same time. An outcome count is a valid outcome measure; do not dismiss it as volume. A prediction that was not met is sound evidence; never ask for a better result. Never infer an unseen behavior or cause, and do not demand details from the other row.",
-      "decision": "Connect the learner's change, or decision to keep the version, to the real-use evidence they report. Ask which version was actually used, what the shown version or caption makes visible, and which next occasion could resolve a remaining doubt. A change that has not been used must be labeled as proposed; if it is presented as a result, ask when it was used. Focus on one useful question. Do not imply planned changes have been tested, insist on changing a working version, or assess a link you cannot open."
+      "signals": "The response is one row of a table with the columns Signal, Your Sprint 2 prediction, copied, What you observed, and Held, failed or unclear. Only the Outcome row is sent; the learner checks the Riskiest assumption row with a checklist. Review only that row. The prediction cell should be the learner's original record from Draft solution design, copied, not rewritten after the result. If it reads 'none recorded', accept that and ask what the learner now uses as a starting point; do not ask them to supply a prediction after the fact. If the observed cell reads 'not used yet', accept that and ask when the next real occasion is. If the prediction cell cites results that could only be known after the trial, or simply restates the observed cell, ask whether it is the original wording. You cannot see the Sprint 2 file, so never state that the prediction matches or does not match it. Check that the prediction includes a starting point and that the observed result uses the same unit, or that the learner explains why it cannot; then ask about one limit, such as few occasions or another change at the same time. An outcome count is a valid outcome measure; do not dismiss it as volume. A prediction that was not met is sound evidence; never ask for a better result. Never infer an unseen behavior or cause, and do not ask about the Riskiest assumption row.",
+      "decision": "Connect the learner's change, or decision to keep the version, to the real-use evidence they report. Evidence from the use already reported in Here's my first version is valid evidence for this decision. If the learner cites that earlier use as such and explains what they changed because of it, accept it: never ask for a second use, never count it as a new use and do not raise whether it is new. Only if the response presents that same earlier event as a new use since Here's my first version (for example, calling a week 5 or 6 occasion new), say it reads as the earlier occasion and ask whether the version has been used since. Otherwise ask which version was actually used, what the shown version or caption makes visible, or which next occasion could resolve a remaining doubt. A change that has not been used must be labeled as proposed; if it is presented as a result, ask when it was used. Focus on one useful question. Do not imply planned changes have been tested, insist on changing a working version, or assess a link you cannot open."
     }
   },
   "cis502-own-your-progress-first-trial-update": {
@@ -105,8 +122,14 @@
     "people_checkpoints": [
       "trial-update"
     ],
+    "withheld": {
+      "trial-update": [
+        "What you tried",
+        "What someone did or said"
+      ]
+    },
     "checkpoints": {
-      "trial-update": "The supplied text is a SINGLE table row of a short check-in; use its label to stay in that row. Date and occasion: check that a date is present and that the author says whether this was a rehearsal, real use or a blocked attempt. What you tried: check that the version, the people involved (roles, not names) and the place are named. What someone did or said: look for an observable action or a labeled paraphrase without names; if a quote or name appears, suggest a paraphrase without repeating it; if nothing has happened, look for the specific obstacle. What it suggests about your riskiest assumption: a rehearsal can check wording or clarity but cannot show whether the version is used in real work, so 'still untested' is a valid answer. Next action and Question for your instructor: check for a real occasion and a specific request, or a statement that the author can continue alone. Do not require a successful or completed real trial."
+      "trial-update": "The supplied text is a SINGLE table row of a short check-in; use its label to stay in that row. Date and occasion: check that a date is present and that the author says whether this was a rehearsal, real use or a blocked attempt. What it suggests about your riskiest assumption: a rehearsal can check wording or clarity but cannot show whether the version is used in real work, so 'still untested' is a valid answer. Next action and Question for your instructor: check for a real occasion and a specific request, or a statement that the author can continue alone. Do not require a successful or completed real trial."
     }
   },
   "cis502-heres-my-first-version": {
@@ -116,9 +139,16 @@
     "people_checkpoints": [
       "first-use"
     ],
+    "withheld": {
+      "first-use": [
+        "Who used it",
+        "What they did or said",
+        "Assumption signal"
+      ]
+    },
     "checkpoints": {
       "version-decision": "Review only how the version and one design decision are described. Can a reader identify the actual version (the wording, steps, terms or fields) and the need it addresses? If the author says it is easier or better, ask what the user saw or did that explains the particular change. A rehearsal can justify a wording or clarity change; it does not show real use. Do not request names, add a new requirement or design a replacement. Never claim to have opened a link or seen an attachment.",
-      "first-use": "The supplied text is a SINGLE table row; use its label to stay in that row. Occasion and date: distinguish a real occasion from a rehearsal or demo. Who used it: roles, not names. What they did or said: an observed action, a labeled paraphrase or what an existing record shows, rather than a prediction; if a name or direct quote appears, suggest a paraphrase without repeating it. Outcome signal compared with your baseline: check for the same unit and a comparable period, and for a comparison with the Sprint 2 prediction if one was recorded; a result that fell short of the prediction is valid evidence. If a row reads 'not used yet', accept it and ask when the next real occasion is. Assumption signal: this is about whether people used the version, reported separately from the outcome; a change in the outcome is not evidence of use, and one occasion is not proof. Next check: it should answer a remaining uncertainty from the outcome or assumption signal. Do not infer causation, require improvement or invent user testimony."
+      "first-use": "The supplied text is a SINGLE table row; use its label to stay in that row. Occasion and date: distinguish a real occasion from a rehearsal or demo. Outcome signal compared with your baseline: check for the same unit and a comparable period, and for a comparison with the Sprint 2 prediction if one was recorded; a result that fell short of the prediction is valid evidence. If a row reads 'not used yet', accept it and ask when the next real occasion is. Next check: it should answer a remaining uncertainty from the outcome or assumption signal. Do not infer causation, require improvement or invent user testimony."
     }
   },
   "cis502-the-story-and-the-reflection": {
@@ -126,13 +156,18 @@
     "rule": "The learner is telling an evidence-backed story of one real use of their solution, indexing two or three pieces of evidence against specific claims, and writing their own reflection on the judgments that were theirs. Give short, optional formative feedback on the selected response or row only. Refer to a specific detail the author supplied. Ask one concrete question or offer one achievable next check. The author revises. Never invent evidence, write a replacement, quote sensitive information, grade or give a numeric score. A failed trial or an explicitly unknown result can be a sound story.",
     "safeguards": true,
     "people_checkpoints": [
-      "story",
-      "reflection"
+      "evidence"
     ],
+    "withheld": {
+      "story": [
+        "*"
+      ],
+      "reflection": [
+        "*"
+      ]
+    },
     "checkpoints": {
-      "story": "Respond to the learner's own account by pointing to the need, occasion, user action or outcome they mention. If a claim outruns the evidence, ask what was observed and which limit the story should name. If another person's words appear as a direct quote or with a name, ask the learner to paraphrase and remove the name. If the answer is a recording link and a note, do not say you watched it; ask which moment a viewer should look for. Do not supply the narrative or require a successful trial.",
-      "evidence": "The response is one row with the columns Item, What it shows, The claim it supports, and Link, or \"inserted after export\". Review only that row. Check that the detail named under What it shows can support the one claim in that row. A photo or description of a version can establish its design or location; a count or dated observation of use is needed to establish that people used it or that results changed. If the claim outruns what the item can show, ask what the item itself establishes. If the last column is empty, ask how the instructor will see the item (inserted after export, a tested link, or data written in the row). Never imply you opened a link or saw an image, count the total items, supply a caption or demand a third item.",
-      "reflection": "Ask only one short question, tied to a concrete phrase in this learner's reflection, that asks for clearer evidence of the learner's own judgment: what changed and what is still open, what the stakeholder said (or what the learner noticed as the only user), a moment when the learner and AI differed or the learner changed course, the tradeoff and how they decided, where their ideas came from and how they combined people, AI and their own experience, or what they would take on next. Pick whichever of these is least clear. Never write, rewrite or suggest wording for any part of the reflection, never supply first-person sentences, and never manufacture a learning outcome."
+      "evidence": "The response is one row with the columns Item, What it shows, The claim it supports, and Link, or \"inserted after export\". Review only that row. Check that the detail named under What it shows can support the one claim in that row. A photo or description of a version can establish its design or location; a count or dated observation of use is needed to establish that people used it or that results changed. If the claim outruns what the item can show, ask what the item itself establishes. If the last column is empty, ask how the instructor will see the item (inserted after export, a tested link, or data written in the row). Never imply you opened a link or saw an image, count the total items, supply a caption or demand a third item."
     }
   },
   "cis502-first-draft-of-the-plan": {
@@ -149,13 +184,19 @@
     "rule": "The learner is deciding which first version to put into real use, using a Dojo challenge, an instructor challenge and one rough test of their riskiest assumption. Refer to a specific detail the author supplied. Ask one concrete question or offer one achievable next check. The author chooses how to revise. Accept low-tech solutions and keep the author's choices open. Never invent evidence, simulate a missing human reviewer, write a replacement, quote sensitive information, grade or give a numeric score.",
     "safeguards": true,
     "people_checkpoints": [
-      "challenge",
       "tests"
     ],
+    "withheld": {
+      "challenge": [
+        "*"
+      ],
+      "tests": [
+        "Rough test and what happened"
+      ]
+    },
     "checkpoints": {
       "version": "The supplied text is a SINGLE table row describing part of the version; use its label to stay in that row. One ordinary use: check that a role starts the use with a concrete action and that the next person and what they need in front of them are named. How you will start: check that the version can be made with the stated time and access and is not the finished design. Who benefits and who pays: check that someone's added effort is named, not only the benefit. The requirement that matters most: check that the requirement is tied to the part of the version that serves it. Ask one question about the selected row only; do not ask for details that belong in other rows.",
-      "challenge": "Distinguish the AI question, the human instructor challenge and the author's own reason for changing or keeping a choice. If the instructor challenge has not happened, accept a dated request for written comments as the current state. Use the author's stated decision and ask which evidence or tradeoff made them keep or change it. Never simulate a missing human reviewer or quote a named person.",
-      "tests": "The supplied text is a SINGLE table row; use its label to choose one route. Assumptions and quick checks: evaluate the named assumptions and planned or tried checks; three, four or five assumptions all meet the count, so never ask for more to reach a higher number; a check should show what someone does rather than ask for an opinion. Riskiest assumption: focus on why this one would do the most damage if wrong. Rough test and what happened: look for what a person actually did, or what an existing record shows when watching was not possible, separated from what the author expected; do not ask for the later real-use outcome. What the test supports and leaves open: check that the author separates what the result shows from what remains unknown (for example, success after a prompt does not show unprompted use) and states what they will keep or change. The two signals for the first real use: look for an outcome measure with a baseline or comparable period, the learner's prediction for that outcome written before the first real use (an expected level or change and by when; if it was revised after the rough test, the learner should say so), and a separate adoption or use signal; a drop in the outcome is not evidence that people used the version. If the prediction is missing, ask for it; never suggest the number. Ask just one question about the selected row. If it is already usable, say no revision is required."
+      "tests": "The supplied text is a SINGLE table row; use its label to choose one route. Assumptions and quick checks: evaluate the named assumptions and planned or tried checks; three, four or five assumptions all meet the count, so never ask for more to reach a higher number; a check should show what someone does rather than ask for an opinion. Riskiest assumption: focus on why this one would do the most damage if wrong. What the test supports and leaves open: check that the author separates what the result shows from what remains unknown (for example, success after a prompt does not show unprompted use) and states what they will keep or change. The two signals for the first real use: look for an outcome measure with a baseline or comparable period, the learner's prediction for that outcome written before the first real use (an expected level or change and by when; if it was revised after the rough test, the learner should say so), and a separate adoption or use signal; a drop in the outcome is not evidence that people used the version. If the prediction is missing, ask for it; never suggest the number. Ask just one question about the selected row. If it is already usable, say no revision is required."
     }
   }
 }

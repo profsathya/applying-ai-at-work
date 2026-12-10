@@ -7,6 +7,8 @@ export type WalkthroughGuidance = Record<string, {
   safeguards?: boolean;
   /** Checkpoints that report what other people did or said; the name screen is strict there. */
   people_checkpoints?: string[];
+  /** Fields that ask about other people: '*' for a whole checkpoint, or table row labels. Never sent to a provider. */
+  withheld?: Record<string, string[]>;
   checkpoints: Record<string, string>;
 }>;
 
