@@ -21,13 +21,13 @@ Put the version where the next real task happens. Invite the person who would no
 
 ## A solo trial that missed its target
 
-In this fictional shop, the person packing pickup orders is also the person testing the slip. Running an old order through a slip organized by shelf was a **rehearsal**: it showed whether the items fit on the page. Packing five actual pickups on Friday was **real use**: those bags had to go to customers.
+In this fictional shop, the person packing pickup orders is also the person testing the slip. Running an old order through a slip organized by shelf was a **rehearsal**: it let the packer practice marking each line, with no customer order at stake. Packing five actual pickups on Friday was **real use**: those bags had to go to customers.
 
 > **Project log · Friday, week 5 · packer’s own tally**
 >
 > **Version:** Items listed by shelf, with a row of checkboxes at the bottom.
 >
-> **What the packer did:** Used the slip for all five orders, but checked every line before sealing the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
+> **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
 >
 > **What happened to the orders:** Two of the five sealed bags had to be reopened to add a missing item. The previous five had also needed two reopened. The target was zero of the next five.
 

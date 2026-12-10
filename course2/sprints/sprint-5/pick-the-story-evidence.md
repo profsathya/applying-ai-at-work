@@ -30,7 +30,7 @@ Imagine handing a colleague two or three things that show what you tried. Choose
 
 **Part 1 · Evidence index.** Both items fit in the DOCX as text:
 
-1. **Friday, week 5 · original trial tally.** On real pickups, the packer used the slip on 5/5 orders but checked every line before sealing on only 3/5. Bags reopened for missing items: 2/5 before, 2/5 with the slip, against a target of 0/5. This shows what the packer did and that the count did not improve on this occasion.
+1. **Friday, week 5 · original trial tally.** On real pickups, the packer used the slip on 5/5 orders but marked each item as it went into the bag on only 3/5. Bags reopened for missing items: 2/5 before, 2/5 with the slip, against a target of 0/5. This shows what the packer did and that the count did not improve on this occasion.
 2. **Tuesday, week 7 · revised blank slip.** “[Shelf] · [Item] · □ Packed” This shows *where the checkbox moved*, not that it prevented a mistake. No order numbers, names or customer records are needed.
 
 **Part 2 · Personal reflection.** Use your own notes: what did you notice in the moment that the tally misses? Which alternative did you set aside, and why? If a person or the Dojo suggested a different direction, what did you take from it or reject? End with the decision your next observation would help you make. Write this part yourself.

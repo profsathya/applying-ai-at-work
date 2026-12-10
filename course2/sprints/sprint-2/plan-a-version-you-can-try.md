@@ -43,7 +43,7 @@ One signal tells you **what happened to the problem**. Another tells you **wheth
 
 **Quick practice (optional): Which belongs in “Your prediction”?** The worker packed five orders and had to reopen two. For the next five orders packed with the slip, the worker expects to reopen none. Say which line you would put under “Outcome for the person who has the problem” and which under “Your prediction” before reading on.
 
-> The outcome row starts with the observed count: **2 of the last 5 pickups reopened** to add a missing item. The prediction row says **0 of the next 5 pickups reopened**. Both use the same count. Only the first has happened. Even if all five stay closed, check the line marks separately before saying why.
+> The outcome row starts with the observed count: **2 of the last 5 pickups reopened** to add a missing item. The prediction row says **0 of the next 5 pickups reopened**. Both count reopened bags out of five. Only the first has happened. Even if all five stay closed, check the line marks separately before saying why.
 
 Write your own prediction before any trial. Keep its original wording once real use begins, even if the result surprises you.
 

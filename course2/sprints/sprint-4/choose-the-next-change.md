@@ -32,7 +32,7 @@ The [fictional pickup trial](artifact:cis502-follow-the-first-real-use) left the
 
 > **Revised blank slip** · [Shelf] · [Item] · □ Packed
 
-Friday of week 5 is still the **last real use**. The tally (three of five orders checked line by line before sealing; two reopened) explains the choice; it does not test the redraw. The packer’s next question is whether a box beside each item makes the routine easier to resume after an interruption. There is no result for the new slip yet.
+Friday of week 5 is still the **last real use**. The tally (each item marked as packed on three of five orders; two bags reopened) explains the choice; it does not test the redraw. The packer’s next question is whether a box beside each item makes the routine easier to resume after an interruption. There is no result for the new slip yet.
 
 ## Bring the decision to your walkthrough
 

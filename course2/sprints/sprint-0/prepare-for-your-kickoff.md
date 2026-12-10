@@ -45,4 +45,4 @@ In **Canvas Inbox**, compose a message, choose **CIS 502**, and select your cour
 
 Before the conversation, jot down what is ready, what got stuck, what you already tried and the question you want answered. Have the 502 Dojo note and your 501 files or restart brief handy. At the kickoff, check that the Dojo follows your preferences, share what your first check showed (or choose that check together if you haven't started), and decide whether to keep, update or switch the problem. Keep your notes private unless you choose to share them.
 
-**Next up in Sprint 1:** follow through on your 501 direction and find out whether anything has changed since you framed the problem.
+**Next up in Sprint 1:** follow through on the next check in your 501 work or restart brief. See what still holds before you choose a solution.
