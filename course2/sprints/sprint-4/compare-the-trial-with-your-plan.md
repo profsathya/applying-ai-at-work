@@ -31,7 +31,7 @@ During the first trial, one incoming lead opened the binder only after asking wh
 
 ## Read your own evidence
 
-In your project log, record the date or occasion, the version, the observed outcome and the assumption signal. Include any use since **Here’s my first version**. If there has been none, plan the next occasion now: **Here’s what I changed and why** asks for a use after Sprint 3. Keep the unit and context comparable to your baseline. If you have no starting count, use a dated earlier observation if one exists, or tell the reader that the size of the change is unknown. Do not invent a before value.
+In your project log, record the date or occasion, the version, the observed outcome and the assumption signal. Include any use since **Here’s my first version**. If there has been none, plan the next occasion now: **Here’s what I changed and why** asks for the date of your most recent use and whether it came after **Here’s my first version**. Copy your Sprint 2 prediction from **Draft solution design** as you wrote it, even if the result went another way. Keep the unit and context comparable to your baseline. If you have no starting count, use a dated earlier observation if one exists, or tell the reader that the size of the change is unknown. Do not invent a before value.
 
 Ask the person who tried the solution, “Where did you pause, or do something different from what you usually do?” Write a labeled paraphrase of what they said or did, with names removed. Paraphrase before you request any feedback. If you are the only user, describe your own behavior on an actual occasion. An instructor can challenge your interpretation. Only the person there can report what happened.
 

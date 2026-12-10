@@ -39,6 +39,8 @@ List three to five things your idea depends on. For each, name a quick check and
 
 Pick one signal for the result you want, and another for whether your riskiest assumption holds. In the handoff example, count **follow-up messages per shift** for the result and **cards read before the first question out of cards offered** for the assumption. The earlier baseline was six messages in two comparable shifts, or three per shift. A change in the message count alone cannot tell you whether anyone read the card.
 
+Before any trial, write down what you expect the result to be and by when. The handoff designer predicts two or fewer messages per shift over the first two shifts with the card. It goes in the row “Your prediction” of the check-in below.
+
 In your project log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can.
 
 Open [First draft of the plan](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. The check-in is required, not counted in your grade. Bring the exported draft to your instructor challenge.

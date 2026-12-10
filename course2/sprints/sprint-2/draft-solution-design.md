@@ -168,23 +168,25 @@ guided_assignment:
       cells:
       - text: 'The two signals for the first real use
 
-          Which outcome and assumption signals will you watch in real use, kept or revised after the rough test,
-          and what is your baseline?'
+          Which outcome and assumption signals will you watch in real use, kept or revised after the rough test?
+          Give your baseline and your prediction for the outcome.'
       - text: ''
         response: true
       guidance:
         example: 'Outcome: follow-up messages per shift, baseline three per shift over two comparable shifts.
-          Assumption: cards read before the first question, out of cards offered. Unchanged after the test.'
+          Prediction: two or fewer per shift over the first two shifts with the card. Assumption: cards read before
+          the first question, out of cards offered. Unchanged after the test.'
         avoid: Folding both into one measure. Fewer messages cannot show that anyone read the card.
     criteria:
     - Three to five assumptions each have a quick check marked planned or tried.
     - The rough test reports what a person did or what a record shows, separate from what you expected.
-    - The result names what it supports and what remains unknown. Two distinct signals and a baseline carry into
-      real use.
+    - The result names what it supports and what remains unknown. Two distinct signals, a baseline and a prediction
+      are recorded before the first real use.
   final_check:
   - Show one feasible version, who it asks for effort and the requirement it serves.
   - Show what AI and your instructor challenged and what you decided.
-  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals into Sprint 3.
+  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals and your
+    prediction into Sprint 3.
 allowed_extensions:
 - docx
 ---
@@ -209,4 +211,4 @@ Pair each of your top three to five assumptions with a quick way to check it, an
 
 For example, a lead who finds a card **after a prompt** shows that its words may be clear, while discovery remains uncertain. On the next shift, record whether the lead finds it unprompted. Count follow-up questions separately. If a rough test has yet to happen, leave those rows open, run a small safe check, then return to finish this task.
 
-For the last row, open **Own your progress · First draft of the plan** at Step 2, **Choose two signals and name your uncertainty**. Keep both signals as they were or revise them after the test, and keep this file handy in Sprint 3. You'll compare real use with what you expected here.
+For the last row, open **Own your progress · First draft of the plan** at Step 2, **Choose two signals, predict the outcome and name your uncertainty**, row “Your prediction.” Keep both signals as they were or revise them after the test. Copy your prediction, or revise it and say why, before the first real use. Keep this file handy in Sprint 3. In Sprint 4 you'll copy this prediction beside what actually happened, so leave it as written once real use begins.

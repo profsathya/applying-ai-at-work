@@ -22,7 +22,7 @@ Begin where your solution is now. Weeks 5–8 are one stretch of building, using
 
 **If you tried it but lack a record,** write down what you remember in your project log and label it as a recollection. On the next occasion, capture a dated observation or a redacted artifact as it happens. Ask permission before taking or sharing a photo. Paraphrase what people said and remove names. A captioned note can preserve the result without identifying anyone.
 
-**If the result surprised you,** return to your riskiest assumption. Name what you expected to see and what you actually saw. Check the other assumptions in **Draft solution design** if they help explain the difference. Ask your instructor to challenge your interpretation, live or in writing. Use the stakeholder’s response to decide whether the version itself needs to change.
+**If the result surprised you,** return to your riskiest assumption. Put your Sprint 2 prediction beside what you actually saw. Check the other assumptions in **Draft solution design** if they help explain the difference. Ask your instructor to challenge your interpretation, live or in writing. Use the stakeholder’s response to decide whether the version itself needs to change.
 
 **If a change is justified,** try the smallest adjustment that addresses the evidence. Mark it as proposed until you actually use it. If the first version works for now, record the evidence for keeping it and what might change your mind.
 

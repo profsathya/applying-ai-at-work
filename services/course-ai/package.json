@@ -2,6 +2,9 @@
   "name": "cti-course-ai",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --experimental-strip-types --test tests/*.test.mjs" },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "guidance-revision": "node --experimental-strip-types -e \"import('./netlify/functions/walkthrough-feedback.mts').then(m => console.log(m.feedbackRevision()))\""
+  },
   "engines": { "node": ">=22.18" }
 }

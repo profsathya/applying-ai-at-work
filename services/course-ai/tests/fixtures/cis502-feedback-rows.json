@@ -1,0 +1,296 @@
+[
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "how",
+    "request": "Question: How it would work\nGive the option a short name. What would actually happen, who does it and when?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "source",
+    "request": "Question: Where the idea came from\nWhere did you find it (your setting, your field or another field), and how did you check it?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "requirement",
+    "request": "Question: Which 501 requirement it serves\nWhich requirement from Section 4a does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "cost",
+    "request": "Question: What it costs and who pays\nWhat time, materials or help does it take, and who gives it up?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "choice",
+    "request": "Question: Your choice\nWhich option will you try, and which requirement mattered most in choosing it?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "trade-off",
+    "request": "Question: What you give up\nWhat does the option you did not choose offer that yours does not, and who bears that cost?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "resources",
+    "request": "Question: What you have to try it\nWhich time, tools and people are available now?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "baseline",
+    "request": "Question: Your baseline\nWhat is your starting count and its unit, or a dated observation? If you have neither, when and how will you get one?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
+    "row": "date",
+    "request": "Question: Date\nWhen did you make this check?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
+    "row": "occasion",
+    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or item 6 of your restart brief), and what did you actually do?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
+    "row": "finding",
+    "request": "Question: What you found or what blocked you\nWhat did you see, hear or read? If you could not check, what did you try and what stopped you?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
+    "row": "decision",
+    "request": "Question: Keep, update or switch the problem\nWill you keep, update or switch the problem, and what from your check supports that?\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
+    "row": "baseline",
+    "request": "Question: What you'll count or watch next\nWhat will you count or watch, and in what unit? This is your baseline. If you have no count yet, say when you will start.\nYour answer: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "version",
+    "row": "first-step",
+    "request": "Field: One ordinary use\nWho starts it and what do they do? Who acts next, and what do they need in front of them?\nYour version: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "version",
+    "row": "start",
+    "request": "Field: How you will start\nWhat can you make in a few hours with the time and access you have, and when can it first be used?\nYour version: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "version",
+    "row": "tradeoff",
+    "request": "Field: Who benefits and who pays\nWho gains from this version, and who spends extra time or effort?\nYour version: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "version",
+    "row": "requirement",
+    "request": "Field: The requirement that matters most\nWhich requirement from Options and direction does this version serve, and how?\nYour version: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "tests",
+    "row": "assumptions",
+    "request": "Field: Assumptions and quick checks\nList three to five assumptions. Pair each with a quick check and mark it planned or tried.\nYour evidence or plan: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "tests",
+    "row": "riskiest",
+    "request": "Field: Riskiest assumption\nWhich one would hurt the design most if it were wrong, and why?\nYour evidence or plan: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "tests",
+    "row": "tested",
+    "request": "Field: Rough test and what happened\nWhat rough version did you try, and what did someone actually do? If you could not watch, what does the record show?\nYour evidence or plan: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "tests",
+    "row": "supports",
+    "request": "Field: What the test supports and leaves open\nWhat does this result show, what is still unknown, and what will you keep or change?\nYour evidence or plan: (not entered)"
+  },
+  {
+    "activity": "cis502-draft-solution-design",
+    "checkpoint": "tests",
+    "row": "signals",
+    "request": "Field: The two signals for the first real use\nWhich outcome and assumption signals will you watch in real use, kept or revised after the rough test? Give your baseline and your prediction for the outcome.\nYour evidence or plan: (not entered)"
+  },
+  {
+    "activity": "cis502-first-draft-of-the-plan",
+    "checkpoint": "signals",
+    "row": "outcome",
+    "request": "Field: Outcome for the person who has the problem\nWhat will you count or observe, over what period, and where does it stand right now?\nYour plan: (not entered)"
+  },
+  {
+    "activity": "cis502-first-draft-of-the-plan",
+    "checkpoint": "signals",
+    "row": "prediction",
+    "request": "Field: Your prediction\nBefore any trial, what do you expect that count or observation to be, and by when?\nYour plan: (not entered)"
+  },
+  {
+    "activity": "cis502-first-draft-of-the-plan",
+    "checkpoint": "signals",
+    "row": "risk",
+    "request": "Field: Your riskiest assumption\nWhat must be true for this to work? State it so it could turn out false.\nYour plan: (not entered)"
+  },
+  {
+    "activity": "cis502-first-draft-of-the-plan",
+    "checkpoint": "signals",
+    "row": "assumption",
+    "request": "Field: The sign that it holds or fails\nWhat would someone have to do, and what could you see if they didn't?\nYour plan: (not entered)"
+  },
+  {
+    "activity": "cis502-first-draft-of-the-plan",
+    "checkpoint": "signals",
+    "row": "uncertainty",
+    "request": "Field: Biggest uncertainty to raise at the plan challenge\nWhich part of this plan are you least sure about?\nYour plan: (not entered)"
+  },
+  {
+    "activity": "cis502-first-draft-of-the-plan",
+    "checkpoint": "signals",
+    "row": "date",
+    "request": "Field: Date\nWhen did you complete this draft?\nYour plan: (not entered)"
+  },
+  {
+    "activity": "cis502-heres-my-first-version",
+    "checkpoint": "first-use",
+    "row": "occasion",
+    "request": "Field: Occasion and date\nWhen and where did the version meet a real task?\nYour evidence: (not entered)"
+  },
+  {
+    "activity": "cis502-heres-my-first-version",
+    "checkpoint": "first-use",
+    "row": "user",
+    "request": "Field: Who used it\nWhich role used the version? Use roles, not names.\nYour evidence: (not entered)"
+  },
+  {
+    "activity": "cis502-heres-my-first-version",
+    "checkpoint": "first-use",
+    "row": "action",
+    "request": "Field: What they did or said\nA labeled paraphrase with no names, or what the record shows if you could not watch.\nYour evidence: (not entered)"
+  },
+  {
+    "activity": "cis502-heres-my-first-version",
+    "checkpoint": "first-use",
+    "row": "outcome",
+    "request": "Field: Outcome signal compared with your baseline\nWhat did you count or observe, and how does it compare with your baseline and your Sprint 2 prediction?\nYour evidence: (not entered)"
+  },
+  {
+    "activity": "cis502-heres-my-first-version",
+    "checkpoint": "first-use",
+    "row": "assumption",
+    "request": "Field: Assumption signal\nWhat did you see about your riskiest assumption?\nYour evidence: (not entered)"
+  },
+  {
+    "activity": "cis502-heres-my-first-version",
+    "checkpoint": "first-use",
+    "row": "next",
+    "request": "Field: Next check\nWhat will you watch next, and which uncertainty does it answer?\nYour evidence: (not entered)"
+  },
+  {
+    "activity": "cis502-own-your-progress-first-trial-update",
+    "checkpoint": "trial-update",
+    "row": "date",
+    "request": "Field: Date and occasion\nToday's date, and whether you are reporting a rehearsal, a real use or a blocked attempt.\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-own-your-progress-first-trial-update",
+    "checkpoint": "trial-update",
+    "row": "tried",
+    "request": "Field: What you tried\nWhich version did you try, with whom, and where?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-own-your-progress-first-trial-update",
+    "checkpoint": "trial-update",
+    "row": "observed",
+    "request": "Field: What someone did or said\nA labeled paraphrase with no names. If nobody has used it yet, what held up the trial?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-own-your-progress-first-trial-update",
+    "checkpoint": "trial-update",
+    "row": "assumption",
+    "request": "Field: What it suggests about your riskiest assumption\nDoes this support it, cast doubt on it, or leave it untested so far?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-own-your-progress-first-trial-update",
+    "checkpoint": "trial-update",
+    "row": "next",
+    "request": "Field: Next action\nWhat will you do next, and on what real occasion?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-own-your-progress-first-trial-update",
+    "checkpoint": "trial-update",
+    "row": "help",
+    "request": "Field: Question for your instructor\nWhat help do you want? If none, say you can continue on your own.\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-revision-update",
+    "checkpoint": "update",
+    "row": "date",
+    "request": "Field: Date and occasion\nWhich real use are you reporting, and is it new since Here’s my first version? If there has been none, say so and name the next occasion.\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-revision-update",
+    "checkpoint": "update",
+    "row": "happened",
+    "request": "Field: What happened\nWhat did someone do, or what stopped the trial?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-revision-update",
+    "checkpoint": "update",
+    "row": "meaning",
+    "request": "Field: What it suggests\nWhat does this mean for your riskiest assumption?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-revision-update",
+    "checkpoint": "update",
+    "row": "next",
+    "request": "Field: Next move\nWhat will you check or adjust next, and what do you need from your instructor?\nYour update: (not entered)"
+  },
+  {
+    "activity": "cis502-what-i-changed-and-why",
+    "checkpoint": "signals",
+    "row": "assumption",
+    "request": "Signal: Riskiest assumption\nDid people use the version the way you expected?\nYour Sprint 2 prediction, copied: (not entered)\nWhat you observed: (not entered)\nHeld, failed or unclear: (not entered)"
+  },
+  {
+    "activity": "cis502-what-i-changed-and-why",
+    "checkpoint": "signals",
+    "row": "outcome",
+    "request": "Signal: Outcome\nWhat changed for the person doing the work, in your original unit?\nYour Sprint 2 prediction, copied: (not entered)\nWhat you observed: (not entered)\nHeld, failed or unclear: (not entered)"
+  },
+  {
+    "activity": "cis502-the-story-and-the-reflection",
+    "checkpoint": "evidence",
+    "row": "piece-one",
+    "request": "Item: (not entered)\nWhat it shows: (not entered)\nThe claim it supports: (not entered)\nLink, or \"inserted after export\": (not entered)"
+  },
+  {
+    "activity": "cis502-the-story-and-the-reflection",
+    "checkpoint": "evidence",
+    "row": "piece-two",
+    "request": "Item: (not entered)\nWhat it shows: (not entered)\nThe claim it supports: (not entered)\nLink, or \"inserted after export\": (not entered)"
+  },
+  {
+    "activity": "cis502-the-story-and-the-reflection",
+    "checkpoint": "evidence",
+    "row": "piece-three",
+    "request": "Item: (not entered)\nWhat it shows: (not entered)\nThe claim it supports: (not entered)\nLink, or \"inserted after export\": (not entered)"
+  }
+]
