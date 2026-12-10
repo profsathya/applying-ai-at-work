@@ -18,6 +18,7 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
+  criteria_open: true
   purpose: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
@@ -109,7 +110,7 @@ guided_assignment:
         avoid: A third item that repeats what the first two already show.
     criteria:
     - Each row names the item, the detail it shows and the one claim that detail supports.
-    - Each item is inserted after export or reachable through a link your instructor can open.
+    - Each item is inserted after export, reachable through a link your instructor can open, or written in its row.
     feedback_enabled: true
   - id: reflection
     kind: response
@@ -124,7 +125,10 @@ guided_assignment:
       differed or you changed course, and what you would take on next.
   final_check:
   - My DOCX contains both my story (or an accessible recording link) and the reflection I wrote myself.
-  - Two or three items show what was tried and what the evidence supports, each inserted after export or linked.
+  - Two or three items show what was tried and what the evidence supports, each inserted after export, linked or
+    written in its row.
+  - My reflection explains a decision that was mine, a tradeoff, where my ideas came from, a moment AI and I differed
+    or I changed course, and what I would take on next.
   - I tested any links in a private browser window, paraphrased other people’s words and removed private details.
 allowed_extensions:
 - docx
@@ -164,6 +168,6 @@ Write this part yourself. Your story already says what happened. In a few short 
 
 In the volunteer project, one lead missed the card inside the binder. That observation explains why its maker moved the card to the cover; the count alone would leave the choice unexplained. Earlier, the Dojo suggested adding an instructions field, and the maker rejected it to keep the card quick to fill in at the end of a shift. Find the equivalent decision in your own work.
 
-Optional AI feedback on this part can only ask for clearer evidence of your own judgment. It will not write or rewrite your reflection. You decide whether and how to revise.
+AI feedback is off for the reflection. Check it with the list under the box, then decide whether and how to revise.
 
 After exporting, open the DOCX and check that the story, evidence index and reflection travel together. Insert any remaining images and save the file before uploading it. Keep this copy as your portfolio record.

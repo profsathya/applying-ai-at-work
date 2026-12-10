@@ -19,6 +19,7 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
+  criteria_open: true
   purpose: Make a first plan that another person can challenge.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1

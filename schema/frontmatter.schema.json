@@ -158,7 +158,7 @@
         },
         "criteria_open": {
           "type": "boolean",
-          "description": "Reading presentation only: show the per-task self-check lists expanded initially, so scored expectations are visible."
+          "description": "Reading or walkthrough presentation only: show the per-task self-check lists expanded initially, so scored expectations are visible."
         },
         "export_filename": {
           "type": "string",
