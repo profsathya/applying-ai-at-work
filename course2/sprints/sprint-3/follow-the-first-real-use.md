@@ -27,7 +27,7 @@ In this fictional shop, the person packing pickup orders is also the person test
 >
 > **Version:** Items listed by shelf, with a row of checkboxes at the bottom.
 >
-> **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
+> **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
 >
 > **What happened to the orders:** Two of the five sealed bags had to be reopened to add a missing item. The previous five had also needed two reopened. The target was zero of the next five.
 
@@ -42,4 +42,4 @@ Five slips on the counter show what the routine produced. They do not tell you *
 
 Move among building, trying and looking at the evidence as your project needs. At least once across Sprints 3 and 4, show a version in real use, an actual user reaction or solo observation, evidence about the riskiest assumption and a comparison with the baseline and prediction you recorded in Sprint 2. Document that use in **Here’s my first version** or, at the latest, in **Here’s what I changed and why** at the end of week 8. A use that goes badly still counts. A demo or rehearsal is useful preparation, but it is not real use. If time is tight, build something small, try it once and mark any untried fix as a next step.
 
-Next, open [Here’s my first version](artifact:cis502-heres-my-first-version). Use the dated entries in your project log and your **Own your progress · First trial update**, and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.
+Next, open [Here’s my first version Canvas Walkthrough](artifact:cis502-heres-my-first-version). Use the dated entries in your project log and your **Own your progress · First trial update**, and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.

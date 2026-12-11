@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Here’s what I changed and why
+title: Here’s what I changed and why Canvas Walkthrough
 slug: what-i-changed-and-why
 artifact_id: cis502-what-i-changed-and-why
 sprint: 4

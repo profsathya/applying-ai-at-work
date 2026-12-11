@@ -50,4 +50,4 @@ Compare the time, materials and help each idea needs. The worker still doesn't k
 - **What you have to try it:** I have the printed orders, paper, a pencil and my usual pickup shift.
 - **Your baseline:** I reopened 2 of the last 5 pickup orders to add a missing item. I packed all five the usual way.
 
-Open [Options and direction](artifact:cis502-options-and-direction) and compare your own candidates. Could a reader tell which need decided your choice, who bears the cost, and what's available to try it? Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for Sprint 2.
+Open [Options and direction Canvas Walkthrough](artifact:cis502-options-and-direction) and compare your own candidates. Could a reader tell which need decided your choice, who bears the cost, and what's available to try it? Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for Sprint 2.

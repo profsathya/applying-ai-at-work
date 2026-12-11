@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Draft solution design
+title: Draft solution design Canvas Walkthrough
 slug: draft-solution-design
 artifact_id: cis502-draft-solution-design
 sprint: 2

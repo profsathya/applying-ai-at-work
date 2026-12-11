@@ -36,4 +36,4 @@ Friday of week 5 is still the **last real use**. The tally (each item marked as 
 
 ## Bring the decision to your walkthrough
 
-Caption your own dated note, tally, redacted photo or demo: which version does it show, and what can you tell from it? In [Here’s what I changed and why](artifact:cis502-what-i-changed-and-why), put the evidence or an accessible link in the same DOCX as your assumption check and decision. Keep **cis502-s4-what-i-changed-and-why.docx** for Sprint 5; the caption can follow the evidence into your final story.
+Caption your own dated note, tally, redacted photo or demo: which version does it show, and what can you tell from it? In [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why), put the evidence or an accessible link in the same DOCX as your assumption check and decision. Keep **cis502-s4-what-i-changed-and-why.docx** for Sprint 5; the caption can follow the evidence into your final story.

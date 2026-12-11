@@ -33,4 +33,4 @@ Use the Dojo as an editor. Give it one bounded task, using invented details. You
 
 ## Make the week 5 update
 
-Open [Own your progress · First trial update](artifact:cis502-own-your-progress-first-trial-update). Submit a short update, then request a check-in with your instructor through Canvas Inbox. If a live meeting cannot happen, ask for written feedback on the same question. If your instructor is unavailable, ask to be connected with another member of the teaching team. Start your real trial when you and the people involved are ready. You can use the feedback on your next round.
+Open [Own your progress · First trial update Canvas Walkthrough](artifact:cis502-own-your-progress-first-trial-update). Submit a short update, then request a check-in with your instructor through Canvas Inbox. If a live meeting cannot happen, ask for written feedback on the same question. If your instructor is unavailable, ask to be connected with another member of the teaching team. Start your real trial when you and the people involved are ready. You can use the feedback on your next round.
