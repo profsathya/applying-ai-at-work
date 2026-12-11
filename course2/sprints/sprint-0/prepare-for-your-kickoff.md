@@ -27,7 +27,21 @@ If you have CIS 501 work, open your latest copies, including any revisions you m
 
 Save a local copy of the [restart brief (plain text)](assets/restart-brief.txt). Use a problem you can observe yourself, even if only one person does the work. Short notes are enough. Mark gaps *unknown*. The filled-in example shows what one shop worker could bring without an earlier course project.
 
-**Worked restart brief · Preparing pickup orders (fictional)**
+### CIS 501 essentials for CIS 502 (optional)
+
+Use this if you're starting without a 501 file or want a refresher. It helps you fill in your restart brief. If you're ready, [skip to the worked example](#worked-restart-brief-preparing-pickup-orders-fictional). There is nothing extra to hand in.
+
+1. **Describe the problem as it happens (items 1–2).** Start with a recent occasion: what happened, who felt it and what it cost them. Put what you saw, heard from the person involved or found in a record apart from what you think explains it. One observation can show a problem happened once; it can't show how often or why.
+2. **Find the tension (items 2 and 4).** Name who feels the problem and who can set a limit on a change. They may be the same person. A more detailed handoff might save the next shift time and slow down the person closing. Say who would bear that cost. If you haven't seen the tension yet, say where it might show up.
+3. **Write conditions you can check (item 3).** What must any solution do or not break? Write two to four requirements, where each came from, and what would let you tell whether it was met. Name the outcome, not the tool. Don't guess how fast or how often it must work if you haven't checked.
+4. **Use what's been tried to choose your next check (items 5–7).** Compare one existing approach against your requirements. What does it meet, and what does it miss? Pick one thing you could find out that might change your choice. Bring that question to kickoff, even if you don't have an answer yet.
+
+**Two quick checks (optional).** Make your choice before reading the answer. These are fictional examples, not new work to submit.
+
+- **Observation or guess?** At a community center, three visitors walked into the wrong room on Tuesday. Is the evidence (A) that three visitors went to the wrong room or (B) that they ignored the signs? **A.** You saw where they went. You don't know if they saw the signs or whether the signs were clear.
+- **Requirement or solution?** At a repair desk, the shared schedule shows the shift times but not who is covering, and the team can't add another sign-in. Which requirement can you test: (A) build a dashboard or (B) let the person opening the desk see who is covering before the shift starts, without a new sign-in? **B.** It tells you what to observe without deciding how to do it. At the next handoff, check how people find the name now; they might already get it another way.
+
+### Worked restart brief · Preparing pickup orders (fictional)
 
 1. **The problem now.** Yesterday I sealed a pickup bag, then had to reopen it to add an item. The customer waited while I went back to the shelf.
 2. **People and evidence.** I pack the orders and work the pickup counter. I saw the missing item on the printed order when I handed over the bag. I suspect I skip lines when I go back and forth between shelves; I haven't checked that yet.
