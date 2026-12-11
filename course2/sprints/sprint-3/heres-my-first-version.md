@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Here’s my first version
+title: Here’s my first version Canvas Walkthrough
 slug: heres-my-first-version
 artifact_id: cis502-heres-my-first-version
 sprint: 3

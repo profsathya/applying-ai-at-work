@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Own your progress · Where I’m starting
+title: Own your progress · Where I’m starting Canvas Walkthrough
 slug: where-im-starting
 artifact_id: cis502-where-im-starting
 sprint: 1

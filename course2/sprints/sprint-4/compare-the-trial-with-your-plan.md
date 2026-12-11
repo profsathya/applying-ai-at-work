@@ -35,4 +35,4 @@ In your project log, record the date or occasion, the version, the observed outc
 
 Ask the person who tried the solution, “Where did you pause, or do something different from what you usually do?” Write a labeled paraphrase of what they said or did, with names removed. Paraphrase before you request any feedback. If you are the only user, describe your own behavior on an actual occasion. An instructor can challenge your interpretation. Only the person there can report what happened.
 
-Open [Own your progress · Revision update](artifact:cis502-revision-update) before your week 7 instructor conversation. Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep the dated file for [Here’s what I changed and why](artifact:cis502-what-i-changed-and-why) in week 8.
+Open [Own your progress · Revision update Canvas Walkthrough](artifact:cis502-revision-update) before your week 7 instructor conversation. Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep the dated file for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.

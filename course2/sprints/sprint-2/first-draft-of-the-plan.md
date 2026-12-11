@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Own your progress · First draft of the plan
+title: Own your progress · First draft of the plan Canvas Walkthrough
 slug: first-draft-of-the-plan
 artifact_id: cis502-first-draft-of-the-plan
 sprint: 2

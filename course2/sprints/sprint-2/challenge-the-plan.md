@@ -35,4 +35,4 @@ For a quick test, put a sample card where you intend to use it. Ask a willing le
 
 For your own riskiest assumption, what could you see in one small test that would change what you build?
 
-Use [Draft solution design](artifact:cis502-draft-solution-design) to record the decision and the test behind it. In Sprint 3, open its exported file, `cis502-s2-draft-solution-design.docx`, before the first ordinary use so you can compare your prediction with what happened.
+Use [Draft solution design Canvas Walkthrough](artifact:cis502-draft-solution-design) to record the decision and the test behind it. In Sprint 3, open its exported file, `cis502-s2-draft-solution-design.docx`, before the first ordinary use so you can compare your prediction with what happened.

@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Options and direction
+title: Options and direction Canvas Walkthrough
 slug: options-and-direction
 artifact_id: cis502-options-and-direction
 sprint: 1

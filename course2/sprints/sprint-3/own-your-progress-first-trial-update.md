@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Own your progress · First trial update
+title: Own your progress · First trial update Canvas Walkthrough
 slug: own-your-progress-first-trial-update
 artifact_id: cis502-own-your-progress-first-trial-update
 sprint: 3

@@ -49,4 +49,4 @@ Write your own prediction before any trial. Keep its original wording once real 
 
 In your project log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can.
 
-Open [First draft of the plan](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. The check-in is required, not counted in your grade. Bring the exported draft to your instructor challenge.
+Open [Own your progress · First draft of the plan Canvas Walkthrough](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. The check-in is required, not counted in your grade. Bring the exported draft to your instructor challenge.

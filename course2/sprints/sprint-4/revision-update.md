@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Own your progress · Revision update
+title: Own your progress · Revision update Canvas Walkthrough
 slug: revision-update
 artifact_id: cis502-revision-update
 sprint: 4

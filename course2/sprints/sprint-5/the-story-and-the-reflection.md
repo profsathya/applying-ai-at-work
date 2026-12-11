@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: The story and the reflection
+title: The story and the reflection Canvas Walkthrough
 slug: the-story-and-the-reflection
 artifact_id: cis502-the-story-and-the-reflection
 sprint: 5
