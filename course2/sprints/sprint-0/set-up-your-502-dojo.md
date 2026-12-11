@@ -36,12 +36,14 @@ On any platform, including Gemini, open a fresh chat. Name it **CIS 502 Dojo** i
 
 > Coach me through designing a small solution to my CIS 501 problem. Ask for my thinking first. Help me compare options, challenge assumptions, break a build into small steps and check what the evidence supports. Ask what I observed before interpreting a trial. Leave the decision to me. Never invent a source, a result, or a stakeholder reaction.
 
-Add a line in your own words about **how you like to work**. For instance, “I do better with one question at a time. When you see a weak spot, ask me about it before suggesting a fix.” Paste a short anonymized summary of your problem and a requirement from 501. Keep identifying details, employer documents and other people's messages outside the chat. You can keep your original files on your own device.
+Add a line in your own words about **how you like to work**. For instance, “I do better with one question at a time. When you see a weak spot, ask me about it before suggesting a fix.”
+
+Before you paste anything about your problem, keep identifying details, employer documents and other people's messages outside the chat. Your original files stay on your own device; nothing needs to be uploaded or connected. Then type a short anonymized summary of your problem and one requirement from 501 (from Section 4a of your **Integrated Problem Document**, or item 3 of your restart brief).
 
 ## Try it once
 
-Ask, “What would you need to know before we choose a solution?” Check whether it asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted.
+Ask, “What would you need to know before we choose a solution?” Check whether it asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted. If the replies still aren’t useful, try [Personalize your AI coach](artifact:cis502-personalize-your-ai-coach) before you move on.
 
-During each sprint, keep a dated private note with a short, safe excerpt from an AI exchange, what you used it for, and what you changed or decided yourself. A line or two is enough to find the decision again. Bring a redacted example to a check-in when useful. Keep full conversations private.
+In Sprint 1 you will start a dated **project log**. When an AI exchange shapes a decision, add a short, safe excerpt to it, what you used it for, and what you changed or decided yourself. A line or two is enough to find the decision again. Bring a redacted example to a check-in when useful. Keep full conversations private.
 
 Use **Next** to gather your 501 work and arrange the week-1 kickoff.

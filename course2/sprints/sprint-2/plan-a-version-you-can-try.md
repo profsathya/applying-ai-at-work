@@ -15,30 +15,38 @@ completion_requirement: must_view
 
 # Plan a version you can try
 
-Open the 501 requirement that mattered most when you chose your direction. Picture the first time someone will use your idea. What happens first? Who takes over? What would make it worth their time?
+Open **Options and direction** at Step 2, row “Your choice,” and find the requirement that mattered most. Picture the first time someone will use your idea. What happens first? Who takes over? What would make it worth their time?
 
 ## Follow one use from start to finish
 
-In our fictional volunteer example, the outgoing lead writes the **next owner** and **next action** on a card in the existing shift binder. The incoming lead reads the card, then handles the request. Naming an owner meets one requirement. Two fields keep writing manageable during a busy handoff. Incoming leads may save time while outgoing leads do extra work. A longer form could shift more work onto the person who is already rushing.
+The fictional shop worker copies one pickup order onto a slip grouped by shelf. At each shelf, the worker puts the item in the bag and marks its line in a check area at the bottom of the slip. Then the worker seals the bag. Nobody else has to double-check it at the counter, but the worker now spends time copying the order before packing.
 
 Sketch your steps the same way. For each key step, name the person, the action and the stakeholder need it serves. Include a likely limit such as time, permission or access. Choose what you can make in a few hours, when you can start and whether the benefit justifies the burden for those involved.
 
 ## Find the assumption that could undo it
 
-An **assumption** is something your solution needs to be true that you have yet to check. “The incoming lead will find and read the card before asking” is an assumption. “We will keep getting messages” describes a possible consequence if it fails.
+An **assumption** is something your design needs to be true that you haven't checked. For the shelf slip to work, the worker has to use the lines *as items go in*. If the worker checks them all from memory afterward, the bag could still be missing something.
 
-List three to five things your idea depends on. For each, name a quick check and consider both how uncertain it is and how badly the design would suffer if you were wrong. Circle the one you most need to test.
+List three to five things your idea depends on. Pair each with a quick check. Here are three for the slip:
 
-| What the handoff card depends on | A cheap way to check |
+| What the worker needs to know | One way to check before building |
 |---|---|
-| Incoming lead finds the card in time | Put a sample in the binder. Watch where a lead looks for the next task. |
-| Outgoing lead has enough time | Time a two-field entry during a normal handoff. |
-| Both leads understand the next action | Ask each to describe what they would do after reading one sample. |
+| Will I mark the lines as I pack? | Handwrite one sample slip. Pack a practice bag from an old order and note when I actually mark each line. |
+| Can I copy every item onto the slip? | Compare one handwritten slip with its original order, line by line. |
+| Can I prepare a slip in the time available? | Time one handwritten slip against the gap between two pickups. |
+
+**Which risk comes first?** The worker already groups items by shelf during stock counts, but has never used a check area while packing a bag. If that part fails, even an accurately copied, quickly prepared slip won't catch a skipped item. Choose the assumption that would most change your design if it were wrong, especially when you have little evidence for it.
 
 ## Keep two signals
 
-Pick one signal for the result you want, and another for whether your riskiest assumption holds. In the handoff example, count **follow-up messages per shift** for the result and **cards read before the first question out of cards offered** for the assumption. The earlier baseline was six messages in two comparable shifts, or three per shift. A change in the message count alone cannot tell you whether anyone read the card.
+One signal tells you **what happened to the problem**. Another tells you **whether the idea was used as intended**. For the shop worker, that second signal is how many orders had every line checked as items went in, before sealing. A complete bag alone can't tell you that: some orders were complete even with the old routine.
 
-In a small log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can. Take your draft into the zero-point check-in.
+**Quick practice (optional): Which belongs in “Your prediction”?** The worker packed five orders and had to reopen two. For the next five orders packed with the slip, the worker expects to reopen none. Say which line you would put under “Outcome for the person who has the problem” and which under “Your prediction” before reading on.
 
-Open [First draft of the plan](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. Bring the exported draft to your instructor challenge.
+> The outcome row starts with the observed count: **2 of the last 5 pickups reopened** to add a missing item. The prediction row says **0 of the next 5 pickups reopened**. Both count reopened bags out of five. Only the first has happened. Even if all five stay closed, check the line marks separately before saying why.
+
+Write your own prediction before any trial. Keep its original wording once real use begins, even if the result surprises you.
+
+In your project log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can.
+
+Open [Own your progress · First draft of the plan Canvas Walkthrough](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. The check-in is required, not counted in your grade. Bring the exported draft to your instructor challenge.

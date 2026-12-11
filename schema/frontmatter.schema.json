@@ -156,9 +156,13 @@
           "type": "boolean",
           "description": "A newly authored walkthrough can stand on its own without replacing or retiring another course item."
         },
+        "stacked_tables": {
+          "type": "boolean",
+          "description": "Walkthrough presentation only: on narrow screens, stack each source-table row as a card with its AI feedback control under the row instead of scrolling sideways."
+        },
         "criteria_open": {
           "type": "boolean",
-          "description": "Reading presentation only: show the per-task self-check lists expanded initially, so scored expectations are visible."
+          "description": "Reading or walkthrough presentation only: show the per-task self-check lists expanded initially, so scored expectations are visible."
         },
         "export_filename": {
           "type": "string",
@@ -258,6 +262,8 @@
               },
               "feedback_enabled": {"type": "boolean"},
               "feedback_omission_reason": {"type": "string", "minLength": 1},
+              "reports_on_people": {"const": true, "description": "This field asks about other people. It shows a self-check list instead of AI feedback, and its text is never sent to the feedback service."},
+              "self_check": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "description": "Extra self-check lines for a reports_on_people field."},
               "read_only": {"type": "boolean"},
               "header_rows": {"type": "integer", "enum": [0, 1], "default": 1},
               "document_after": {"type": "array", "items": {"type": "string"}},
@@ -309,6 +315,8 @@
                   "properties": {
                     "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
                     "label": {"type": "string", "minLength": 1},
+                    "reports_on_people": {"const": true},
+                    "self_check": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
                     "guidance": {
                       "type": "object", "additionalProperties": false,
                       "properties": {

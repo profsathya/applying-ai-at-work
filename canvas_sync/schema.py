@@ -336,6 +336,25 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
                 errors.append(f'{label}: {task.get("id")}: disabled AI feedback requires feedback_omission_reason')
             if task.get('feedback_enabled') and not config.get('feedback_endpoint'):
                 errors.append(f'{label}: task feedback requires feedback_endpoint')
+            # Fields that ask about other people never send text to the feedback service.
+            people_items = [(task, 'task')] + [(row, 'row') for row in task.get('rows', []) if isinstance(row, dict)]
+            for item, scope in people_items:
+                where = f'{label}: {task.get("id")}' + (f'.{item.get("id")}' if scope == 'row' else '')
+                if 'reports_on_people' in item and item['reports_on_people'] is not True:
+                    errors.append(f'{where}: reports_on_people must be true when present')
+                if 'self_check' in item and (not item.get('reports_on_people') or not isinstance(item['self_check'], list)
+                        or not all(isinstance(line, str) and line.strip() for line in item['self_check'])):
+                    errors.append(f'{where}: self_check must be a list of text lines on a reports_on_people field')
+            if task.get('reports_on_people'):
+                if task.get('kind', 'response') != 'response':
+                    errors.append(f'{label}: {task.get("id")}: reports_on_people on a task applies only to response tasks; mark table rows instead')
+                if task.get('feedback_enabled'):
+                    errors.append(f'{label}: {task.get("id")}: a reports_on_people task cannot enable AI feedback')
+            if task.get('kind') == 'table' and any(isinstance(row, dict) and row.get('reports_on_people')
+                                                   and not any(isinstance(cell, dict) and cell.get('response')
+                                                               for cell in row.get('cells', []))
+                                                   for row in task.get('rows', [])):
+                errors.append(f'{label}: {task.get("id")}: reports_on_people applies only to rows with response cells')
             if task.get('kind') == 'group':
                 fields = task.get('fields') or []
                 field_ids = [field.get('id') for field in fields if isinstance(field, dict)]
@@ -375,8 +394,10 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
         errors.extend(f'{label}: repeated_tables {message}' for message in _repeated_table_errors(config, tasks, walkthrough))
     if config.get('presentation') == 'reading' and config.get('feedback_endpoint'):
         errors.append(f'{label}: reading presentation does not support an AI feedback endpoint')
-    if 'criteria_open' in config and config.get('presentation') != 'reading':
-        errors.append(f'{label}: criteria_open requires reading presentation')
+    if 'criteria_open' in config and config.get('presentation') not in ('reading', 'walkthrough'):
+        errors.append(f'{label}: criteria_open requires reading or walkthrough presentation')
+    if 'stacked_tables' in config and config.get('presentation') != 'walkthrough':
+        errors.append(f'{label}: stacked_tables requires walkthrough presentation')
     if config.get('presentation') == 'compact':
         if (not isinstance(tasks, list) or len(tasks) != 1 or not isinstance(tasks[0], dict)
                 or tasks[0].get('kind', 'response') != 'response' or not tasks[0].get('instruction_section')):

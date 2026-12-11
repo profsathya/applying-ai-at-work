@@ -16,7 +16,7 @@ learner_labels: true
 
 # What happened when someone used it?
 
-Open your Sprint 2 design and Sprint 3 first version. Put the outcome you wanted beside the assumption you most needed to test. They answer different questions. A result can improve even when the assumption fails.
+Open **Draft solution design** at Step 3, row “The two signals for the first real use,” and **Here’s my first version** at Step 2, your first real use. Put the outcome you wanted beside the assumption you most needed to test. They answer different questions. A result can improve even when the assumption fails.
 
 ## Read the two signals separately
 
@@ -26,14 +26,13 @@ The fictional volunteer team chose a two-field card for shift handoffs. Their **
 | --- | --- | --- |
 | Two shifts before the card | 6 messages ÷ 2 shifts = 3 | No card in use yet |
 | Two shifts with the card inside the binder | 4 ÷ 2 = 2 | 1 of 2 |
-| Two shifts with the card on the cover | 3 ÷ 2 = 1.5 | 2 of 2 |
 
-During the first trial, the incoming lead opened the binder only after asking who owned the request. The lead said the card was buried. Moving it to the cover addressed what the learner observed. There were fewer messages in the next two shifts, but a quieter queue could also explain that. Two shifts give a reason to keep testing.
+During the first trial, one incoming lead opened the binder only after asking who owned the request and said the card was buried. The message count fell while the assumption held only once in two shifts, so the card cannot take credit for the whole drop. Moving the card to the binder cover answers what the learner observed. Until someone uses it there, that move is the next thing to try, not a result.
 
 ## Read your own evidence
 
-Record the date or occasion, the version, the observed outcome and the assumption signal. Keep the unit and context comparable to your baseline. If you have no starting count, use a dated earlier observation if one exists, or tell the reader that the size of the change is unknown. Do not invent a before value.
+- **Record the use.** Note the date, version, outcome and assumption signal in your log. If you're revisiting the Sprint 3 trial, use its original date and say there was no later use. If you've only rehearsed, name your next real occasion.
+- **Compare like with like.** Copy your original Sprint 2 prediction and use the baseline's unit and context. If you don't have a starting count, use an earlier dated observation or say you don't know how much changed.
+- **Ask what happened.** Ask the user where they paused or changed their routine. Label your paraphrase and remove names before requesting feedback. If you're the only user, record what you actually did. Your instructor can help you interpret the evidence.
 
-Ask the person who tried the solution, “Where did you pause, or do something different from what you usually do?” Capture a short, anonymous account of what they actually said or did. If you are the only user, describe your own behavior on an actual occasion. An instructor can challenge your interpretation. Only the person there can report what happened.
-
-Open [your revision update](artifact:cis502-revision-update) before the next course-team conversation. Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep this dated version for your week 8 report.
+Open [Own your progress · Revision update Canvas Walkthrough](artifact:cis502-revision-update) before your [week 7 instructor check-in](artifact:cis502-schedule-a-15-minute-check-in). Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep the dated file for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.

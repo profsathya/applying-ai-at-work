@@ -17,18 +17,24 @@ learning_goal: Read a first trial for evidence about both the intended outcome a
 
 # Follow the first real use
 
-Put the version where the next real task happens. Invite the person who would normally do the task to use it. With their agreement, watch for one action you named in Sprint 2. Afterwards, ask, “Where did you pause?” Record what they actually did or said in your own notes. If you are the only intended user, try it in your own routine and record your own observation. Label who supplied each piece of evidence.
+Try the version where the work normally happens. Invite the people who would usually do it, or try it yourself if you're the only user.
 
-## Keep two observations apart
+- With permission, watch for the action you named in **Draft solution design**. If you can't watch, use a record the work already leaves, with permission.
+- Ask, “Where did you pause?” In your project log, name the evidence source and paraphrase responses without names. If you worked alone, record what you did.
 
-The volunteer team’s goal is fewer follow-up messages about ownership. Their riskiest assumption is that an incoming lead will find the card before they ask for help. Those are different questions. Here is their fictional first trial.
+## A solo trial that missed its target
 
-| What they watched | What they saw |
-| --- | --- |
-| Follow-up messages over two comparable shifts | Six before the change and four in the first trial. That is three per shift before and two per shift during the trial. |
-| Was the card read before the first follow-up? | One of the two cards was read in time. A lead said the other card was buried in the binder. |
+In this fictional shop, the person packing pickup orders is also the person testing the slip. Running an old order through a slip organized by shelf was a **rehearsal**: it let the packer practice marking each line, with no customer order at stake. Packing five actual pickups on Friday was **real use**: those bags had to go to customers.
 
-The message count fell, but only one card was read in time. Two shifts give the team a reason to try a new location and keep counting. They still cannot tell how much of the change came from the card.
+> **Project log · Friday, week 5 · packer’s own tally**
+>
+> **Version:** Items listed by shelf, with a row of checkboxes at the bottom.
+>
+> **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
+>
+> **What happened to the orders:** Two of the five sealed bags had to be reopened to add a missing item. The previous five had also needed two reopened. The target was zero of the next five.
+
+Five slips on the counter show what the routine produced. They do not tell you *when* the checks happened or whether a bag had to be reopened. The packer’s note answers those questions without copying a single customer order. In your own log, what would let you distinguish using the version from getting the result you wanted?
 
 ## Choose the next move
 
@@ -37,6 +43,6 @@ The message count fell, but only one card was read in time. Two shifts give the 
 - **If the result surprises you**, check how you counted. Ask the person what happened, change one thing you can explain and try again when possible.
 - **If the design seems to work**, keep the current version long enough to see whether the observation repeats. Record why you kept it.
 
-Move among building, trying and looking at the evidence as your project needs. Across Sprints 3 and 4, show a version in real use, an actual user reaction or solo observation, evidence about the riskiest assumption and a comparison with your original sign of success. If time is tight, complete a small cycle: build something usable, try it, then review what happened. Mark an untried fix as a next step. A failed attempt can give you the most useful evidence.
+At least once across Sprints 3 and 4, show your version in real use. Record it in the Sprint 3 walkthrough or in Sprint 4 at the end of week 8. A use that goes badly still counts. A demo or rehearsal is useful preparation, but it is not real use. Include the version, a user reaction or your own observation, evidence about the riskiest assumption, and a comparison with your Sprint 2 baseline and prediction. If time is tight, try a smaller version once and label any fix you haven't tried.
 
-Next, open [Here’s my first version](artifact:cis502-heres-my-first-version). Use the dated trial note and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.
+Next, open [Here’s my first version Canvas Walkthrough](artifact:cis502-heres-my-first-version). Use the dated entries in your project log and your **Own your progress · First trial update**, and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.

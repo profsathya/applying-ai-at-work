@@ -22,7 +22,29 @@ def enabled_checkpoints(frontmatter: dict) -> list[str]:
         return []
     return [task['id'] for task in config.get('tasks', []) if isinstance(task, dict)
             and isinstance(task.get('id'), str) and not task.get('read_only')
-            and task.get('feedback_enabled', True)]
+            and task.get('feedback_enabled', True) and not task.get('reports_on_people')
+            and not (task.get('kind') == 'table' and all(
+                row.get('reports_on_people') for row in task.get('rows', [])
+                if any(cell.get('response') for cell in row.get('cells', []))))]
+
+
+def withheld_fields(frontmatter: dict) -> dict[str, list[str]]:
+    """Checkpoints, or table row labels under a checkpoint, that ask about other people.
+
+    The service refuses these without calling the provider; the registry's `withheld` must match."""
+    config = frontmatter.get('guided_assignment') or {}
+    if config.get('presentation') != 'walkthrough' or not config.get('feedback_endpoint'):
+        return {}
+    withheld: dict[str, list[str]] = {}
+    for task in config.get('tasks', []):
+        if not isinstance(task, dict) or task.get('read_only') or task.get('feedback_enabled', True) is False:
+            continue
+        if task.get('reports_on_people'):
+            withheld[task['id']] = ['*']
+        labels = [row['label'] for row in task.get('rows', []) if row.get('reports_on_people')]
+        if labels:
+            withheld[task['id']] = labels
+    return withheld
 
 
 def check_registration(frontmatter: dict, registry_path: Path = REGISTRY) -> list[str]:
