@@ -55,7 +55,7 @@ Keep your brief on your own device. It feeds the first Sprint 1 check-in; there 
 
 ## Arrange the kickoff
 
-1. In **Canvas Inbox**, choose **CIS 502** and select your instructor under **Teachers**. Offer a few times for a week-1 kickoff. If you can't meet live, ask for written feedback. Use the same route for later check-ins, or ask the teaching team for a backup reviewer if needed.
+1. [Schedule a 15-minute check-in](artifact:cis502-schedule-a-15-minute-check-in) for week 1, or ask your instructor for written feedback in Canvas Inbox.
 2. Bring your 502 Dojo note, your 501 files or restart brief, and one question. Note what you've tried and what's stuck. Keep private notes to yourself unless you choose to share them.
 3. At kickoff, check that your Dojo follows your preferences. Review your first check or choose one together, then decide whether to keep, update or switch your problem.
 
