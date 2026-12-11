@@ -4,7 +4,7 @@
 
 **Benchmark:** read-only inspection of course 180 Modules and CIS 501 source. Both practice and graded examples use the same suffix, such as “Brainstorm your list Canvas Walkthrough,” “First frames Canvas Walkthrough,” and “Integrated Problem Document Canvas Walkthrough.” Source retains the shorter name as the body heading, so CIS 502 now does the same. The rule is for actual Canvas Walkthroughs, not regular content pages. The four required, ungraded check-ins keep the “Own your progress ·” family distinction and their existing Home helper text. The native sprint labels, enrollment sections and assignment steps are not renamed.
 
-**Edits:** add the suffix to the frontmatter titles of the nine walkthroughs, and use those exact labels in the nine teaching-page links that tell the learner which walkthrough to open. Keep short references in prose when discussing submitted work rather than identifying a navigation link. No other prose, assignments, rubrics, URLs, IDs, deadlines or placement changed. The current Home and sprint index labels already derive from artifact titles, so no curated configuration edit is needed.
+**Edits:** add the suffix to the frontmatter titles of the nine walkthroughs, and use those exact labels in the nine teaching-page links that tell the learner which walkthrough to open. Keep short references in prose when discussing submitted work rather than identifying a navigation link. Also remove a duplicate “the bag” in the worked solo trial, noted in review. No other prose, assignments, rubrics, URLs, IDs, deadlines or placement changed. The current Home and sprint index labels already derive from artifact titles, so no curated configuration edit is needed.
 
 **Review:** read `docs/AUTHORING.md` and the relevant `.agents/skills/maintain-homepage/SKILL.md` (SHA-256 `69667d75625fd82ece0872206d867b5e38ac9520a1ad858190114b8f972a65e7`), `.agents/skills/reviewing-course-text/SKILL.md` (local revision 6), and its `references/review-record.md` (SHA-256 `3db21621b6d48db06a73b9eb063b150c017797b3839e426ce916e53dc91b9b0e`). Independent reviewers checked the 501 pattern, potential module-name duplication and existing-ID update semantics. No substantive instruction or requirements changed.
 
@@ -20,7 +20,7 @@
 - `course2/sprints/sprint-2/draft-solution-design.md`: `924d6063ae185b58b38e3aff27ad6f86038088d4978ee9412eb6ed724555c4dd`
 - `course2/sprints/sprint-2/first-draft-of-the-plan.md`: `adf6cf20896317360359574d1efe3d29461e60a9b32cc06e2def8c03fb78e981`
 - `course2/sprints/sprint-2/plan-a-version-you-can-try.md`: `06e7c9b4537e02c646a3b84e3158c6bd796b1c984e5f7c7ac8a20d2356d45d52`
-- `course2/sprints/sprint-3/follow-the-first-real-use.md`: `5635778c5a62b63ca930f8fc56a8a74059fa6c707d704c4b68b6ef153a191a0c`
+- `course2/sprints/sprint-3/follow-the-first-real-use.md`: `2769fcd8344bd6541430b87d12202fe3f323f18164628fa3662c8f349b076b8a`
 - `course2/sprints/sprint-3/get-ready-for-the-first-trial.md`: `80fa2e53c480233b582de74ed0d9c7c670d7b448fa5df710827ecda2a5bdc32d`
 - `course2/sprints/sprint-3/heres-my-first-version.md`: `eb42339dd0c1a0ae15b0427672a3cd9ffe258c8fee66ca52896458c4c4bacc9e`
 - `course2/sprints/sprint-3/own-your-progress-first-trial-update.md`: `d3e4cc6ca3445eaf715c2be76a7a59f95498b9fa227e97efbb7934432cf85751`

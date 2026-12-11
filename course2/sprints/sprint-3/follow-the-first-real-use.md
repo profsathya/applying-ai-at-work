@@ -27,7 +27,7 @@ In this fictional shop, the person packing pickup orders is also the person test
 >
 > **Version:** Items listed by shelf, with a row of checkboxes at the bottom.
 >
-> **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
+> **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
 >
 > **What happened to the orders:** Two of the five sealed bags had to be reopened to add a missing item. The previous five had also needed two reopened. The target was zero of the next five.
 
