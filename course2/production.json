@@ -512,16 +512,16 @@
       "canvas_payload_hash": "578a45e03796e23661984cbb61381e9bb6ac28337d78b9b3607cbf81e057080a",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "9934301976aff2d5b3ac12925bb82ad02668a0dae3afc5355ca5f56be23c66da",
-      "hosted_hash": "63effef33231e3b238fa3563a63b97f73eef1aa21ee7dcbb1c71c52688073657",
-      "hosted_last_rendered": "2026-12-10T23:57:20+00:00",
+      "content_hash": "9d21e4d955aa5e7f36f483c7f9b20d3d91e4ddac0db0e929f504807485f66eac",
+      "hosted_hash": "7aa802efe2709811086b16a463d409a661780c5080d2eee05b2dfdb09c85d655",
+      "hosted_last_rendered": "2026-12-11T00:28:46+00:00",
       "hosted_path": "course2/activities/welcome-to-cis-502.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/welcome-to-cis-502.html",
-      "last_pushed": "2026-12-10T23:57:20+00:00",
+      "last_pushed": "2026-12-11T00:28:46+00:00",
       "local_path": "course2/sprints/sprint-0/welcome-to-cis-502.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "f988a373344d13b913d16bb123e2cac0d64a4366"
+      "source_commit": "22078f199d5bfcd8a39f66f09381920c630e0362"
     },
     "cis502-what-i-changed-and-why": {
       "artifact_id": "cis502-what-i-changed-and-why",
@@ -555,17 +555,17 @@
       "canvas_payload_hash": "9df2959fb21485b520244cf7aab3e49404960471e89005851649d5ef899fd5e4",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "8ec4c4b82da1df181e50cb71bc7a8672451969b15fbf628e023a52766892bf71",
+      "content_hash": "f953114522aa6d8e8a318e1bb00d2b0f2804e896a93f0c89f9054d3a7c38b3c1",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "e88f04dd50cabb70126e5150667329d350d531b30cbb874dd017b0053e198b94",
-      "hosted_last_rendered": "2026-12-11T00:24:05+00:00",
+      "hosted_hash": "c7141470c43eb19f110203cb03b380b9e922fdd85b454725adb161882ab2826f",
+      "hosted_last_rendered": "2026-12-11T00:28:46+00:00",
       "hosted_path": "course2/assignments/where-im-starting.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/where-im-starting.html",
-      "last_pushed": "2026-12-11T00:24:05+00:00",
+      "last_pushed": "2026-12-11T00:28:46+00:00",
       "local_path": "course2/sprints/sprint-1/where-im-starting.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "15c727da32a80b2652b1d8d1372147dafea6018d"
+      "source_commit": "22078f199d5bfcd8a39f66f09381920c630e0362"
     }
   },
   "instance": {
@@ -574,5 +574,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-11T00:24:19+00:00"
+  "last_sync": "2026-12-11T00:28:46+00:00"
 }
