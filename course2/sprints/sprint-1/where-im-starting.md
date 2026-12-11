@@ -121,6 +121,8 @@ learning_goal: Decide what your latest observation means for the problem you bro
 
 Open your CIS 501 **Readiness Report** at **Part 5: My direction**, the current version of your **Integrated Problem Document** and your project log. If you used the Sprint 0 restart brief, open that instead. In week 1, make one small move on the direction you chose in 501. Bring the result here, even if the result is that you are still waiting. This check-in is required, not counted in your grade.
 
+Need help turning this in? [Watch “How to submit a Canvas Walkthrough” on the Welcome page](artifact:cis502-welcome-to-cis-502). Downloading the Word file does not submit it.
+
 ## Record your starting point
 
 A volunteer left 501 planning to watch one shift change. “The lead skipped the old checklist during Tuesday’s handoff” is something they saw. “The checklist is too long” is their explanation, which they still need to check. They kept the problem and began counting follow-up messages per shift.
