@@ -48,6 +48,17 @@ You can revise after feedback. To pass the course, every sprint deliverable must
 
 ## How to turn in a Canvas Walkthrough
 
+See the download and upload buttons in Canvas Student View. This is a fictional example. You won’t submit anything in Sprint 0.
+
+```video
+{"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (38 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
+```
+
+1. At the bottom of the walkthrough, select **Download as Word document** and check the file.
+2. Scroll back to the top of the Canvas assignment and select **Start Assignment** (or **New Attempt**).
+3. Under **File Upload**, choose the .docx you just downloaded. Select **Submit Assignment**.
+4. Wait for Canvas to confirm the submission, then look for your filename in **Submission Details**. Keep a copy.
+
 **Can I finish later?** Yes. Write in the walkthrough; the draft stays in the same browser on the same device if storage is available. Before switching devices, download a Word copy. **Get AI feedback** is optional. It can ask you about a draft, but it doesn’t submit or grade your work.
 
 **How do I know it went through?** Open the downloaded .docx and check your answers. In the Canvas assignment, choose **Start Assignment** (or **New Attempt**), **File Upload**, then **Submit Assignment**. Look for your filename in the submission details. Seeing your answers in the walkthrough is not a submission receipt.
