@@ -29,7 +29,7 @@ Save a local copy of the [restart brief (plain text)](assets/restart-brief.txt).
 
 ### CIS 501 essentials for CIS 502 (optional)
 
-Use this if you're starting without a 501 file or want a refresher. It helps you fill in the restart brief above. If you're ready, go straight to the worked example below. There is nothing extra to hand in.
+Use this if you're starting without a 501 file or want a refresher. It helps you fill in your restart brief. If you're ready, [skip to the worked example](#worked-restart-brief-preparing-pickup-orders-fictional). There is nothing extra to hand in.
 
 1. **Describe the problem as it happens (items 1–2).** Start with a recent occasion: what happened, who felt it and what it cost them. Put what you saw, heard from the person involved or found in a record apart from what you think explains it. One observation can show a problem happened once; it can't show how often or why.
 2. **Find the tension (items 2 and 4).** Name who feels the problem and who can set a limit on a change. They may be the same person. A more detailed handoff might save the next shift time and slow down the person closing. Say who would bear that cost. If you haven't seen the tension yet, say where it might show up.
