@@ -58,7 +58,7 @@ The **Own your progress** check-ins are required but don't count toward your gra
 See the download and upload buttons in Canvas Student View. This is a fictional example. You won’t submit anything in Sprint 0.
 
 ```video
-{"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (38 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
+{"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
 ```
 
 1. At the bottom of the walkthrough, select **Download as Word document** and check the file.
