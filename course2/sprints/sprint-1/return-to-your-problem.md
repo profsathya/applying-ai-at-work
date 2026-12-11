@@ -16,13 +16,21 @@ learner_labels: true
 
 # What still holds after the break?
 
-Open your final **Integrated Problem Document** (sections 4a–4c), **Stakeholder Map** and **Readiness Report** from CIS 501. Start with the direction you chose in the Readiness Report, **Part 5: My direction**. What might have changed since you wrote it? A condition you left open or a reason you felt unready can be your first check. If you are new to this sequence, cannot find a file, or are returning with a changed problem, fill in the restart brief on [Bring your 501 work to the kickoff](artifact:cis502-prepare-for-your-kickoff). Use its problem, people, requirements, conflict and next check here. Both paths lead to the same options assignment.
+Start with **Part 5: My direction** in your 501 **Readiness Report**. Keep the **Integrated Problem Document** (sections 4a–4c) and **Stakeholder Map** handy. What might have changed? Start by checking a condition you left open.
+
+If you don't have those files or are working on a new problem, use the [restart brief](artifact:cis502-prepare-for-your-kickoff). Both routes lead to the same options assignment.
 
 ## Follow through on your next step
 
-Do the smallest part of that direction that could affect your choice this week. If you planned to **read up**, check one source for the fact that matters. To **investigate what's out there**, inspect a real tool or routine against one requirement. To **talk to someone**, ask the person closest to the gap what happened last time. To **watch and measure**, observe one ordinary occasion. If you cannot watch the moment itself, look at a record the work already leaves, such as a message thread, a ticket log, a sign-in sheet or meeting notes, with permission from whoever keeps it. To **try something small**, with permission, try one reversible step and record what happened. A slow check can run alongside the rest of the sprint. Say what is still missing and when you can check again.
+Pick one check that could change your choice this week:
 
-Start one dated **project log**: counts, observations, short AI excerpts and decisions. Every later sprint adds to it. A private document or notebook is enough. Paraphrase what other people say and leave out names.
+- **Read up:** Look up one fact in a real source.
+- **Investigate what's out there:** Compare a tool or routine with one requirement.
+- **Talk to someone:** Ask the person closest to the problem what happened last time.
+- **Watch and measure:** Observe one normal occasion. If you can't be there, use an existing record with permission.
+- **Try something small:** With permission, try one step you can undo.
+
+Start a dated **project log** for observations, counts, short AI excerpts and decisions. Paraphrase people, leave out names, and note when you can return to any unfinished check.
 
 **From a restart brief to “Where I’m starting.”** The fictional shop worker wrote “watch and measure” in item 6 of the [restart brief example](artifact:cis502-prepare-for-your-kickoff). That was a plan. Here are the check-in rows *after* the worker tried it:
 
@@ -36,6 +44,8 @@ Start one dated **project log**: counts, observations, short AI excerpts and dec
 
 ## Get a picture of today
 
-A baseline is a record of what happens before you try a change. If useful, count one thing in a unit that matches how the work arrives: **per shift**, **per request** or **per meeting**. If the amount of work swings from week to week, counting per request or per meeting keeps a busy stretch from looking like a worse problem. Or describe what you observe at the same point in a routine. The worker's baseline is **2 of the last 5 pickups reopened**: two affected orders, five packed. Counting orders rather than every time a bag was opened lets them compare the next five pickups the same way. That starting count goes in **Your baseline** in the week-2 **Options and direction** walkthrough. If you have no baseline yet, leave it open and start observing now. Write each count in your project log with its date.
+A baseline is what you observe before you try a change. Count in the same unit you'll use later: per shift, request or meeting. You can also record a dated observation at the same point in a routine.
 
-Bring a short note to your week 1 kickoff on what you checked, any setup problem and one question. If you have not started a check, you can choose one together there. Use the meeting to decide whether to keep, update or switch the problem. If you switch, start a fresh baseline for the new problem and label earlier observations separately. Record what you tried and what you can say from it in [Own your progress · Where I’m starting Canvas Walkthrough](artifact:cis502-where-im-starting). Submit the exported Word file, cis502-s1-where-im-starting.docx, in Canvas and keep a copy with your 501 materials or restart brief. In week 2 you will check each possible solution against that starting evidence.
+The worker reopened **2 of 5 orders**. Each order counts once, even if they reopened it twice. If you don't have a baseline yet, start observing and date what you record. If you switch problems, start a new baseline and keep the old notes separate.
+
+Bring your first check or one question to the kickoff. Use [Where I’m starting Canvas Walkthrough](artifact:cis502-where-im-starting) to record what you tried and whether you'll keep, update or switch the problem. Submit the exported **cis502-s1-where-im-starting.docx** in Canvas and keep a copy. In week 2, bring that evidence to **Options and direction**.

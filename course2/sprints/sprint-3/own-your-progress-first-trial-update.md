@@ -19,7 +19,7 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
-  criteria_open: true
+  criteria_open: false
   stacked_tables: true
   purpose: Distinguish what the current trial shows from what you still need to learn, and ask for useful help.
   feedback_protocol: walkthrough-v1

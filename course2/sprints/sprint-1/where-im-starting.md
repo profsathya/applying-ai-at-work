@@ -16,7 +16,7 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
-  criteria_open: true
+  criteria_open: false
   stacked_tables: true
   purpose: Decide what your latest observation means for the problem you brought from CIS 501.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback

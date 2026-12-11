@@ -27,7 +27,7 @@ Build the story around one occasion when your solution was actually used. Show w
 2. Use a phone camera or a recorder already on your computer. Show the solution in use, tell the viewer what to look at, and speak the key numbers or observations. You can point the camera at the work and keep your face off screen.
 3. Play the file back. Make sure the work is visible and the sound is understandable. Upload it to a drive you already use (for example your college Google Drive or OneDrive), give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. Put the link in your DOCX. A written account is always an option if recording or uploading is difficult.
 
-**About the video.** Its example differs from this page: the card moves to the front of the binder rather than the cover, and the tally counts shifts that recorded an owner rather than follow-up messages. “Write your own reflection first” means write it yourself. The video’s “Request feedback on your response” no longer applies: AI feedback is off for the story and the reflection, so check each with the list under its box. In the assignment, Part 1 (story and evidence) still comes before Part 2 (reflection).
+**One change since the video:** AI feedback is off for the story and reflection. Use the checklist under each field. The video shows a different tally for the binder example; use evidence from your own work.
 
 ```video
 {"src":"assets/record-story.mp4","title":"Record and submit a short evidence story","captions":"assets/record-story.vtt"}
@@ -49,6 +49,9 @@ In Canvas, start the assignment and choose the exported DOCX file. Select Submit
 
 ## Submit one DOCX
 
-Open [The story and the reflection Canvas Walkthrough](artifact:cis502-the-story-and-the-reflection). Write your story in the first field, or enter the full link to your recording and say where to look. Set sharing so the instructor can open it without making the recording public. In the evidence table, give each of two or three items what it shows, the claim it supports, and a link, the words “inserted after export,” or the data itself written in the row. Write the reflection yourself in its own field. AI feedback is off for the story and the reflection; check each with the list under its box. You choose how to revise.
+Open [The story and the reflection Canvas Walkthrough](artifact:cis502-the-story-and-the-reflection).
 
-Download the Word document and open it. Check the story, evidence and reflection. Insert any redacted screenshots, photos or demo stills next to their rows and save. In Canvas, use **Start Assignment** or **New Attempt**, select **File Upload**, and attach only this DOCX. Select **Submit Assignment** and check that the receipt shows **cis502-s5-story-and-reflection.docx**.
+1. Add your written story or the restricted recording link. Tell your instructor where to look.
+2. Add two or three evidence items. Say what each shows and what claim it supports. Include the data or a link, or write “inserted after export” and add the redacted file to the DOCX.
+3. Write the reflection yourself in its own field. Use the checklists to review both parts.
+4. Export and check **cis502-s5-story-and-reflection.docx**. Upload only that file in Canvas and confirm its filename in **Submission Details**. See the [submission video on the Welcome page](artifact:cis502-welcome-to-cis-502) if you need the upload steps.
