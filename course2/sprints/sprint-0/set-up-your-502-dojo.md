@@ -42,7 +42,7 @@ Before you paste anything about your problem, keep identifying details, employer
 
 ## Try it once
 
-Ask, “What would you need to know before we choose a solution?” Check whether it asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted.
+Ask, “What would you need to know before we choose a solution?” Check whether it asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted. If the replies still aren’t useful, try [Personalize your AI coach](artifact:cis502-personalize-your-ai-coach) before you move on.
 
 In Sprint 1 you will start a dated **project log**. When an AI exchange shapes a decision, add a short, safe excerpt to it, what you used it for, and what you changed or decided yourself. A line or two is enough to find the decision again. Bring a redacted example to a check-in when useful. Keep full conversations private.
 

@@ -21,6 +21,8 @@ modules:
       meta: Week 1 kickoff · Meet or request written feedback
     - slug: schedule-a-15-minute-check-in
       meta: Book 15 minutes or request written feedback
+    - slug: personalize-your-ai-coach
+      meta: Optional practice · Test one coaching preference
 - sprint: 1
   title: Sprint 1 · Choose a direction
   tag: Weeks 1–2
