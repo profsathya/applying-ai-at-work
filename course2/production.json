@@ -352,16 +352,16 @@
       "canvas_payload_hash": "0e1cc1cbc4da2a2ead4077cc52ed9b52b37914c7145a6e7700e29d9d05a8e5ab",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "680566e529c0fad63807f78e307656387ad95a930ad7620bc57ce55d1cd817f0",
-      "hosted_hash": "fc07b9efd43849f2fdb47f3bcb3f25f12750d55ee9e45d6acbe056ffe682368f",
-      "hosted_last_rendered": "2026-12-10T23:57:19+00:00",
+      "content_hash": "35ff8debf935861954317e93963757e67cfad8e1afdd4257c04b9273c9914c7a",
+      "hosted_hash": "ff8f01c5008238685b27c8ec64f9368bd02d24a0a8d02f9994d9aa9b6a2733c4",
+      "hosted_last_rendered": "2026-12-11T00:32:46+00:00",
       "hosted_path": "course2/activities/prepare-for-your-kickoff.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/prepare-for-your-kickoff.html",
-      "last_pushed": "2026-12-10T23:57:19+00:00",
+      "last_pushed": "2026-12-11T00:32:46+00:00",
       "local_path": "course2/sprints/sprint-0/prepare-for-your-kickoff.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "f988a373344d13b913d16bb123e2cac0d64a4366"
+      "source_commit": "80d9bbf055444e861f74bf9ed78bbef097db8bc6"
     },
     "cis502-return-to-your-problem": {
       "artifact_id": "cis502-return-to-your-problem",
@@ -574,5 +574,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-11T00:28:46+00:00"
+  "last_sync": "2026-12-11T00:32:46+00:00"
 }
