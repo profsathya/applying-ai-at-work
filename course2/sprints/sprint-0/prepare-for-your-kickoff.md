@@ -14,7 +14,7 @@ completion_requirement: must_view
 
 # Bring your 501 work to the kickoff
 
-If you have CIS 501 work, open your latest copies, including any revisions you made after feedback. If you are starting without those files or your problem has changed, use the restart brief below instead. Both routes prepare you for the same week-1 conversation.
+Bring your latest 501 files, including revisions. If you don't have those files or your problem changed, use the restart brief below. Either way, you're preparing for the same week-1 kickoff.
 
 | Bring | Find the part you will use first |
 |---|---|
@@ -25,21 +25,21 @@ If you have CIS 501 work, open your latest copies, including any revisions you m
 
 ## Starting without 501 files
 
-Save a local copy of the [restart brief (plain text)](assets/restart-brief.txt). Use a problem you can observe yourself, even if only one person does the work. Short notes are enough. Mark gaps *unknown*. The filled-in example shows what one shop worker could bring without an earlier course project.
+[Download the restart brief (plain text)](assets/restart-brief.txt). Pick a problem you can observe. Use short notes and mark what you don't know yet.
 
 ### CIS 501 essentials for CIS 502 (optional)
 
-Use this if you're starting without a 501 file or want a refresher. It helps you fill in your restart brief. If you're ready, [skip to the worked example](#worked-restart-brief-preparing-pickup-orders-fictional). There is nothing extra to hand in.
+Already know what to write? [Skip to the worked example](#worked-restart-brief-preparing-pickup-orders-fictional).
 
-1. **Describe the problem as it happens (items 1–2).** Start with a recent occasion: what happened, who felt it and what it cost them. Put what you saw, heard from the person involved or found in a record apart from what you think explains it. One observation can show a problem happened once; it can't show how often or why.
-2. **Find the tension (items 2 and 4).** Name who feels the problem and who can set a limit on a change. They may be the same person. A more detailed handoff might save the next shift time and slow down the person closing. Say who would bear that cost. If you haven't seen the tension yet, say where it might show up.
-3. **Write conditions you can check (item 3).** What must any solution do or not break? Write two to four requirements, where each came from, and what would let you tell whether it was met. Name the outcome, not the tool. Don't guess how fast or how often it must work if you haven't checked.
-4. **Use what's been tried to choose your next check (items 5–7).** Compare one existing approach against your requirements. What does it meet, and what does it miss? Pick one thing you could find out that might change your choice. Bring that question to kickoff, even if you don't have an answer yet.
+1. **Items 1–2: Start with one occasion.** Who was affected, and what did it cost them? Separate what you observed from what you think caused it.
+2. **Items 2 and 4: Name the tension.** Who benefits from a change, and who takes on extra work? It may be the same person.
+3. **Item 3: Write two to four requirements.** Say where each came from and how you'd check it. Name what needs to happen before picking a tool.
+4. **Items 5–7: Decide what to check next.** What does an existing approach handle, and where does it fall short? Bring one question to kickoff that could change your decision.
 
-**Two quick checks (optional).** Make your choice before reading the answer. These are fictional examples, not new work to submit.
+**Two quick checks (optional).** Pick an answer before reading on.
 
-- **Observation or guess?** At a community center, three visitors walked into the wrong room on Tuesday. Is the evidence (A) that three visitors went to the wrong room or (B) that they ignored the signs? **A.** You saw where they went. You don't know if they saw the signs or whether the signs were clear.
-- **Requirement or solution?** At a repair desk, the shared schedule shows the shift times but not who is covering, and the team can't add another sign-in. Which requirement can you test: (A) build a dashboard or (B) let the person opening the desk see who is covering before the shift starts, without a new sign-in? **B.** It tells you what to observe without deciding how to do it. At the next handoff, check how people find the name now; they might already get it another way.
+- **Observation or guess?** Three visitors went to the wrong room. What did you observe: (A) where they went or (B) that they ignored the signs? **A.** You don't know if they saw the signs.
+- **Requirement or solution?** Which can you test without choosing a tool: (A) build a dashboard or (B) show the opener who's covering before the shift starts, without a new sign-in? **B.** It tells you what the solution has to do.
 
 ### Worked restart brief · Preparing pickup orders (fictional)
 
@@ -55,8 +55,8 @@ Keep your brief on your own device. It feeds the first Sprint 1 check-in; there 
 
 ## Arrange the kickoff
 
-In **Canvas Inbox**, compose a message, choose **CIS 502**, and select your course instructor under **Teachers**. Ask for a week-1 kickoff and offer times that work. If you cannot meet live, request the same conversation in writing. Use the same route to request your plan challenge in late week 3 or early week 4 and your trial check-ins in weeks 5 and 7. If your instructor is unavailable, ask the teaching team for a backup reviewer through the same course.
-
-Before the conversation, jot down what is ready, what got stuck, what you already tried and the question you want answered. Have the 502 Dojo note and your 501 files or restart brief handy. At the kickoff, check that the Dojo follows your preferences, share what your first check showed (or choose that check together if you haven't started), and decide whether to keep, update or switch the problem. Keep your notes private unless you choose to share them.
+1. In **Canvas Inbox**, choose **CIS 502** and select your instructor under **Teachers**. Offer a few times for a week-1 kickoff. If you can't meet live, ask for written feedback. Use the same route for later check-ins, or ask the teaching team for a backup reviewer if needed.
+2. Bring your 502 Dojo note, your 501 files or restart brief, and one question. Note what you've tried and what's stuck. Keep private notes to yourself unless you choose to share them.
+3. At kickoff, check that your Dojo follows your preferences. Review your first check or choose one together, then decide whether to keep, update or switch your problem.
 
 **Next up in Sprint 1:** follow through on the next check in your 501 work or restart brief. See what still holds before you choose a solution.

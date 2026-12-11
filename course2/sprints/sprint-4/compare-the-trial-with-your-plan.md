@@ -31,8 +31,8 @@ During the first trial, one incoming lead opened the binder only after asking wh
 
 ## Read your own evidence
 
-In your project log, record the date or occasion, the version, the observed outcome and the assumption signal. If the trial in **Here’s my first version** is still your most recent use, keep its original date and say there has been no later use. If you have only rehearsed, name the next real occasion rather than reporting a result. Copy your Sprint 2 prediction from **Draft solution design** as you wrote it, even if the result went another way. Keep the unit and context comparable to your baseline. If you have no starting count, use a dated earlier observation if one exists, or tell the reader that the size of the change is unknown. Do not invent a before value.
-
-Ask the person who tried the solution, “Where did you pause, or do something different from what you usually do?” Write a labeled paraphrase of what they said or did, with names removed. Paraphrase before you request any feedback. If you are the only user, describe your own behavior on an actual occasion. An instructor can challenge your interpretation. Only the person there can report what happened.
+- **Record the use.** Note the date, version, outcome and assumption signal in your log. If you're revisiting the Sprint 3 trial, use its original date and say there was no later use. If you've only rehearsed, name your next real occasion.
+- **Compare like with like.** Copy your original Sprint 2 prediction and use the baseline's unit and context. If you don't have a starting count, use an earlier dated observation or say you don't know how much changed.
+- **Ask what happened.** Ask the user where they paused or changed their routine. Label your paraphrase and remove names before requesting feedback. If you're the only user, record what you actually did. Your instructor can help you interpret the evidence.
 
 Open [Own your progress · Revision update Canvas Walkthrough](artifact:cis502-revision-update) before your week 7 instructor conversation. Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep the dated file for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.

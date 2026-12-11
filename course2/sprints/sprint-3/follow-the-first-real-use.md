@@ -17,7 +17,10 @@ learning_goal: Read a first trial for evidence about both the intended outcome a
 
 # Follow the first real use
 
-Put the version where the next real task happens. Invite the person who would normally do the task, or the group that does it, to use it. With their agreement, watch for one action you named in your **Draft solution design**. If you can't watch, use the record the task already leaves (a message thread, a ticket log, a sign-in sheet, meeting notes), with permission. Afterwards, ask, “Where did you pause?” Record what they actually did or said in your project log, as a labeled paraphrase without names. If you are the only intended user, try it in your own routine and record your own observation. Label who supplied each piece of evidence.
+Try the version where the work normally happens. Invite the people who would usually do it, or try it yourself if you're the only user.
+
+- With permission, watch for the action you named in **Draft solution design**. If you can't watch, use a record the work already leaves, with permission.
+- Ask, “Where did you pause?” In your project log, name the evidence source and paraphrase responses without names. If you worked alone, record what you did.
 
 ## A solo trial that missed its target
 
@@ -40,6 +43,6 @@ Five slips on the counter show what the routine produced. They do not tell you *
 - **If the result surprises you**, check how you counted. Ask the person what happened, change one thing you can explain and try again when possible.
 - **If the design seems to work**, keep the current version long enough to see whether the observation repeats. Record why you kept it.
 
-Move among building, trying and looking at the evidence as your project needs. At least once across Sprints 3 and 4, show a version in real use, an actual user reaction or solo observation, evidence about the riskiest assumption and a comparison with the baseline and prediction you recorded in Sprint 2. Document that use in **Here’s my first version** or, at the latest, in **Here’s what I changed and why** at the end of week 8. A use that goes badly still counts. A demo or rehearsal is useful preparation, but it is not real use. If time is tight, build something small, try it once and mark any untried fix as a next step.
+At least once across Sprints 3 and 4, show your version in real use. Record it in the Sprint 3 walkthrough or in Sprint 4 at the end of week 8. A use that goes badly still counts. A demo or rehearsal is useful preparation, but it is not real use. Include the version, a user reaction or your own observation, evidence about the riskiest assumption, and a comparison with your Sprint 2 baseline and prediction. If time is tight, try a smaller version once and label any fix you haven't tried.
 
 Next, open [Here’s my first version Canvas Walkthrough](artifact:cis502-heres-my-first-version). Use the dated entries in your project log and your **Own your progress · First trial update**, and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.

@@ -18,7 +18,7 @@ guided_assignment:
   version: '1.1'
   standalone: true
   presentation: walkthrough
-  criteria_open: true
+  criteria_open: false
   stacked_tables: true
   purpose: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
   feedback_protocol: walkthrough-v1
