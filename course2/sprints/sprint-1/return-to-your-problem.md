@@ -18,7 +18,7 @@ learner_labels: true
 
 Start with **Part 5: My direction** in your 501 **Readiness Report**. Keep the **Integrated Problem Document** (sections 4a–4c) and **Stakeholder Map** handy. What might have changed? Start by checking a condition you left open.
 
-If you don't have those files or are working on a new problem, use the [restart brief](artifact:cis502-prepare-for-your-kickoff). Both routes lead to the same options assignment.
+If you don't have those files or are working on a new problem, use the [restart brief](artifact:cis502-prepare-for-your-kickoff). Both routes lead to the same options assignment. If you haven’t arranged your week-1 kickoff, [request a time or written feedback](artifact:cis502-schedule-a-15-minute-check-in).
 
 ## Follow through on your next step
 

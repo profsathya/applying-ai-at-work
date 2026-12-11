@@ -19,6 +19,8 @@ modules:
       meta: Teaching page
     - slug: prepare-for-your-kickoff
       meta: Week 1 kickoff · Meet or request written feedback
+    - slug: schedule-a-15-minute-check-in
+      meta: Book 15 minutes or request written feedback
 - sprint: 1
   title: Sprint 1 · Choose a direction
   tag: Weeks 1–2
@@ -38,6 +40,8 @@ modules:
       meta: Teaching page
     - slug: options-and-direction
       meta: Graded submission · Complete/Incomplete
+    - slug: sprint-1-reflection
+      meta: Required reflection · Not counted in your grade
 - sprint: 2
   title: Sprint 2 · Plan and challenge the first version
   tag: Weeks 3–4
@@ -56,6 +60,8 @@ modules:
       meta: Week 3 or 4 · Ask your instructor to challenge your plan
     - slug: draft-solution-design
       meta: Graded submission · Complete/Incomplete
+    - slug: sprint-2-reflection
+      meta: Required reflection · Not counted in your grade
 - sprint: 3
   title: Sprint 3 · Try the first version
   tag: Weeks 5–6
@@ -74,6 +80,8 @@ modules:
       meta: Teaching page
     - slug: heres-my-first-version
       meta: Graded submission · Complete/Incomplete
+    - slug: sprint-3-reflection
+      meta: Required reflection · Not counted in your grade
 - sprint: 4
   title: Sprint 4 · Change the solution using evidence
   tag: Weeks 7–8
@@ -92,6 +100,8 @@ modules:
       meta: Teaching page
     - slug: what-i-changed-and-why
       meta: Graded submission · Complete/Incomplete
+    - slug: sprint-4-reflection
+      meta: Required reflection · Not counted in your grade
 - sprint: 5
   title: Sprint 5 · Tell the story and reflect
   tag: Weeks 9–10

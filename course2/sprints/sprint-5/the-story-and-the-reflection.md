@@ -158,7 +158,7 @@ If you have two pieces, leave the third row empty.
 
 ## Reflect in your own words
 
-Write this part yourself. Your story already says what happened. In a few short paragraphs, cover:
+Read back your Sprint 1–4 reflections. Look for one place your thinking changed, or a decision you would make the same way again. Use your notes to write this part yourself; you don’t need to upload them again. Your story already says what happened. In a few short paragraphs, cover:
 
 1. What changed, and what is still open.
 2. What your stakeholder said along the way, paraphrased. If you were the only user, what you noticed in your own use.
