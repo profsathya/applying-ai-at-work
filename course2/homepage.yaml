@@ -18,7 +18,7 @@ modules:
     - slug: set-up-your-502-dojo
       meta: Teaching page
     - slug: prepare-for-your-kickoff
-      meta: Bring 501 work or write one private restart brief
+      meta: Bring 501 work or open the private restart brief template
     - slug: schedule-a-15-minute-check-in
       meta: Book 15 minutes or request written feedback
     - slug: personalize-your-ai-coach
