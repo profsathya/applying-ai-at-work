@@ -205,6 +205,11 @@
           "enum": ["brainstorm-list-v1", "walkthrough-v1"]
         },
         "feedback_omission_reason": {"type": "string", "minLength": 1},
+        "feedback_availability": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Walkthrough introduction text telling learners which responses offer optional AI feedback."
+        },
         "repeated_tables": {
           "type": "object",
           "required": ["tasks", "field_guide_heading", "field_guide_intro", "check_intro"],
@@ -316,6 +321,8 @@
                     "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
                     "label": {"type": "string", "minLength": 1},
                     "reports_on_people": {"const": true},
+                    "display_label": {"type": "string", "minLength": 1, "description": "Learner-facing name; does not replace the registered feedback row label."},
+                    "display_question": {"type": "string", "minLength": 1, "description": "Learner-facing prompt; does not change the registered feedback request."},
                     "self_check": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
                     "guidance": {
                       "type": "object", "additionalProperties": false,

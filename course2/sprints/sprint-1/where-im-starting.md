@@ -18,14 +18,14 @@ guided_assignment:
   presentation: walkthrough
   criteria_open: false
   stacked_tables: true
-  purpose: Decide what your latest observation means for the problem you brought from CIS 501.
+  purpose: Decide whether to keep, update or switch your problem after your first check.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1
   export_filename: cis502-s1-where-im-starting.docx
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 1, week 1 check-in (required, not counted in the grade): the learner''s first check on their 501 direction, what it showed, the keep, update or switch decision and the baseline later sprints compare against.'
+  - 'CIS 502, Sprint 1, week 1 check-in (required, not counted in the grade): the first check from Readiness Report Part 5 or restart brief item 6, the result or blocker, the decision and the baseline or plan.'
   - The date of the check is in the first row.
   tasks:
   - id: starting-point
@@ -87,7 +87,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: Keep. Requests still lose their owner at shift change, and the skipped checklist supports my 501 requirement that any routine take very little writing during a busy shift.
+        example: Keep. Requests still lose their owner at shift change, and the skipped checklist supports my requirement that any routine take very little writing during a busy shift.
         avoid: Keeping the problem by default. Point to something you saw, or say what would make you update it.
     - id: baseline
       label: What you'll count or watch next
@@ -101,11 +101,11 @@ guided_assignment:
         example: Follow-up messages the incoming lead sends per shift. Six over two ordinary shifts, or three per shift. I will note any unusually busy shift.
         avoid: A number with no unit or period. "Lots of messages" or "six messages" cannot be compared later; "three per shift" can.
     criteria:
-    - Each row answers its own question. Name a real action tied to your Part 5 direction, keep what you found separate
+    - Each row answers its own question. Name what you tried for Readiness Report Part 5 or restart brief item 6. Keep what you found separate
       from your explanation, give a reason for keeping, updating or switching, and give a count with its unit, an observation
       to watch or when you will start one.
   final_check:
-  - I dated the check and named the Part 5 direction I followed and what I actually did.
+  - I dated my check, named my direction from Readiness Report Part 5 or restart brief item 6 and said what I actually tried.
   - I said what I found or what blocked me, separate from my explanation.
   - I said whether I will keep, update or switch the problem, and why.
   - I named what I will count or watch next, with its unit, or when I will start.
@@ -114,17 +114,17 @@ grading_type: pass_fail
 omit_from_final_grade: true
 allowed_extensions:
 - docx
-learning_goal: Decide what your latest observation means for the problem you brought from CIS 501.
+learning_goal: Decide whether to keep, update or switch your problem after your first check.
 ---
 
 # Own your progress · Where I’m starting
 
-Open your CIS 501 **Readiness Report** at **Part 5: My direction**, the current version of your **Integrated Problem Document** and your project log. If you used the Sprint 0 restart brief, open that instead. In week 1, make one small move on the direction you chose in 501. Bring the result here, even if the result is that you are still waiting. This check-in is required, not counted in your grade.
+Open your project log and either **Part 5: My direction** in your **Readiness Report** or **item 6** of your [restart brief](artifact:cis502-prepare-for-your-kickoff). Use the check you tried in week 1. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
 
 Need help turning this in? [Watch “How to submit a Canvas Walkthrough” on the Welcome page](artifact:cis502-welcome-to-cis-502). Downloading the Word file does not submit it.
 
 ## Record your starting point
 
-A volunteer left 501 planning to watch one shift change. “The lead skipped the old checklist during Tuesday’s handoff” is something they saw. “The checklist is too long” is their explanation, which they still need to check. They kept the problem and began counting follow-up messages per shift.
+A volunteer planned to watch one shift change. “The lead skipped the old checklist during Tuesday’s handoff” is something they saw. “The checklist is too long” is their explanation, which they still need to check. They kept the problem and began counting follow-up messages per shift.
 
 Use a sentence or two in each row. If you switch problems, label the new starting point. If your action is blocked, say what you tried, the obstacle and the next check you can reach. If a row repeats what someone told you, write a labeled paraphrase and leave out names. AI feedback is off for the row “What you found or what blocked you,” so check it with the list under the table. You will return to this document when you compare solutions in week 2.

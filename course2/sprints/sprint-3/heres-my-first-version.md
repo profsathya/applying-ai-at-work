@@ -134,6 +134,7 @@ guided_assignment:
     - The outcome and assumption signals are reported separately, with the outcome compared with the baseline and
       the Sprint 2 prediction.
     - The next check follows from the outcome or assumption signal in your plan.
+    - If you only have a demo or rehearsal, describe it, mark the use rows “not used yet” and name the next real occasion. Report real-use evidence by the end of week 8.
     feedback_enabled: true
   final_check:
   - My DOCX shows the version in words, as embedded evidence or through a tested link.
@@ -146,7 +147,7 @@ allowed_extensions:
 
 # Here’s my first version
 
-Open your **Draft solution design** at Step 3, row “The two signals for the first real use,” your **Own your progress · First trial update** and your project log. Put the version you actually tried beside them. By the end of week 6, show what someone could use and what you learned when they used it. Your instructor looks for the version, your design decision, evidence from use and the next check. This assignment is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Open your **Draft solution design** at Step 3, row “The two signals for the first real use,” your **Own your progress · First trial update** and your project log. Put the version you actually tried beside them. By the end of week 6, show the first version, explain one design decision and report what you observed. If you’ve only run a demo or rehearsal, say what it showed, write “not used yet” in the rows about use and name your next real occasion. Report at least one real use by the end of week 8 in Sprint 4 if you haven’t already. A demo or rehearsal is not real use. This assignment is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
 
 ## Identify one design decision
 

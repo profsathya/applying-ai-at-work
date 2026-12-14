@@ -41,6 +41,8 @@ Put the recording’s instructor-accessible link in your story and check its sha
 
 Write your own reflection first. Request feedback on your response. Look for a question you can answer from what you observed. You decide what to change.
 
+**Update:** That feedback instruction is out of date. Use the checklist for your story and reflection. AI feedback is available only on the evidence rows.
+
 I’d add why I moved the card to the front of the binder. One lead had missed it behind the sign-in sheet. That was my decision, and this observation explains it.
 
 Check both parts, then download the Word document. Open it and make sure your story, reflection, captions, and evidence link are all there.

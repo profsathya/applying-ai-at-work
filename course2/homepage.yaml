@@ -1,15 +1,15 @@
 course:
   title: CIS 502 · Designing Solutions with AI
-  lead: Start with the problem you framed in CIS 501, or with the Sprint 0 restart brief if you are new or missing a 501 file. By week 10, show what happened when you tried your solution,
-    including what fell short and why. Open a sprint below to return to your work.
+  lead: Bring your CIS 501 work, or use the private restart brief if you’re starting without it.
+    By week 10, show what happened when you tried your solution, including what fell short and why.
   footer: Computing Talent Initiative · De Anza College · Designing Solutions with AI
 modules:
 - sprint: 0
   title: Sprint 0 · Get set up
-  tag: Before week 1
+  tag: Getting started
   open: true
-  goal: Set up your private 502 Dojo, gather your 501 work or restart brief, and arrange your week-1 kickoff.
-  prereq: Before week 1. Nothing to submit.
+  goal: Set up your private 502 Dojo, get your 501 work or restart brief ready, and arrange your week-1 kickoff.
+  prereq: Start as soon as you have access. Nothing to submit in Sprint 0.
   groups:
   - label: Work through these in order
     items:
@@ -18,7 +18,7 @@ modules:
     - slug: set-up-your-502-dojo
       meta: Teaching page
     - slug: prepare-for-your-kickoff
-      meta: Week 1 kickoff · Meet or request written feedback
+      meta: Bring 501 work or write one private restart brief
     - slug: schedule-a-15-minute-check-in
       meta: Book 15 minutes or request written feedback
     - slug: personalize-your-ai-coach
@@ -28,14 +28,13 @@ modules:
   tag: Weeks 1–2
   support_milestone: Week 1 kickoff
   open: false
-  goal: Check your 501 direction against current evidence and choose a solution you have the resources to try.
-  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report, or the Sprint 0 restart brief
-    if you are new to this sequence or missing a file.
+  goal: Check what still holds, then choose a solution you have the resources to try.
+  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report, or your Sprint 0 restart brief.
   groups:
   - label: Work through these in order
     items:
     - slug: return-to-your-problem
-      meta: Week 1 · Prepare one question for your kickoff
+      meta: Week 1 · Do one check before choosing a solution
     - slug: where-im-starting
       meta: Required check-in · Not counted in your grade
     - slug: compare-ways-to-close-the-gap

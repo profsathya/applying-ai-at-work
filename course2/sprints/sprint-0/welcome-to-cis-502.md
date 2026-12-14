@@ -14,7 +14,11 @@ completion_requirement: must_view
 
 # Welcome to CIS 502
 
-Bring the problem you framed in CIS 501, or start with the [restart brief](artifact:cis502-prepare-for-your-kickoff) if you don’t have that work. By week 10 you will have tried a version in a real situation, yourself or with the people it is for, and can show what happened. If it fell short, you can show where it broke down and what you learned.
+Pick one problem you can observe and try a small change in a real situation. By week 10, show what happened, even if your first try fell short.
+
+**Have CIS 501 work?** Bring your latest files. Fill in only what’s missing if your problem has changed.
+
+**Starting without CIS 501 work?** Use the private restart brief in [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff). Either way, you’ll bring one problem to the same kickoff and start Sprint 1 from there.
 
 ```video
 {"src":"assets/welcome.mp4","title":"Welcome to CIS 502: From a problem to a trial (44 seconds)","captions":"assets/welcome.vtt"}
@@ -51,11 +55,11 @@ Start with something small enough to try on a normal day: a checklist, a message
 
 Request check-ins through **Canvas Inbox**. If you can't meet live, ask for written feedback.
 
-The **Own your progress** check-ins are required but don't count toward your grade. Each sprint from 1 to 5 ends with one graded assignment. Both use **Complete/Incomplete**. Your instructor will tell you what to revise if evidence is missing. To pass, meet the requirements for all five sprint deliverables.
+Both routes lead to the same five graded assignments, one per sprint. To pass, meet the requirements for all five. Your instructor will tell you what to revise. The **Own your progress** check-ins and Sprint 1–4 reflections are required but don’t count toward your grade. Work is marked **Complete/Incomplete**.
 
 ## How to turn in a Canvas Walkthrough
 
-See the download and upload buttons in Canvas Student View. This is a fictional example. You won’t submit anything in Sprint 0.
+Watch a fictional example in Canvas Student View. You don’t need to upload anything for this practice.
 
 ```video
 {"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
@@ -70,4 +74,4 @@ See the download and upload buttons in Canvas Student View. This is a fictional 
 
 **No Next button?** Open **Modules** and choose the next item in your sprint.
 
-For now, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo) and arrange your kickoff. **There is no Sprint 0 assignment.**
+For now, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo) and arrange your kickoff. Your instructor’s attendance instructions are separate.
