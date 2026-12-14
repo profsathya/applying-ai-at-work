@@ -150,6 +150,8 @@ Give a labeled paraphrase of the person’s reaction, such as “Paraphrase, inc
 
 ## Compare the two signals
 
+On a narrow screen, each signal is a card with its prompt, labeled fields and any available AI feedback together.
+
 Open **Draft solution design** at Step 3, row “The two signals for the first real use,” and copy what you wrote then into the second column: your assumption signal in the first row, your baseline and outcome prediction in the second. Do not rewrite either to fit the result. If you recorded none, write “none recorded,” add nothing now and name the starting point you are using. If there has been no real use, write “not used yet” under What you observed. Keep the unit you chose in Sprint 2. The assumption asks whether people used the version the way you expected. The outcome asks what changed for the person doing the work. One can move without the other, so fill in each row separately.
 
 ## Show the version you would use now
