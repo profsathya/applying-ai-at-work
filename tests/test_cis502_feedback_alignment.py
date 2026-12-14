@@ -123,7 +123,7 @@ class FieldsAboutOtherPeopleStayInTheBrowser(unittest.TestCase):
                     self.assertNotIn(task['id'], enabled_checkpoints(frontmatter))
                 for row in task.get('rows', []):
                     key = f'data-walk-feedback="{task["id"]}.{row["id"]}"'
-                    if row['label'] in rules:
+                    if row['label'] in rules or row.get('feedback_enabled') is False:
                         self.assertNotIn(key, page, f'{path.name} {row["id"]}')
                         self.assertIn(f'data-walk-answer="{task["id"]}.{row["id"]}.', page)   # still saved and exported
                     elif any(cell.get('response') for cell in row['cells']):
