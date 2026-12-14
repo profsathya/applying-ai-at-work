@@ -25,7 +25,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 1 graded assignment: Options and direction. Two or three options compared against the learner''s 501 requirements, the direction chosen, and the baseline Sprint 2 builds on.'
+  - 'CIS 502, Sprint 1 graded assignment: Options and direction. Two or three options compared against the requirements from Section 4a or restart brief item 3, the direction chosen, and the baseline Sprint 2 builds on.'
   tasks:
   - id: options
     kind: table
@@ -80,6 +80,8 @@ guided_assignment:
         avoid: Treating an AI suggestion as checked. Until a source, observation or conversation confirms it, label it a possibility.
     - id: requirement
       label: Which 501 requirement it serves
+      display_label: Requirement fit (501 Section 4a or restart brief item 3)
+      display_question: From 501 Section 4a or restart brief item 3, which need does each option meet, and which does it strain?
       cells:
       - text: 'Which 501 requirement it serves
 
@@ -92,7 +94,7 @@ guided_assignment:
         response: true
       guidance:
         example: Both meet "the incoming lead can tell who owns each open request." The card keeps writing to two fields during a busy shift. The spoken handoff needs no writing but fails when the two leads are not at the desk at the same time.
-        avoid: Marking every requirement as met. Name the one it serves best and the one it strains.
+        avoid: Don’t mark every need as met. Name the one each option serves best and the one it strains.
     - id: cost
       label: What it costs and who pays
       cells:
@@ -187,13 +189,15 @@ learning_goal: Choose a direction you can try and explain why it fits your evide
 
 # Options and direction
 
-Open your **Integrated Problem Document** at sections 4a–4c, your **Stakeholder Map** and your check-in, **Own your progress · Where I’m starting**. Your Sprint 0 restart brief can stand in for the 501 documents. By the end of week 2, use a requirement, a conflict and the gap left by an existing approach to make one choice. A routine, a message template or an agreement can be a candidate.
+Bring your **Where I’m starting** check-in and either **items 2–5 of your restart brief** or your **Stakeholder Map** and **Integrated Problem Document** (sections 4a–4c). By the end of week 2, choose one option that addresses a gap in the current approach. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
 
 ## Compare two or three options
 
 Answer each row for each option, starting with a short name for it. Include one source or observation you checked in your setting, your field or another field. Label anything suggested by AI that you have not checked. If a row repeats what someone told you, write a labeled paraphrase and leave out names before you request feedback. Two options are enough. Leave the third column empty unless you have a third direction to compare.
 
 Each option should be a different response to the same gap. In the fictional handoff, an incoming lead needs to see who owns the next action, while the outgoing lead has little time to write. A paper order slip described by a café worker suggested a two-field binder card. A neighboring volunteer group suggested a second option: a standing two-minute spoken handoff at shift change. A chat message with the card's two fields would not be a third option. It is the card in another tool.
+
+In **Requirement fit**, name one need each option meets and one it strains. If you used the restart brief, **item 3 of your brief takes the place of Section 4a**.
 
 ## Choose a direction
 

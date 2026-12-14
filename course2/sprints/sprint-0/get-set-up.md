@@ -11,4 +11,4 @@ publish: true
 
 # Sprint 0 · Get set up
 
-Get your course workspace ready and arrange your kickoff. Nothing is collected before week 1.
+Set up your Dojo, get your 501 work or restart brief ready and arrange your kickoff. Keep these notes private. Follow your instructor’s attendance directions separately.

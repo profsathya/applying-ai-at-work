@@ -16,24 +16,37 @@ learner_labels: true
 
 # Find two or three ways to close the gap
 
-Read sections 4a through 4c of your **Integrated Problem Document**, or items 3 to 5 of your restart brief. Pick out the needs a solution must meet, one conflict between them, and the gap left by something already tried. Find that conflict on your **Stakeholder Map** or under item 2 of your restart brief. Who feels it? Who could help you try a different approach?
+Open your Week 1 check-in and either your **Integrated Problem Document** or your [restart brief](artifact:cis502-prepare-for-your-kickoff).
+
+- **Section 4a or item 3:** What must any solution do?
+- **Section 4b or item 4:** Where do two needs compete?
+- **Section 4c or item 5:** What does the current approach miss?
+
+Use your **Stakeholder Map** or **item 2** to identify who feels the conflict and who could help you try a change.
 
 ## Look in three places
 
-Start with what people do in **your setting**. Then ask how someone else in **your field** handles the same task. Finally, look for a similar problem in **another field**. Borrow the part that might fit. You can use 501 research you already checked.
+Start with what people do in **your setting**. Then ask how someone else in **your field** handles the same task. Finally, look for a similar problem in **another field**. For each option, name a source or observation and how you checked it. You can reuse research you checked in 501.
 
 The fictional shop worker saw two pickup bags reopened. One approach would change **how the worker packs**; another would leave packing alone and change **when the worker checks**. Printing a packing slip and putting the same slip on a phone would still be one approach.
 
 ### How the restart brief fills the comparison rows
 
-Here is how items 2–5 of the worker's brief become the first table in **Options and direction**. Use your own requirements in the row labeled “Which 501 requirement it serves,” whether they came from 501 or from item 3 of your brief.
+Here is how items 2–5 of the worker's brief become the first table in **Options and direction**. Use your own requirements in the row labeled “Requirement fit,” whether they came from 501 or from item 3 of your brief.
 
-| Walkthrough row | Slip organized by shelf | Final check at pickup |
-|---|---|---|
-| **How it would work** | As I pack, I follow one shelf group at a time and mark which lines went into the bag before I seal it. | I pack as usual. At the counter, before handing over the order, I compare the contents with the original order and fetch anything missing. |
-| **Where the idea came from** | I looked at our stock-count sheet: it groups items by shelf, so I can finish one shelf before moving on. | At a lunch counter, I watched the person handing over an order compare the items with the receipt. I could borrow that last check. |
-| **Which 501 requirement it serves** | I can do it alone and catch a missed line before a customer arrives. A mistake when copying the order onto the slip could still leave an item out. | I can do it alone and compare against the original order, but the customer waits for the check. |
-| **What it costs and who pays** | I spend time grouping each order on paper before I pack it. | I spend time on every handoff, and even customers with complete bags wait. |
+#### Option 1. Group the slip by shelf
+
+- **How it works.** I pack one shelf group at a time. I mark each line before I seal the bag.
+- **Source.** Our stock-count sheet groups items by shelf so I can finish one shelf before moving on.
+- **Need it meets or strains.** I can catch a missed line on my own, but I might miss an item when copying the order.
+- **Cost.** I spend time grouping each order on paper before I pack it.
+
+#### Option 2. Check the bag at pickup
+
+- **How it works.** I pack as usual. Before handing over the bag, I check its contents against the order and fetch anything missing.
+- **Source.** At a lunch counter, I watched the person handing over an order compare the items with the receipt.
+- **Need it meets or strains.** I can check against the original order on my own, but the customer waits.
+- **Cost.** I spend time on every handoff. Even customers with complete bags wait.
 
 ## Check what AI adds
 

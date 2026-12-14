@@ -20,6 +20,7 @@ guided_assignment:
   presentation: walkthrough
   criteria_open: false
   stacked_tables: true
+  feedback_availability: Get AI feedback is available on evidence rows only. Use the checklists for your story and reflection.
   purpose: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback

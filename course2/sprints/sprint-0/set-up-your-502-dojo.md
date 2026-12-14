@@ -34,16 +34,21 @@ A useful reply asks about the last handoff. If it jumps straight to building an 
 
 On any platform, including Gemini, open a fresh chat. Name it **CIS 502 Dojo** if naming is available. Paste the note below as the first message and keep a local copy for future chats. If you already use a project, you can save it in ChatGPT under **Project settings → Instructions** or in Claude under **Set project instructions**. A plain chat works throughout the course.
 
-> Coach me through designing a small solution to my CIS 501 problem. Ask for my thinking first. Help me compare options, challenge assumptions, break a build into small steps and check what the evidence supports. Ask what I observed before interpreting a trial. Leave the decision to me. Never invent a source, a result, or a stakeholder reaction.
+> Coach me through designing a small solution to my problem. Ask for my thinking first. Help me compare options, challenge assumptions, break a build into small steps and check what the evidence supports. Ask what I observed before interpreting a trial. Leave the decision to me. Never invent a source, a result, or a stakeholder reaction.
 
 Add a line in your own words about **how you like to work**. For instance, “I do better with one question at a time. When you see a weak spot, ask me about it before suggesting a fix.”
 
-Before you paste anything about your problem, keep identifying details, employer documents and other people's messages outside the chat. Your original files stay on your own device; nothing needs to be uploaded or connected. Then type a short anonymized summary of your problem and one requirement from 501 (from Section 4a of your **Integrated Problem Document**, or item 3 of your restart brief).
+Keep names, employer documents and other people’s messages out of the chat. Don’t upload your files. Add one short starter after the coaching note:
+
+- **Using your CIS 501 work?** “My 501 problem is [one sentence]. One thing a solution needs to do is [requirement]. What should I check before comparing options?”
+- **Using a restart brief or starting fresh?** “The last time I [routine], [what went wrong]. I saw [observation]. I don’t know [open question]. Ask me one question to help me decide what to check.” If you already started the brief, use items 1 and 2 without copying your notes into the chat.
+
+**Still choosing a problem?** Try the fictional handoff from the video: “At shift change, unfinished requests sometimes lose their owner. The next lead needs to know who’s responsible.” Use it to test your Dojo, not as evidence for your own project.
 
 ## Try it once
 
-Ask, “What would you need to know before we choose a solution?” Check whether it asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted. If the replies still aren’t useful, try [Personalize your AI coach](artifact:cis502-personalize-your-ai-coach) before you move on.
+Send your starter or ask, “What would you need to know before we choose a solution?” Check whether the Dojo asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted. If the replies still aren’t useful, try [Personalize your AI coach](artifact:cis502-personalize-your-ai-coach) before you move on.
 
 In Sprint 1 you will start a dated **project log**. When an AI exchange shapes a decision, add a short, safe excerpt to it, what you used it for, and what you changed or decided yourself. A line or two is enough to find the decision again. Bring a redacted example to a check-in when useful. Keep full conversations private.
 
-Use **Next** to gather your 501 work and arrange the week-1 kickoff.
+Next, [prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) with your 501 work or a restart brief.

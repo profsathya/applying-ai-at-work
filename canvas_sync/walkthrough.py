@@ -163,8 +163,11 @@ def _source_table(task: dict, *, has_feedback: bool,
     total = sum(weights)
     colgroup = '<colgroup>' + ''.join(
         f'<col style="width:{weight / total * 100:.4f}%">' for weight in weights) + '</colgroup>'
-    headings = ''.join(f'<th scope="col">{html.escape(column["label"])}</th>' for column in columns)
-    header = f'<thead><tr>{headings}</tr></thead>' if task.get('header_rows', 1) else ''
+    # Explicit roles retain native table semantics when stacked CSS sets display:block.
+    def role(kind):
+        return f' role="{kind}"' if stacked else ''
+    headings = ''.join(f'<th scope="col"{role("columnheader")}>{html.escape(column["label"])}</th>' for column in columns)
+    header = f'<thead{role("rowgroup")}><tr{role("row")}>{headings}</tr></thead>' if task.get('header_rows', 1) else ''
     rows = []
     controls = []
     people_rows = []
@@ -174,7 +177,7 @@ def _source_table(task: dict, *, has_feedback: bool,
         response_row = any(cell.get('response') for cell in row['cells'])
         if response_row:
             response_number += 1
-        row_label = row.get('label') or f'Row {response_number}'
+        row_label = row.get('display_label') or row.get('label') or f'Row {response_number}'
         withheld = bool(response_row and has_feedback and row.get('reports_on_people'))
         if withheld:
             people_rows.append(row)
@@ -185,8 +188,11 @@ def _source_table(task: dict, *, has_feedback: bool,
             if column_index == 0 and field_names_only and cell['text']:
                 source_text = f'<strong>{html.escape(cell["text"].split(chr(10), 1)[0])}</strong>'
             else:
-                source_text = (_field_cell_text(task, cell['text'], labels) if column_index == 0
-                               else html.escape(cell['text']).replace('\n', '<br>'))
+                visible_text = cell['text']
+                if column_index == 0 and row.get('display_question'):
+                    visible_text = f'{row_label}\n\n{row["display_question"]}'
+                source_text = (_field_cell_text(task, visible_text, labels) if column_index == 0
+                               else html.escape(visible_text).replace('\n', '<br>'))
             content = f'<div class="walk-source-cell-text">{source_text}</div>' if source_text else ''
             if column_index == 0 and not field_names_only:
                 content += _guidance(row, labels)
@@ -205,6 +211,8 @@ def _source_table(task: dict, *, has_feedback: bool,
                 classes.append('walk-source-input-cell')
                 if stacked:
                     label_attr = f' data-label="{html.escape(column["label"], quote=True)}"'
+                    if column_index == 0 and not source_text:
+                        content = f'<span class="walk-stacked-row-name">{html.escape(row_label)}</span>' + content
             if feedback_key and column_index == len(columns) - 1:
                 classes.append('walk-feedback-anchor')
                 content += (f'<div class="walk-row-feedback-control"><button type="button" '
@@ -218,9 +226,9 @@ def _source_table(task: dict, *, has_feedback: bool,
                 content += ('<div class="walk-row-feedback-control walk-row-feedback-off">'
                             f'<span>No AI feedback</span><small>{html.escape(row_label)}: checklist below</small></div>')
             cell_class = f' class="{" ".join(classes)}"' if classes else ''
-            cells.append(f'<td{cell_class}{label_attr}>{content}</td>')
+            cells.append(f'<td{role("cell")}{cell_class}{label_attr}>{content}</td>')
         row_class = 'walk-source-response-row' if response_row else 'walk-source-static-row'
-        rows.append(f'<tr class="{row_class}">' + ''.join(cells) + '</tr>')
+        rows.append(f'<tr{role("row")} class="{row_class}">' + ''.join(cells) + '</tr>')
         if feedback_key:
             controls.append(
                 f'<div class="walk-row-feedback-result"><strong>{html.escape(row_label)}</strong>'
@@ -237,9 +245,9 @@ def _source_table(task: dict, *, has_feedback: bool,
     table = (f'<p class="walk-table-help">{help_text}</p>'
              '<p class="walk-table-scroll-hint">Scroll sideways to see all columns.</p>'
              f'<div class="{scroll_class}" role="region" aria-label="{html.escape(task["prompt"], quote=True)} table" '
-             f'style="--walk-table-min-width:{minimum_width}px" tabindex="0"><table class="walk-source-table"><caption class="walk-sr-only">'
+             f'style="--walk-table-min-width:{minimum_width}px" tabindex="0"><table class="walk-source-table"{role("table")}><caption class="walk-sr-only">'
              f'{html.escape(task["prompt"])}</caption>{colgroup}{header}'
-             f'<tbody>{"".join(rows)}</tbody></table></div>')
+             f'<tbody{role("rowgroup")}>{"".join(rows)}</tbody></table></div>')
     feedback = (f'<section class="walk-row-feedback-results" aria-label="AI feedback results">'
                 f'{"".join(controls)}</section>' if controls else '')
     people = ''
@@ -359,7 +367,8 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                            'Submit Assignment. Saving or downloading here does not submit your work.')
         if word_upload and frontmatter.get('allowed_extensions') == ['docx']:
             intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
-                     'Write your own answer first. Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.')
+                     'Write your own answer first. ' + (config.get('feedback_availability') or
+                     'Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.'))
             final_direction = ('Select Download as Word document. Open the DOCX to check your answers. Put any required '
                                'evidence, including images or instructor-accessible links, inside this document. In Canvas, '
                                'select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment '

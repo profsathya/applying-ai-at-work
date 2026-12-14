@@ -396,6 +396,8 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
         errors.append(f'{label}: reading presentation does not support an AI feedback endpoint')
     if 'criteria_open' in config and config.get('presentation') not in ('reading', 'walkthrough'):
         errors.append(f'{label}: criteria_open requires reading or walkthrough presentation')
+    if 'feedback_availability' in config and (config.get('presentation') != 'walkthrough' or not config.get('feedback_endpoint')):
+        errors.append(f'{label}: feedback_availability requires walkthrough presentation and a feedback endpoint')
     if 'stacked_tables' in config and config.get('presentation') != 'walkthrough':
         errors.append(f'{label}: stacked_tables requires walkthrough presentation')
     if config.get('presentation') == 'compact':

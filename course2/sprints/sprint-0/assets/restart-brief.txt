@@ -1,30 +1,36 @@
 CIS 502 | Restart brief
-Use this if you are new to this sequence, your 501 documents are missing
-or outdated, or you are returning with a changed problem.
-Keep it on your own device. Rough notes are enough; mark gaps unknown.
+
+Copy these prompts into your own notes. No upload. Use roles instead of
+names. Keep the brief private and mark gaps unknown.
 
 1. The problem now
-What happens, to whom, in what setting? What does it cost them?
+What happened last time? Where did the routine break down, for whom and
+at what cost? Can I observe it and safely try a change by week 8?
 
 2. People and evidence
-Who experiences it? Who influences it or sets a limit? What did you
-see or hear directly? What are you inferring?
+Who feels the impact? Who sets a limit? What did I see, hear or read?
+Where did it come from? What am I inferring? What would I ask?
 
 3. Two to four requirements
-What must any solution do? Where did each requirement come from?
+What must any solution do? For each need, write a source, confirmed or
+inferred, and how I could check it. Don't choose a tool yet.
 
 4. One conflict
-Where do needs pull in different directions? Who would bear the cost?
+Which two needs compete? Who benefits, and who bears the cost?
 
 5. What has already been tried
-Which requirement did an existing approach meet? Which did it miss?
+What do we do now? How do I know? For each requirement, mark what this
+approach meets or misses and what I still don't know.
 
-6. My next check
-What was my readiness verdict? Choose a useful first move: read up,
-investigate what's out there, talk to someone, watch and measure, or
-try something small. What result could change my choice of solution?
+6. My readiness verdict and next check
+My verdict is whether I am ready to compare options, ready after one
+check, or not ready yet. Example: Ready after I check how often I have
+to reopen a packed order. Name one check: read up, investigate what is
+out there, talk to someone, watch and measure, or try something small.
+What result could change my mind?
 
 7. Bring to kickoff
-What is ready? What did I try? Where am I stuck? What do I want to ask?
+What is ready? What did I try? Where am I stuck? What will I ask?
 
-No submission. Carry this brief into Sprint 1.
+In Sprint 1, try the check in item 6 for Where I'm starting. Use items
+2 to 5 for Options and direction. Keep these notes for your final story.

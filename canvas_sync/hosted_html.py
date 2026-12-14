@@ -1752,11 +1752,9 @@ def _career_homepage_document(
                  if canvas_href else "")
         help_link = ""
         if checkin_help_link is not None:
-            help_href, help_canvas_href = checkin_help_link
-            help_attrs = (
-                f' data-canvas-href="{html_lib.escape(help_canvas_href, quote=True)}" data-canvas-target="_top"'
-                if help_canvas_href else ""
-            )
+            help_href, _ = checkin_help_link
+            # A copied home must not send learners to the source course's Canvas item.
+            help_attrs = ' target="_blank" rel="noopener"'
             help_link = (
                 '<nav class="orientation-support" aria-label="Course support">'
                 f'<a href="{html_lib.escape(help_href, quote=True)}"{help_attrs}>'
@@ -1765,7 +1763,7 @@ def _career_homepage_document(
         page_header = f'''<header class="orientation-brand">{header_brand}</header>
     <h1 class="orientation-title">{html_lib.escape(course_meta["title"])}</h1>
     <section class="orientation-card" aria-labelledby="orientation-heading">
-      <p class="orientation-label">Before week 1 · Sprint 0</p>
+      <p class="orientation-label">Start here · Sprint 0</p>
       <h2 id="orientation-heading">Get set up for your first sprint</h2>
       <p>{html_lib.escape(course_meta["lead"])}</p>
       <a class="orientation-action" href="{html_lib.escape(href, quote=True)}"{attrs}>Open the welcome page <span aria-hidden="true">→</span></a>
@@ -2087,7 +2085,7 @@ def _render_career_course_index(
     if course_key == "course2" and 0 in visible_sprints:
         for path, fm in items_by_sprint[0]:
             slug = fm["slug"]
-            if slug not in {"welcome-to-cis-502", "prepare-for-your-kickoff"}:
+            if slug not in {"welcome-to-cis-502", "schedule-a-15-minute-check-in"}:
                 continue
             entry = _state_entry_for_artifact(path, manifest_path, fm, state or manifest)
             link = (f"{_artifact_course_relative_path(fm)}?context=web",

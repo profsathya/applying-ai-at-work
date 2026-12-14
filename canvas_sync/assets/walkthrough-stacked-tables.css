@@ -1,8 +1,10 @@
-/* Opt-in (guided_assignment.stacked_tables): on phones each source-table row stacks as one card. Answer cells
-   show their column name and the row's AI feedback control sits under the row, so nothing needs sideways
-   scrolling. Pages without the option never load this file. */
-@media (max-width: 650px) {
-  .guided-walkthrough .walk-table-scroll-hint { display: none; }
+/* Opt-in: measure the step, not the browser viewport; a Canvas sidebar can squeeze the iframe.
+   A four-column source grid needs 720px plus the 154px feedback gutter. */
+.guided-walkthrough .walk-step:has(.walk-table-stacked) { container-type: inline-size; }
+.guided-walkthrough .walk-stacked-row-name { display: none; }
+@container (max-width: 900px) {
+  .guided-walkthrough .walk-stacked-row-name { display: block; padding: 10px 12px 0; font-weight: 700; color: #17344a; }
+  .guided-walkthrough .walk-table-scroll-hint:has(+ .walk-table-stacked) { display: none; }
   .guided-walkthrough .walk-table-stacked.walk-table-with-feedback { padding-right: 0; }
   .guided-walkthrough .walk-table-stacked .walk-source-table { min-width: 0; display: block; }
   .guided-walkthrough .walk-table-stacked .walk-source-table colgroup { display: none; }
