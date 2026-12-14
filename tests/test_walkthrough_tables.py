@@ -232,6 +232,17 @@ class WalkthroughTableTests(unittest.TestCase):
         errors = validate_guided_assignment('fixture', fm)
         self.assertTrue(any('stacked_tables requires walkthrough' in error for error in errors))
 
+    def test_starting_point_date_can_be_entered_without_ai_feedback(self):
+        path = ROOT / 'course2/sprints/sprint-1/where-im-starting.md'
+        fm = yaml.safe_load(path.read_text().split('---', 2)[1])
+        rendered = render_walkthrough_body(fm, '', {})
+        self.assertIn('data-walk-answer="starting-point.date.answer"', rendered)
+        self.assertNotIn('data-walk-feedback="starting-point.date"', rendered)
+        self.assertNotIn('data-walk-feedback-result="starting-point.date"', rendered)
+        for field in ('occasion', 'decision', 'baseline'):
+            self.assertIn(f'data-walk-feedback="starting-point.{field}"', rendered)
+        self.assertIn('Use AI feedback where it’s available.', rendered)
+
     def test_non_table_walkthrough_submission_routes(self):
         task = {'id': 'reflection', 'kind': 'response', 'prompt': 'Reflect',
                 'criteria': ['Be specific.']}
