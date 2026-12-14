@@ -27,7 +27,7 @@ Build the story around one occasion when your solution was actually used. Show w
 2. Use a phone camera or a recorder already on your computer. Show the solution in use, tell the viewer what to look at, and speak the key numbers or observations. You can point the camera at the work and keep your face off screen.
 3. Play the file back. Make sure the work is visible and the sound is understandable. Upload it to a drive you already use (for example your college Google Drive or OneDrive), give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. Put the link in your DOCX. A written account is always an option if recording or uploading is difficult.
 
-**One change since the video:** AI feedback is off for the story and reflection. Use the checklist under each field. The video shows a different tally for the binder example; use evidence from your own work.
+**Before you watch:** At 0:33, the video gives an older instruction about feedback on your reflection. In the current walkthrough, use the checklist under each response to review your story and reflection. If you want AI feedback, use it only on the evidence rows. The tally in the video is an example; use evidence from your own work.
 
 ```video
 {"src":"assets/record-story.mp4","title":"Record and submit a short evidence story","captions":"assets/record-story.vtt"}
@@ -41,7 +41,7 @@ Put the recording’s instructor-accessible link in your story and check its sha
 
 Write your own reflection first. Request feedback on your response. Look for a question you can answer from what you observed. You decide what to change.
 
-**Update:** That feedback instruction is out of date. Use the checklist for your story and reflection. AI feedback is available only on the evidence rows.
+**Correction at 0:33:** Skip the recording’s instruction to request feedback on your reflection. Review your story and reflection with their checklists. Optional AI feedback is available only on the evidence rows.
 
 I’d add why I moved the card to the front of the binder. One lead had missed it behind the sign-in sheet. That was my decision, and this observation explains it.
 

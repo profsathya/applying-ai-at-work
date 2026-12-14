@@ -1704,6 +1704,7 @@ def _career_homepage_document(
     title_suffix: str = "Home",
     orientation_link: tuple[str, str | None] | None = None,
     checkin_help_link: tuple[str, str | None] | None = None,
+    restart_brief_link: str | None = None,
     back_href: str | None = None,
     progress_endpoint: str | None = None,
 ) -> str:
@@ -1750,16 +1751,21 @@ def _career_homepage_document(
         href, canvas_href = orientation_link
         attrs = (f' data-canvas-href="{html_lib.escape(canvas_href, quote=True)}" data-canvas-target="_top"'
                  if canvas_href else "")
-        help_link = ""
+        support_links = []
+        if restart_brief_link is not None:
+            support_links.append(
+                f'<a href="{html_lib.escape(restart_brief_link, quote=True)}" target="_blank" rel="noopener">'
+                'No CIS 501 files? Open the restart brief template</a>'
+            )
         if checkin_help_link is not None:
             help_href, _ = checkin_help_link
             # A copied home must not send learners to the source course's Canvas item.
-            help_attrs = ' target="_blank" rel="noopener"'
-            help_link = (
-                '<nav class="orientation-support" aria-label="Course support">'
-                f'<a href="{html_lib.escape(help_href, quote=True)}"{help_attrs}>'
-                'How to arrange a check-in or request written feedback</a></nav>'
+            support_links.append(
+                f'<a href="{html_lib.escape(help_href, quote=True)}" target="_blank" rel="noopener">'
+                'How to arrange a check-in or request written feedback</a>'
             )
+        help_link = ('<nav class="orientation-support" aria-label="Course support">'
+                     + "".join(support_links) + '</nav>') if support_links else ""
         page_header = f'''<header class="orientation-brand">{header_brand}</header>
     <h1 class="orientation-title">{html_lib.escape(course_meta["title"])}</h1>
     <section class="orientation-card" aria-labelledby="orientation-heading">
@@ -1784,7 +1790,7 @@ def _career_homepage_document(
       .orientation-action {display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:12px 24px;margin-top:18px;border-radius:5px;background:#24577b;color:white;font-weight:600;}
       .orientation-action:hover {color:white;background:#194a6c;text-decoration:underline;}
       .orientation-action:focus-visible {outline:3px solid #24577b;outline-offset:4px;}
-      .orientation-support {margin-top:12px;}
+      .orientation-support {margin-top:12px;display:flex;flex-wrap:wrap;gap:0 22px;}
       .orientation-support a {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;}
       .sprints-heading {margin:20px 0 12px;font-size:21px;}
       .module {border:0;border-radius:0;border-bottom:1px solid var(--course-border);margin-bottom:0;overflow:visible;}
@@ -2082,23 +2088,27 @@ def _render_career_course_index(
         )
     orientation_link = None
     checkin_help_link = None
+    restart_brief_link = None
     if course_key == "course2" and 0 in visible_sprints:
         for path, fm in items_by_sprint[0]:
             slug = fm["slug"]
-            if slug not in {"welcome-to-cis-502", "schedule-a-15-minute-check-in"}:
+            if slug not in {"welcome-to-cis-502", "schedule-a-15-minute-check-in", "prepare-for-your-kickoff"}:
                 continue
             entry = _state_entry_for_artifact(path, manifest_path, fm, state or manifest)
             link = (f"{_artifact_course_relative_path(fm)}?context=web",
                     _canvas_item_url(manifest, fm, entry))
             if slug == "welcome-to-cis-502":
                 orientation_link = link
-            else:
+            elif slug == "schedule-a-15-minute-check-in":
                 checkin_help_link = link
+            elif fm.get("publish", True):
+                restart_brief_link = link[0] + "#restart-brief-template"
     document = _career_homepage_document(
         course_meta,
         "\n".join(modules),
         orientation_link=orientation_link,
         checkin_help_link=checkin_help_link,
+        restart_brief_link=restart_brief_link,
         progress_endpoint=hosted_config_from_manifest(manifest).progress_endpoint,
     )
     if homepage and homepage.get("schedule"):

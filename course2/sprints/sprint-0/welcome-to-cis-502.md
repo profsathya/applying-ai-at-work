@@ -18,7 +18,7 @@ Pick one problem you can observe and try a small change in a real situation. By 
 
 **Have CIS 501 work?** Bring your latest files. Fill in only what’s missing if your problem has changed.
 
-**Starting without CIS 501 work?** Use the private restart brief in [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff). Either way, you’ll bring one problem to the same kickoff and start Sprint 1 from there.
+**No CIS 501 files?** Start at [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) and open the **Restart brief template**. Keep one set of private notes. Either way, bring one problem to the same kickoff and use that work in Sprint 1.
 
 ```video
 {"src":"assets/welcome.mp4","title":"Welcome to CIS 502: From a problem to a trial (44 seconds)","captions":"assets/welcome.vtt"}
