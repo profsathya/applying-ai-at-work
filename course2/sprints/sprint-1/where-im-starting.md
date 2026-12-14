@@ -46,6 +46,7 @@ guided_assignment:
     rows:
     - id: date
       label: Date
+      feedback_enabled: false
       cells:
       - text: 'Date
 
