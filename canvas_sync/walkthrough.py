@@ -182,7 +182,8 @@ def _source_table(task: dict, *, has_feedback: bool,
         if withheld:
             people_rows.append(row)
         feedback_key = (html.escape(f'{ident}.{row["id"]}', quote=True)
-                        if response_row and has_feedback and not withheld else '')
+                        if response_row and has_feedback and not withheld
+                        and row.get('feedback_enabled', True) else '')
         feedback_result_id = f'walk-feedback-{ident}-{row["id"]}' if feedback_key else ''
         for column_index, (column, cell) in enumerate(zip(columns, row['cells'])):
             if column_index == 0 and field_names_only and cell['text']:
@@ -242,6 +243,8 @@ def _source_table(task: dict, *, has_feedback: bool,
     help_text = ('Use this table as a reference.' if task.get('read_only') else
                  f'Write in the open cells. {row_control} after you write in it.'
                  if controls else 'Write in the open cells. Each row grows as you type.')
+    if controls and any(row.get('feedback_enabled') is False for row in task['rows']):
+        help_text = 'Write in the open cells. Use AI feedback where it’s available.'
     table = (f'<p class="walk-table-help">{help_text}</p>'
              '<p class="walk-table-scroll-hint">Scroll sideways to see all columns.</p>'
              f'<div class="{scroll_class}" role="region" aria-label="{html.escape(task["prompt"], quote=True)} table" '
