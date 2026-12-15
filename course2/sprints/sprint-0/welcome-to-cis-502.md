@@ -58,6 +58,8 @@ Watch this 36-second example. Use the same steps for your sprint reflections. Th
 
 If a row offers AI feedback, you can choose whether to use it. Write your reflections yourself, without AI.
 
-**No Next button?** Open **Modules** and choose the next item in your sprint.
+Follow your instructor’s separate instructions for attendance.
 
-Select **Next** in Canvas or open [Your path through CIS 502](your-path-through-cis-502.html). Follow your instructor’s separate instructions for attendance.
+In Canvas, select **Next** to open **Your path through CIS 502**. If you don’t see **Next**, choose that page under **Modules → Sprint 0**.
+
+[Continue to Your path through CIS 502](your-path-through-cis-502.html){.back-link}
