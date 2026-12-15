@@ -16,12 +16,12 @@ learner_labels: true
 
 # Check your starting point
 
-What would make you rethink the problem? Pick one thing to check this week. If you’ve already checked it, use what you found.
+Already have a dated check that still fits your problem? Use it. Otherwise, pick one thing to check now. What would make you rethink the problem?
 
 - **Bringing a 501 Readiness Report?** Pick a gap from **Part 4: What I still need to learn**. Use **Part 5: My direction** to decide how to check it.
-- **Using a restart brief?** Find the same two things in [item 6](artifact:cis502-prepare-for-your-kickoff): what you need to learn and how you’ll check it.
+- **Using a restart brief?** Find the same two things in [item 6](check-what-you-know.html#readiness): what you need to learn and how you’ll check it.
 
-Want help getting started? [Ask for a kickoff or written feedback](artifact:cis502-schedule-a-15-minute-check-in). If you’re blocked, note what you tried, what got in the way and what you can check next.
+Want help getting started? [Ask for a kickoff or written feedback](schedule-a-15-minute-check-in.html). If you’re blocked, note what you tried, what got in the way and what you can check next.
 
 ## Is this problem worth solving?
 
@@ -36,11 +36,11 @@ Add what you learn to the private **project log** you started when you tested yo
 
 ## What goes in “Where I’m starting”?
 
-The packer in the [pickup example](artifact:cis502-prepare-for-your-kickoff) chose “watch and measure” to find out if that missing item was a fluke. Here’s what they could write after checking five orders:
+The packer in the [pickup example](check-what-you-know.html) chose “watch and measure” to find out if that missing item was a fluke. Here’s what they could write after checking five orders:
 
 | Where I’m starting | What the worker can now say |
 |---|---|
-| **Date** | Tuesday of week 1 |
+| **Date** | Tuesday |
 | **What you did this week** | I packed five orders the usual way and marked each one I had to reopen to add a missing item. |
 | **What you found or what blocked you** | I reopened two of the five bags. Customer (paraphrased): They had to wait while I went back for an item. I don’t know why I missed it. |
 | **Keep, update or switch the problem** | Keep it. It happened twice on a normal shift. I want to catch missing items before I seal the bag. I’m not sure yet if a new slip would help. |

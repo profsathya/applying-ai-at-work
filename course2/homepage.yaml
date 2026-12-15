@@ -1,25 +1,27 @@
 hide_unpublished_items: true
 course:
   title: CIS 502 · Designing Solutions with AI
-  lead: Start with a problem from CIS 501 or use the private restart brief if you don’t have those files.
-    By week 10, you’ll show what you tried and what you learned, even if it didn’t work.
+  lead: Start with Sprint 0. We strongly recommend taking CIS 501 first. The certificate requires a Pass in both courses.
+    If you haven’t passed 501, build your restart brief before Sprint 1.
   footer: Computing Talent Initiative · De Anza College · Designing Solutions with AI
 modules:
 - sprint: 0
   title: Sprint 0 · Get set up
   tag: Getting started
   open: true
-  goal: Set up your private 502 Dojo and project log. Bring your 501 work or use the restart brief.
+  goal: Set up your private 502 Dojo and project log. Bring your 501 work or allow about two extra weeks for the restart brief within this term.
   prereq: Start as soon as you have access. Nothing to submit in Sprint 0.
   groups:
   - label: Work through these in order
     items:
     - slug: welcome-to-cis-502
       meta: Teaching page
+    - slug: your-path-through-cis-502
+      meta: What to do if you haven’t passed 501 · Suggested pace for both paths
     - slug: set-up-your-502-dojo
       meta: Teaching page
     - slug: prepare-for-your-kickoff
-      meta: Bring 501 work or open the private restart brief template
+      meta: Gather your notes · The week 1 kickoff is optional
     - slug: schedule-a-15-minute-check-in
       meta: Weeks 2 and 4 · Meet for 15 minutes or request written feedback
     - slug: personalize-your-ai-coach
@@ -30,7 +32,7 @@ modules:
   support_milestone: Week 2 problem review
   open: false
   goal: In week 1, find out how often the problem happens or who it affects. In week 2, review what you learned with your instructor.
-  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report, or your Sprint 0 restart brief.
+  prereq: Passed 501? Bring your work. Otherwise, finish both parts of Build your restart brief first. Reuse your dated notes.
   groups:
   - label: Work through these in order
     items:

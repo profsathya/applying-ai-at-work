@@ -16,40 +16,45 @@ learning_goal: Describe one time a routine broke down and distinguish what you n
 
 # Frame the problem
 
-> **Practice 1 of 2 · 15–20 minutes**
->
-> Restart brief, items 1 and 2.
+**Build your restart brief · First week of catch-up**
 
-If you’re taking CIS 502 without having passed CIS 501, start here. Already passed 501? Bring your earlier work to the week-1 kickoff. You can skip both pages, even if you need to fill in a few missing notes.
+If you haven’t passed CIS 501, do both parts before Sprint 1. Already passed? Start Sprint 1 in **Modules** or use the prompts below to fill a gap. Nothing to submit here.
 
-## Before you write
+## Your restart brief {#restart-brief-template}
 
-Open a blank note or use the template in [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) in Sprint 0. Keep it private. You’ll use the same seven numbered items through Sprint 1. Save any 501 notes that still fit. There’s nothing to upload here.
+Copy these seven lines into your private project log. Use roles instead of names. Work on 1 and 2 first. Finish 3–7 on [Check what you know](check-what-you-know.html).
 
-## 1. What happened last time?
+1. **Problem.** What went wrong, for whom, and what would be better?
+2. **People and evidence.** What did I see or hear? Who sets the limits?
+3. **Requirements.** What must a solution do? How would I know?
+4. **Conflict.** Whose needs compete, and who pays the cost?
+5. **Current approach.** What already helps? Where does it fall short?
+6. **Readiness.** What did I check? What do I still need to learn? How will I check it?
+7. **Question.** What would I like help deciding?
 
-Think of something you had to redo, a handoff that stalled or a workaround you’ve stopped noticing. Pick a routine at work, at home or in your community that you can observe this week and safely try changing by week 8.
+## Choose a problem you can check
 
-“Build a better ordering app” tells someone what to make. What happened that made you want the app? Here’s how a fictional pickup worker answered:
+Before asking AI, take a few minutes to jot down two or three problems. For each one, describe a particular time something went wrong. What did it cost someone? What did they do about it? Describe a better outcome without choosing a tool.
 
-> **Pickup order example**
->
-> Yesterday I sealed a pickup bag. At the counter I saw an item on the printed order that wasn’t in the bag. The customer waited while I reopened it and went back to the shelf.
+Here’s what a packer wrote after two shifts (fictional):
 
-Under **1**, describe one occasion in two sentences. What should have happened? What happened instead, and who lost time or had to redo something?
+| What happened | What I’d like instead | What I’m assuming |
+|---|---|---|
+| I reopened a bag to add a missing item. The customer waited. | Get the whole order in the bag the first time. | It happens often enough to matter. |
+| I texted the next shift about a return. They still called me after work. | The next shift can finish the return without calling. | They saw my text. |
 
-## 2. What do you know about the people involved?
+Show your Dojo a short, anonymous version. Ask, “What am I taking for granted in each case? Who else might be affected? Ask me about one example before you suggest a fix.” Save one question that changed your thinking and explain what you changed or kept.
 
-Under **2**, write three short lines. Use roles instead of names. Keep private records out of your notes.
+For **item 1**, choose the problem you can check safely and try changing during the course. Keep the runner-up as a backup. The packer chose missing items because they could check five orders on the next shift.
 
-- **What I saw or heard.** The customer waited while I found the missing item. I saw it listed on the order.
-- **Who sets a limit.** The shift lead puts one person on pickup. I checked the schedule. I pack the orders and handle the counter.
-- **What I’m guessing.** I may skip lines when I go back and forth between shelves. I haven’t checked that yet.
+## Find out who feels it
 
-Say where each fact came from. Paraphrase anything someone told you. If you don’t know who sets a limit, write the question you’d ask.
+This week, ask someone affected, “What did you have to do last time? What did that cost you?” If you can’t reach them, try someone who knows the routine. For a problem that affects only you, describe what you did. Don’t ask your Dojo to stand in for a person.
 
-## Check your wording
+For **item 2**, paraphrase what you heard. Separate it from your own observations and guesses. Find out who can give permission and what’s off limits. Don’t copy private records into your log or chat.
 
-Could someone picture the problem without knowing your proposed fix? If you wrote “the customer was annoyed,” did they tell you that or did you only see them wait?
+> **Pickup example.** A customer said they had to wait while I went back to the shelf. The shift lead said I could tally my own orders without saving customer details. I pack alone. I suspect I skip lines between shelves, but I haven’t checked.
 
-**Next:** Keep your notes open and continue to [Check what you know](artifact:cis502-check-what-you-know). You can also use Canvas’s **Next** button.
+Update your first description. What did the conversation change? What do you still need to see for yourself? Before your next shift or session, decide what to watch and when. If it isn’t safe or you can’t get permission, use your backup or [ask for help](schedule-a-15-minute-check-in.html).
+
+Next, [check what you know](check-what-you-know.html) using the same brief.

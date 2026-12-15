@@ -94,15 +94,15 @@ def render(out: Path, base_url: str, state_path: Path | None = None, *, pages: b
     rels = [p.relative_to(ROOT).as_posix() for p in paths]
     require(not resolve_artifact_files(ROOT, rels) and not resolve_targets(ROOT, rels),
             "Private draft entered production discovery")
-    for path, (slug, title, item) in zip(paths, PAGES, strict=True):
+    for path, (slug, title, _) in zip(paths, PAGES, strict=True):
         f, _ = parse_frontmatter(path)
         require(f["type"] == "page" and f["slug"] == slug and f["title"] == title
                 and f["module"] == MODULE and f["publish"] is False
                 and f["submission_type"] == "none" and f["completion_requirement"] == "none",
                 "Unexpected private practice metadata")
         info = artifact_hosted_info(path, MANIFEST, manifest, f)
-        targets[f["artifact_id"]] = {"web": with_context(info["hosted_url"], "web"),
-                                     "canvas": f"{CTI}/courses/286/modules/items/{item}"}
+        # A copied course must never bounce readers into the two hidden CTI items.
+        targets[f["artifact_id"]] = {"web": with_context(info["hosted_url"], "web")}
     # Keep the private Markdown out of release discovery. Validate a temporary
     # course-shaped copy so the standard validator sees every normal link target.
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -135,6 +135,8 @@ def render(out: Path, base_url: str, state_path: Path | None = None, *, pages: b
                                   lambda m: m[1] + shared_back + m[2],
                                   output.read_text())
             require(n == 1, "Unexpected standard Back to Module markup")
+            require("cti-courses.instructure.com" not in contents and "/courses/286/" not in contents,
+                    "Practice links must stay portable; use sibling HTML for reading pages")
             output.write_text(contents)
             body = iframe_shell(result["hosted_url"], title)
             require(body.count("<iframe") == 1 and body.count("</iframe>") == 1, "Unexpected Canvas shell")

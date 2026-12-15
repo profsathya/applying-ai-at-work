@@ -5,7 +5,7 @@ slug: personalize-your-ai-coach
 artifact_id: cis502-personalize-your-ai-coach
 sprint: 0
 module: Sprint 0 · Get set up
-position: 6
+position: 7
 publish: true
 learner_labels: true
 page_presentation: reading
@@ -30,4 +30,4 @@ If your Dojo gives you a long list or jumps straight to a fix, show it what woul
 
 Save your updated note for Sprint 1. Paste it into a new Dojo chat when you need it. If the Dojo slips back into giving you long lists, remind it which line to follow. Keep names, employer documents and other people's messages out of your tests.
 
-There’s nothing to turn in.
+There’s nothing to turn in. If you haven’t passed 501, start [Frame the problem](frame-the-problem.html). If you have, skip the catch-up work and open **Modules → Sprint 1 → Check your starting point**.

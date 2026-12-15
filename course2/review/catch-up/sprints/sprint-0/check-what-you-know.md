@@ -16,56 +16,48 @@ learning_goal: Use evidence from a routine to name competing needs and choose a 
 
 # Check what you know
 
-> **Practice 2 of 2 · 15–25 minutes**
->
-> Restart brief, items 3 through 7.
+**Build your restart brief · Second week of catch-up**
 
-Use the occasion you described in [Frame the problem](artifact:cis502-frame-the-problem). Add these five items to the same private notes. The pickup example is fictional. Use your own evidence and mark what you don’t know yet.
+Keep [the brief you started](frame-the-problem.html#restart-brief-template) open. This week, check the problem outside the chat before you decide what to change. Leave room for another look if the first result surprises you.
 
-## 3. What must a solution do?
+## Test your biggest assumption
 
-“Make a checklist” picks a tool. “Get every listed item into the bag” leaves you free to compare different ways to do it.
+What has to be true for this problem to be worth solving? Pick the assumption that would most change your decision if it were wrong. Write down what would make you reconsider **before** you look.
 
-Write **two to four requirements**. For each one, name your source and how you’d check it. Mark a need **confirmed** when you have evidence for it or **inferred** when it’s still a guess.
+> **Pickup example (fictional).** I’m assuming missing items are a pattern. I’ll count how many of my next five bags I reopen to add something. Each bag counts once. If it’s zero, I’ll check a different shift before I choose this problem.
 
-- **Include every item.** Confirmed by the printed order. I can compare the bag with the order.
-- **Work with one person.** Confirmed by the shift schedule. Can I finish without calling for help?
-- **Avoid a longer wait.** Inferred. I saw one customer wait. I could time the handoff and ask what delay would matter.
+With permission, watch the routine as it is now. Write the date, what you checked and what happened. This starting measure is your **baseline**. Use a count with a total or a dated observation you could repeat. If you’re blocked, record why and try a safer check. Don’t invent a result.
 
-## 4. Where do two needs compete?
+> **Tuesday.** I reopened two of five bags to add a missing item. I still don’t know why. I can compare five more orders after I try a change.
 
-Name who benefits and who pays a cost.
+## Look at what’s already in use
 
-> **Pickup order example**
->
-> Checking every bag at the counter could catch a miss, but even customers with complete orders would wait.
+Find a real example, such as a blank form, an existing tool or the steps someone follows. Compare it with what you heard last week. Update your brief:
 
-## 5. How well does the current approach work?
+- **3. Requirements.** Write two to four things any solution must do, without naming a tool. For each one, give the source, whether it’s confirmed or inferred, and how you’d check it.
+- **4. Conflict.** Where do those needs pull in different directions?
+- **5. Current approach.** What does it cover? Where is there still a gap?
 
-Compare what you do now with each need. What did you check? What’s still unknown?
+Here’s how the packer filled in item 3:
 
-> **Pickup order example**
->
-> I checked our printed order. It lists everything, but I still missed one item. I can use it alone. I haven’t timed pickup yet.
+| What has to work | What supports it | How I’ll check |
+|---|---|---|
+| Include every item | Confirmed by the printed order | Compare each bag with its order. |
+| Work with one packer | Confirmed by the shift lead | Note when I need help. |
+| Avoid a longer wait | Inferred from one customer’s experience | Ask what delay matters and time the handoff. |
 
-## 6. What could change your mind?
+The printed slip lists every item and one person can use it. It didn’t prevent two misses. Checking at the counter might help, but every customer would have to wait.
 
-Are you ready to compare options, ready if you can check one thing, or not yet? Say why. Plan one check for week 1 and explain what a different result would change.
+## Decide what to carry forward {#readiness}
 
-> **Pickup order example**
->
-> I’m ready if this keeps happening. I’ll watch and measure: pack five orders as usual and count how many bags I reopen for a missing item. If none need reopening, I’ll check whether yesterday was unusual before changing how I pack.
+**6. Readiness.** Keep, narrow or switch the problem. Explain why. Name one thing you still need to learn and how you’ll check it.
 
-## 7. What will you ask at kickoff?
+> I’ll keep the packing problem. I saw two misses on Tuesday. I don’t know whether that was typical. On my next shift, I’ll check five more orders the same way.
 
-Name what you have, what you’ve tried and what’s still unclear.
+**7. Question.** What would you ask someone who knows this work? “Which other shift would give me a fair comparison?”
 
-> **Pickup order example**
->
-> I have the slip and one example. I haven’t counted yet. If I reopen a bag twice, how should I count it?
+Before Sprint 1, make sure you can describe the cost, point to evidence outside the chat, name two needs and explain your next check. If the project isn’t safe to try, switch to your backup or [ask for advice](schedule-a-15-minute-check-in.html). Keep your notes separate if you switch.
 
-## Bring your brief to Sprint 1
+## Start Sprint 1
 
-Can you point to two needs, a tradeoff, a gap and one check? If you haven’t arranged your kickoff, open [Schedule a 15-minute check-in](artifact:cis502-schedule-a-15-minute-check-in) in Sprint 0. You can request written feedback there, too.
-
-When Sprint 1 starts, try item 6 once. In your log, record the date and what you found or what got in the way. Use that entry for **Where I’m starting** and items 2–5 for **Options and direction**. Keep the brief private. Don’t upload it.
+Open **Modules → Sprint 1 → Check your starting point**. Use your dated check in **Where I’m starting**. Bring the same evidence to **Problem frame, tested** and your [first required review](schedule-a-15-minute-check-in.html). Don’t upload the brief or book a separate review for it.

@@ -121,7 +121,7 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-Open your project log. Find the gap you chose and your direction in **Readiness Report Parts 4 and 5** or **item 6** of your [restart brief](artifact:cis502-prepare-for-your-kickoff). Use the check you tried in week 1. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
+Open your project log. Find the gap you chose and your direction in **Readiness Report Parts 4 and 5** or **item 6** of your restart brief. Use your latest check, even if you made it while building your brief. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
 
 Need help turning this in? [Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
 

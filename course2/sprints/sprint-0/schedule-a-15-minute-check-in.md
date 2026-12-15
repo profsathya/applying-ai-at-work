@@ -5,7 +5,7 @@ slug: schedule-a-15-minute-check-in
 artifact_id: cis502-schedule-a-15-minute-check-in
 sprint: 0
 module: Sprint 0 · Get set up
-position: 5
+position: 6
 publish: true
 learner_labels: true
 page_presentation: reading
@@ -19,7 +19,7 @@ Open **Inbox** in Canvas and compose a message. Choose **CIS 502**, then select 
 
 ## Two required reviews
 
-Either option works for both reviews. Share only the part you want help with and use roles instead of names.
+Arrange these as you reach each step. If you’re catching up, ask early and share your [planned dates](your-path-through-cis-502.html). You only need each review once. Share just the part you want help with and use roles instead of names.
 
 - **Week 2 · Check the problem.** Bring **Problem frame, tested**. Ask which need you may have missed or what might change your decision. Keep the reviewer’s question and your response in your project log for week 3.
 - **Week 4 · Challenge the plan.** After you choose an option in week 3, sketch one use and ask your Dojo what could go wrong. Send the rough plan and one question you still have about it. Use the reviewer’s question to choose a small check before you submit **Draft solution design**.

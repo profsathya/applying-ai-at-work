@@ -5,7 +5,7 @@ slug: set-up-your-502-dojo
 artifact_id: cis502-set-up-your-502-dojo
 sprint: 0
 module: Sprint 0 · Get set up
-position: 3
+position: 4
 publish: true
 learner_labels: true
 page_presentation: reading
@@ -39,7 +39,7 @@ Keep names, employer documents and other people’s messages out of the chat. Do
 
 ## Try it once
 
-Send your example or ask, “What would you need to know before we choose a solution?” Does the reply ask about something you’ve seen, or does it jump straight to a fix? If it jumps ahead, remind it what you asked for. Save the note for Sprint 1. There’s nothing to turn in here. Still not getting the help you want? Try [Personalize your AI coach](artifact:cis502-personalize-your-ai-coach) before you move on.
+Send your example or ask, “What would you need to know before we choose a solution?” Does the reply ask about something you’ve seen, or does it jump straight to a fix? If it jumps ahead, remind it what you asked for. Save the note for Sprint 1. There’s nothing to turn in here. Still not getting the help you want? Try [Personalize your AI coach](personalize-your-ai-coach.html) before you move on.
 
 ## Start your project log
 
@@ -51,4 +51,4 @@ Keep one private note outside the chat. For your first entry, describe what happ
 
 When AI shapes a decision, save a short, anonymous excerpt with that entry. Keep full chats private.
 
-Next, [prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) with your 501 work or a restart brief.
+Next in Canvas, open [Prepare for your kickoff](prepare-for-your-kickoff.html). Bring your 501 work or use the restart brief.
