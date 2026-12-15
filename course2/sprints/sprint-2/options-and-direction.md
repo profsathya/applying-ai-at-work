@@ -80,12 +80,12 @@ guided_assignment:
         avoid: Treating an AI suggestion as checked. Until a source, observation or conversation confirms it, label it a possibility.
     - id: requirement
       label: Which 501 requirement it serves
-      display_label: Requirement fit (501 Section 4a or restart brief item 3)
-      display_question: From 501 Section 4a or restart brief item 3, which need does each option meet, and which does it strain?
+      display_label: Requirement fit
+      display_question: Which need from Problem frame, tested does each option meet, and which does it strain?
       cells:
       - text: 'Which 501 requirement it serves
 
-          Which requirement from Section 4a does it meet, and which does it strain?'
+          Which requirement from your tested Problem Frame does it meet, and which does it strain?'
       - text: ''
         response: true
       - text: ''
@@ -200,7 +200,7 @@ For each, name a source or observation you checked in your setting, your field o
 
 In the volunteer handoff example, the incoming lead needs to know who’s handling each request. The outgoing lead has little time to write. A café worker’s order slip gave the volunteer one idea: a binder card with two fields. A nearby volunteer group gave them another: spend two minutes talking through open requests at shift change. Sending the same two fields in a chat message would still be the first idea.
 
-In **Requirement fit**, name one need each option meets and one it strains. Who benefits and who takes on extra work? Use the needs you updated in **restart brief item 3** or **501 Section 4a**.
+In **Requirement fit**, name one need each option meets and one it strains. Who benefits and who takes on extra work? Use the needs you updated in **Requirements and tradeoff** in your Restart brief or **501 Section 4a**.
 
 ## Choose a direction
 

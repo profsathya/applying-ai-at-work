@@ -63,7 +63,7 @@ class TestedFramePath(unittest.TestCase):
         self.assertEqual([task["id"] for task in config["tasks"]],
                          ["cost", "gap", "assumption", "baseline", "requirements"])
         self.assertTrue(all(task["feedback_enabled"] is False for task in config["tasks"]))
-        for text in ("restart brief", "Readiness Report", "No baseline yet?", "two to four needs"):
+        for text in ("Restart brief", "Readiness Report", "No baseline yet?", "two to four needs"):
             self.assertIn(text, body)
         _, _, first_version = self.items["heres-my-first-version"]
         self.assertIn("week 4 plan", first_version)
@@ -132,10 +132,12 @@ class TestedFramePath(unittest.TestCase):
             self.assertTrue(any("independent_reflection" in error for error in errors), target)
 
     def test_readiness_gap_and_direction_lead_to_the_same_week_one_check(self):
-        for slug in ["prepare-for-your-kickoff", "return-to-your-problem"]:
-            body = self.items[slug][2]
-            for phrase in ("Part 4: What I still need to learn", "Part 5: My direction", "restart brief"):
-                self.assertIn(phrase, body)
+        for slug, phrases in [
+            ("prepare-for-your-kickoff", ("Part 4: What I still need to learn", "Part 5: My direction", "Restart brief")),
+            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Missing files")),
+        ]:
+            for phrase in phrases:
+                self.assertIn(phrase, self.items[slug][2])
         for slug in ["where-im-starting", "problem-frame-tested"]:
             self.assertIn("artifact:cis502-welcome-to-cis-502", self.items[slug][2])
         welcome = self.items["welcome-to-cis-502"][2]
@@ -192,8 +194,8 @@ class TestedFramePath(unittest.TestCase):
                                 input=json.dumps(config).encode(), capture_output=True, check=True)
         with zipfile.ZipFile(io.BytesIO(result.stdout)) as doc:
             text = " ".join(ET.fromstring(doc.read("word/document.xml")).itertext())
-        for part in ("Requirement fit (501 Section 4a or restart brief item 3)",
-                     "From 501 Section 4a or restart brief item 3",
+        for part in ("Requirement fit",
+                     "Which need from Problem frame, tested does each option meet, and which does it strain?",
                      "From my restart brief", "From my earlier frame"):
             self.assertIn(part, text)
         self.assertNotIn("Which 501 requirement it serves", text)

@@ -20,33 +20,37 @@ learning_goal: Choose your starting point and plan how to finish the five sprint
 
 ## Where do I start?
 
-Everyone starts with Sprint 0. Use **Next** or **Modules** in Canvas to track your progress. Set up your 502 Dojo, a private AI chat, and start your project log.
+Start with the shared setup. In Canvas, select **Next** for **Set up your 502 Dojo** and start your private project log. Then take the route that fits.
 
-**I’ve passed CIS 501.** [Gather your 501 work](prepare-for-your-kickoff.html), then open Sprint 1 in **Modules**. Missing a file or changing projects? Use just the [restart brief prompts](frame-the-problem.html#restart-brief-template) you need. You can skip the catch-up work.
+### I’ve passed CIS 501
 
-**I haven’t passed CIS 501 and I’m staying in 502.** Finish **Build your restart brief** before Sprint 1. Plan on about two weeks of extra work within the same ten weeks. Use the same private note on both pages:
+Bring your **Readiness Report** (Parts 4 and 5), **Integrated Problem Document** and **Stakeholder Map**. Once you set up your Dojo, open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1 · Choose a direction**. Skip both catch-up modules and the readiness review. Missing a file or starting a new project? Bring what still fits and make one current check in Sprint 1. There’s no catch-up review for you.
 
-1. [Frame the problem](frame-the-problem.html). Choose a problem and a backup. Find out what the problem costs someone.
-2. [Check what you know](check-what-you-know.html). Check your biggest assumption, record a starting measure and decide what a solution must do.
+### I haven’t passed CIS 501 and I’m staying in 502
 
-Keep the brief for Sprint 1. You won’t upload it separately or need another appointment.
+Open **If you didn’t take 501, start here** in **Modules**. Set aside about two weeks (about **6–8 hours of active work** plus time to reach someone and get a reply). Keep one Restart brief in your private log.
+
+1. **Week 1 · Frame a real problem.** [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem), choose a backup and ask someone who deals with it.
+2. **Week 2 · Test your frame.** Check an assumption outside the chat, record a starting measure and say what any solution needs to do. Start with [Test an assumption and measure your starting point](artifact:cis502-501-bridge-test-baseline). The last page shows how to send the brief for private review.
+
+Wait for **Ready for Sprint 1** from a human reviewer. If they ask you to revise, fix the evidence and reply in the same thread. After clearance, reuse the dated work in the shared walkthroughs. The optional kickoff is not the readiness review.
 
 ## How do I fit it in?
 
-This section runs **January 18 through March 26, 2027**. The course is self-paced. These dates are suggestions. Week numbers on the assignments show the order of the work, not separate deadlines.
+This section runs **January 18 through March 26, 2027**. It’s self-paced. The chart shows suggested windows, not deadlines. Week numbers in assignment names show the order of the shared work.
 
 | Sprint | Usual pace | If you need the catch-up work |
 |---|---|---|
-| Build your restart brief | Skip | Jan 18–31 |
+| 501 catch-up Weeks 1 and 2 + readiness review | Skip | Jan 18–31 |
 | 1 · Check the problem | Jan 18–31 | Feb 1–7 |
 | 2 · Choose and test a plan | Feb 1–14 | Feb 8–14 |
 | 3 · Try a first version | Feb 15–28 | Feb 15–28 |
 | 4 · Revise it | Mar 1–14 | Mar 1–14 |
 | 5 · Tell the story | Mar 15–26 | Mar 15–26 |
 
-**Catching up?** Reuse the evidence you gathered. [Arrange your first review](schedule-a-15-minute-check-in.html) as you finish your brief so you can discuss it in Sprint 1. During Sprint 1, arrange the plan review for Sprint 2. Either review can be in writing.
+**Catching up?** Request your readiness review as soon as the brief is ready. Allow time for a reply or revision. After clearance, book or request the two [shared sprint reviews](artifact:cis502-schedule-a-15-minute-check-in) as you reach them. You’ll reuse your evidence rather than starting over.
 
-**Joining late?** Start with the same steps. Don’t wait for a date on the chart. Ask your instructor for help adjusting the pace so you can try your change in a real situation before March 26.
+**Joining late?** Start when you have access. You can write down a problem you’re allowed to observe before you can open Canvas. If you can’t access 502 or you’re waiting for review, use the course contact you were given to ask for access or help adjusting your pace. Keep your evidence private; don’t send it to an unverified address. Plan for the same March 26 finish and leave time for a real trial.
 
 In Canvas, select **Next** to open **Set up your 502 Dojo**. If you don’t see **Next**, choose that page under **Modules → Sprint 0**.
 

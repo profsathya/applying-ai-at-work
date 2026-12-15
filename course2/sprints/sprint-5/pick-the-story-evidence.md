@@ -19,7 +19,7 @@ What could you show a colleague to explain what happened? Pick two or three thin
 
 | Where to look | What it can show |
 |---|---|
-| **Problem frame, tested** (week 2) and **Options and direction** (week 3) | Who had the problem, what you saw before the change and why you chose that approach. Match each need to your 501 work or [restart brief](frame-the-problem.html#restart-brief-template). |
+| **Problem frame, tested** (week 2) and **Options and direction** (week 3) | Who had the problem, what you saw before the change and why you chose that approach. Match each need to your 501 work or the Restart brief you brought into Sprint 1. |
 | **Draft solution design** and **Here’s my first version** | What you predicted in week 4 and what happened when someone tried it. Use the same unit you started with. A photo or demo can show the design. Look for a note or a count that shows who used it. |
 | Your check-in updates and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx) | When you tried it, how someone reacted and why you made a change. If you were the only user, include what you noticed. |
 | Your Sprint 1–4 reflections and project log | Find a moment you disagreed with AI or changed course. Pair that decision with a dated note for Part 2. Don’t upload those files again. |

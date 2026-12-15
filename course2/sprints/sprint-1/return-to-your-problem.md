@@ -16,12 +16,13 @@ learner_labels: true
 
 # Check your starting point
 
-Already have a dated check that still fits your problem? Use it. Otherwise, pick one thing to check now. What would make you rethink the problem?
+Open your private project log. Use a dated check that still fits your problem. If the setting or the problem changed, decide what would make you rethink it and make one current check outside your Dojo.
 
-- **Bringing a 501 Readiness Report?** Pick a gap from **Part 4: What I still need to learn**. Use **Part 5: My direction** to decide how to check it.
-- **Using a restart brief?** Find the same two things in [item 6](check-what-you-know.html#readiness): what you need to learn and how you’ll check it.
+- **Passed CIS 501?** Start with **Readiness Report Parts 4 and 5** (the gap and your direction) and bring relevant evidence from your Integrated Problem Document and Stakeholder Map. Missing files or working on a new problem? Name one gap and do a dated check you have permission to make. Use any 501 notes that still apply.
+- **Got Ready for Sprint 1 on the catch-up route?** Use **Evidence and baseline** and **Readiness and next check** in your Restart brief. Start from that evidence and any condition the reviewer left you. Don’t redo a check just to get a newer date.
+- **On the catch-up route but still waiting or asked to revise?** Return to [Get your readiness review](artifact:cis502-501-bridge-readiness-review). Wait for the reviewer’s go-ahead before starting this sprint.
 
-Want help getting started? [Ask for a kickoff or written feedback](schedule-a-15-minute-check-in.html). If you’re blocked, note what you tried, what got in the way and what you can check next.
+If you’re blocked, note what you tried, what got in the way and what you can check next. [Ask for help in writing or arrange a short conversation](artifact:cis502-schedule-a-15-minute-check-in).
 
 ## Is this problem worth solving?
 
@@ -36,7 +37,7 @@ Add what you learn to the private **project log** you started when you tested yo
 
 ## What goes in “Where I’m starting”?
 
-The packer in the [pickup example](check-what-you-know.html) chose “watch and measure” to find out if that missing item was a fluke. Here’s what they could write after checking five orders:
+In this example, a pickup packer chose “watch and measure” to find out if that missing item was a fluke. Here’s what they could write after checking five orders:
 
 | Where I’m starting | What the worker can now say |
 |---|---|
@@ -54,4 +55,4 @@ If you don’t have a baseline yet, say when you’ll start. If you switch to yo
 
 Use [Where I’m starting Canvas Walkthrough](artifact:cis502-where-im-starting) to record what you tried and whether you'll keep, update or switch the problem. Submit the exported **cis502-s1-where-im-starting.docx** in Canvas and keep a copy.
 
-In week 2, open [Problem frame, tested Canvas Walkthrough](artifact:cis502-problem-frame-tested) and update your two to four requirements in **restart brief item 3** or **Integrated Problem Document Section 4a**. What did you see or hear that tells you each one matters? For the packer, “include every listed item” leaves the choice of tool open.
+In week 2, open [Problem frame, tested Canvas Walkthrough](artifact:cis502-problem-frame-tested) and update your two to four requirements in **Requirements and tradeoff** in your Restart brief or **Integrated Problem Document Section 4a**. What did you see or hear that tells you each one matters? For the packer, “include every listed item” leaves the choice of tool open.
