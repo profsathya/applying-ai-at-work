@@ -136,7 +136,7 @@ learning_goal: Use evidence from a real trial to judge the assumption and explai
 
 # Here’s what I changed and why
 
-Open **Draft solution design** at Step 3, row “The two signals for the first real use”; **Here’s my first version** at Step 2, your first real use; your **Own your progress · Revision update** and your project log. You are showing what real use has told you so far and what you decided. A solution that fell short can provide strong evidence. Your instructor marks this Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Open **Here’s my first version** at Step 2, your **Revision update** and your project log. What did real use tell you to change or keep? A version that fell short can provide strong evidence. Your instructor marks this Complete when each essential task has the required evidence. Otherwise, you’ll get an Incomplete with a written note on what to revise.
 
 ## Describe the most recent real use
 
@@ -150,9 +150,12 @@ Give a labeled paraphrase of the person’s reaction, such as “Paraphrase, inc
 
 ## Compare the two signals
 
-On a narrow screen, each signal is a card with its prompt, labeled fields and any available AI feedback together.
+Open **Draft solution design**, Step 3, “The two signals for the first real use.” Copy the original entries into **Your Sprint 2 prediction, copied**. Do not rewrite either to fit the result.
 
-Open **Draft solution design** at Step 3, row “The two signals for the first real use,” and copy what you wrote then into the second column: your assumption signal in the first row, your baseline and outcome prediction in the second. Do not rewrite either to fit the result. If you recorded none, write “none recorded,” add nothing now and name the starting point you are using. If there has been no real use, write “not used yet” under What you observed. Keep the unit you chose in Sprint 2. The assumption asks whether people used the version the way you expected. The outcome asks what changed for the person doing the work. One can move without the other, so fill in each row separately.
+- **Riskiest assumption:** Did people use it as expected? Say whether the assumption held, failed or is still unclear. Separate what you **confirmed** by watching or checking a record from what you **inferred**. “Both leads read the card” is an observation. “They read it because I moved it” is an inference.
+- **Outcome:** Compare the baseline, prediction and result in the same unit. A change in the count alone can’t explain why it changed.
+
+If you made no prediction, write “none recorded” and name your starting point. If there has been no real use, write “not used yet” under **What you observed**. That note doesn’t replace a real use. If you can’t try it safely, contact your instructor now.
 
 ## Show the version you would use now
 

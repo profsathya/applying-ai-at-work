@@ -6,7 +6,7 @@ artifact_id: cis502-sprint-2-reflection
 sprint: 2
 week: 4
 module: Sprint 2 · Plan and challenge the first version
-position: 6
+position: 7
 publish: true
 delivery_mode: canvas_native
 submission_type: file_upload

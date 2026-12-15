@@ -27,7 +27,13 @@ The fictional volunteer team chose a two-field card for shift handoffs. Their **
 | Two shifts before the card | 6 messages ÷ 2 shifts = 3 | No card in use yet |
 | Two shifts with the card inside the binder | 4 ÷ 2 = 2 | 1 of 2 |
 
-During the first trial, one incoming lead opened the binder only after asking who owned the request and said the card was buried. The message count fell while the assumption held only once in two shifts, so the card cannot take credit for the whole drop. Moving the card to the binder cover answers what the learner observed. Until someone uses it there, that move is the next thing to try, not a result.
+One lead asked who owned the request before opening the binder. The lead said the card was buried. The count fell, but the assumption held in only one of two shifts.
+
+## Fix this version or try a different approach?
+
+If the leads open the binder but miss the card, moving it to the cover is worth testing. If the next shift never comes near the binder, **any** card in it has the same problem. Revisit the other option from week 3. Could a spoken handoff work when the shifts overlap?
+
+If your Dojo says, “The card cut follow-ups,” ask which number shows the card caused the drop. Look at the table yourself. The count fell, but the table can’t tell you why. Fix the claim and tell the Dojo to separate what changed from what caused it.
 
 ## Read your own evidence
 
@@ -35,4 +41,4 @@ During the first trial, one incoming lead opened the binder only after asking wh
 - **Compare like with like.** Copy your original Sprint 2 prediction and use the baseline's unit and context. If you don't have a starting count, use an earlier dated observation or say you don't know how much changed.
 - **Ask what happened.** Ask the user where they paused or changed their routine. Label your paraphrase and remove names before requesting feedback. If you're the only user, record what you actually did. Your instructor can help you interpret the evidence.
 
-Open [Own your progress · Revision update Canvas Walkthrough](artifact:cis502-revision-update) before your [week 7 instructor check-in](artifact:cis502-schedule-a-15-minute-check-in). Record the occasion and what it changed in your thinking, then download the DOCX for Canvas. Keep the dated file for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.
+In [Revision update Canvas Walkthrough](artifact:cis502-revision-update), use **Next move** for the change you’d try and any [help you need](artifact:cis502-schedule-a-15-minute-check-in) in week 7. A proposed change isn’t a result yet. Submit the DOCX in Canvas. Keep it for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.

@@ -3,10 +3,10 @@ type: page
 title: Find two or three ways to close the gap
 slug: compare-ways-to-close-the-gap
 artifact_id: cis502-compare-ways-to-close-the-gap
-sprint: 1
-week: 2
-module: Sprint 1 · Choose a direction
-position: 4
+sprint: 2
+week: 3
+module: Sprint 2 · Plan and challenge the first version
+position: 2
 publish: true
 submission_type: none
 page_presentation: reading
@@ -16,17 +16,17 @@ learner_labels: true
 
 # Find two or three ways to close the gap
 
-Open your Week 1 check-in and either your **Integrated Problem Document** or your [restart brief](artifact:cis502-prepare-for-your-kickoff).
+In week 3, open **Problem frame, tested** and your review notes. Which need did you keep or change, and why? If you’re waiting for feedback, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait. Use your **Integrated Problem Document** or [restart brief](artifact:cis502-prepare-for-your-kickoff) for context.
 
 - **Section 4a or item 3:** What must any solution do?
 - **Section 4b or item 4:** Where do two needs compete?
 - **Section 4c or item 5:** What does the current approach miss?
 
-Use your **Stakeholder Map** or **item 2** to identify who feels the conflict and who could help you try a change.
+Use your **Stakeholder Map** or **item 2**. Who feels the conflict? Whose permission would you need? Bring one open question from week 2. Compare options against what you’ve checked, not a guess.
 
 ## Look in three places
 
-Start with what people do in **your setting**. Then ask how someone else in **your field** handles the same task. Finally, look for a similar problem in **another field**. For each option, name a source or observation and how you checked it. You can reuse research you checked in 501.
+Sketch two ideas of your own. Start with what people do in **your setting**. Then ask how someone else in **your field** handles the same task. Finally, look for a similar problem in **another field**. For each option, name a source or observation and how you checked it. You can reuse research you checked in 501.
 
 The fictional shop worker saw two pickup bags reopened. One approach would change **how the worker packs**; another would leave packing alone and change **when the worker checks**. Printing a packing slip and putting the same slip on a phone would still be one approach.
 
@@ -63,4 +63,4 @@ Compare the time, materials and help each idea needs. The worker still doesn't k
 - **What you have to try it:** I have the printed orders, paper, a pencil and my usual pickup shift.
 - **Your baseline:** I reopened 2 of the last 5 pickup orders to add a missing item. I packed all five the usual way.
 
-Open [Options and direction Canvas Walkthrough](artifact:cis502-options-and-direction) and compare your own candidates. Could a reader tell which need decided your choice, who bears the cost, and what's available to try it? Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for Sprint 2.
+Open [Options and direction Canvas Walkthrough](artifact:cis502-options-and-direction) and compare your own candidates. Could a reader tell which need decided your choice, who bears the cost, and what's available to try it? Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for your week 4 plan.

@@ -115,10 +115,10 @@ learning_goal: Use one recent trial or obstacle to decide what to check next.
 
 Open **Here’s my first version** (cis502-s3-first-version.docx) at Step 2, rows “Assumption signal” and “Next check,” and the most recent dated entries in your project log. Open **Draft solution design** if you need the original assumption and measure. This check-in is required, not counted in your grade. Your instructor marks it Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
 
-Submit one update in week 7 before your instructor conversation. If you have another real occasion in week 8, add it as a New Attempt: keep each downloaded file and edit the same draft for the next update.
+Submit one update in week 7. No separate meeting is required. If there’s no new trial, say which earlier occasion you’re reviewing. Log any later use for your week 8 file.
 
 ## Take stock before feedback
 
 Answer each row in a sentence or two. If you alone use the solution, describe your own action. If you report what someone said, write a labeled paraphrase and remove names. AI feedback is off for the row “What happened”; check it with the list under the table. If a Dojo exchange changed the test, mention your decision and keep the dated, anonymized exchange in your project log.
 
-Keep the downloaded file for **Here’s what I changed and why** in week 8. If a live conversation can’t happen, request written feedback through Canvas Inbox. If your instructor is away, ask the teaching team for another reviewer.
+Keep the downloaded file for **Here’s what I changed and why** in week 8. If you need help interpreting a result or finding a safe opportunity, ask in Canvas Inbox.

@@ -80,7 +80,9 @@ class FeedbackCriteriaMatchThePage(unittest.TestCase):
         self.assertGreater(len(rows), 30)
         if os.environ.get('UPDATE_FIXTURES') == '1':
             FIXTURE.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + '\n')
-        self.assertEqual(json.loads(FIXTURE.read_text()), rows,
+        # Moving an activity to a new week changes filesystem traversal order,
+        # not the row payload the service sees. Compare the complete row multiset.
+        self.assertCountEqual(json.loads(FIXTURE.read_text()), rows,
                          'Run UPDATE_FIXTURES=1 python -m unittest tests.test_cis502_feedback_alignment, '
                          'then npm test in services/course-ai')
 
@@ -134,7 +136,14 @@ class FieldsAboutOtherPeopleStayInTheBrowser(unittest.TestCase):
 
 
 class PredictionIsRecordedBeforeTheTrial(unittest.TestCase):
-    def test_sprint_2_keeps_baseline_and_prediction_as_separate_entries(self):
+    def test_active_week_4_private_draft_separates_observation_and_prediction(self):
+        _, body = parse_frontmatter(SPRINTS / 'sprint-2/plan-a-version-you-can-try.md')
+        self.assertIn('2 of the last 5 pickups reopened', body)
+        self.assertIn('0 of the next 5 pickups reopened', body)
+        self.assertIn('Write your prediction before any trial', body)
+        self.assertIn('Don’t turn it in separately', body)
+
+    def test_archived_draft_preserves_existing_fields(self):
         config, body = load('sprint-2/first-draft-of-the-plan.md')
         rows = {row['id']: row for row in task(config, 'signals')['rows']}
         self.assertIn('right now', rows['outcome']['cells'][0]['text'])

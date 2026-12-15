@@ -4,10 +4,11 @@ title: Own your progress · First draft of the plan Canvas Walkthrough
 slug: first-draft-of-the-plan
 artifact_id: cis502-first-draft-of-the-plan
 sprint: 2
-week: 3
+week: 4
 module: Sprint 2 · Plan and challenge the first version
-position: 3
-publish: true
+position: 8
+publish: false
+completion_requires_published: true
 learner_labels: true
 delivery_mode: guided_assignment
 completion_requirement: must_submit
