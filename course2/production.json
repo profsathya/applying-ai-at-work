@@ -661,16 +661,16 @@
       "canvas_payload_hash": "578a45e03796e23661984cbb61381e9bb6ac28337d78b9b3607cbf81e057080a",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "ec7f1a08ee38773d8e660afc963eee6c95b8a49ec202854aa82295610c982809",
-      "hosted_hash": "81589a4ba1605e1d599d339655a4c3ca8a004bf58e29354a35f2517552a637a8",
-      "hosted_last_rendered": "2026-12-15T22:34:56+00:00",
+      "content_hash": "093af6ab9077413682b66c29b1ded27ecbf6d33368e8b25d2f2d4daf02b53d74",
+      "hosted_hash": "7fef0d1310798f6c0ef88ed2227cb8d028e5ee8a55f1543f356d87c21095b6a0",
+      "hosted_last_rendered": "2026-12-15T22:48:04+00:00",
       "hosted_path": "course2/activities/welcome-to-cis-502.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/welcome-to-cis-502.html",
-      "last_pushed": "2026-12-15T22:34:56+00:00",
+      "last_pushed": "2026-12-15T22:48:04+00:00",
       "local_path": "course2/sprints/sprint-0/welcome-to-cis-502.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "689fb3442e75335b9e8618fbe54237b87e081177"
+      "source_commit": "992878f06b4328eb47563faa4f0875cb150493ba"
     },
     "cis502-what-i-changed-and-why": {
       "artifact_id": "cis502-what-i-changed-and-why",
@@ -726,16 +726,16 @@
       "canvas_payload_hash": "fc3c7cba2f6028e68372dfc8ca8e36871db69d58ea1472139cc54375c4b57188",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "764bd792f2fa498c092f5e7f45de30783d0d33caa1ca1960e014e675ac33a585",
-      "hosted_hash": "d7ce366ba503b264cff765b560b9ef0a71a1ab7886ccbaa7ccc9282787892f65",
-      "hosted_last_rendered": "2026-12-15T22:34:57+00:00",
+      "content_hash": "04d48d546b7d4d13cee6f1ed11610b91fb60977a1dfd7cf1c5c7152d7bdc945f",
+      "hosted_hash": "9aa844a7b111367db8b65cafa88cd2d604634e9aad08f601b0c3f49e35214761",
+      "hosted_last_rendered": "2026-12-15T22:48:05+00:00",
       "hosted_path": "course2/activities/your-path-through-cis-502.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/your-path-through-cis-502.html",
-      "last_pushed": "2026-12-15T22:34:57+00:00",
+      "last_pushed": "2026-12-15T22:48:05+00:00",
       "local_path": "course2/sprints/sprint-0/your-path-through-cis-502.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "689fb3442e75335b9e8618fbe54237b87e081177"
+      "source_commit": "992878f06b4328eb47563faa4f0875cb150493ba"
     }
   },
   "instance": {
@@ -744,5 +744,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-15T22:35:01+00:00"
+  "last_sync": "2026-12-15T22:48:05+00:00"
 }
