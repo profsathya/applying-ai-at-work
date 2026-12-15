@@ -372,6 +372,9 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
             intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
                      'Write your own answer first. ' + (config.get('feedback_availability') or
                      'Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.'))
+            if not config.get('feedback_endpoint'):
+                intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
+                         'AI feedback is off for this walkthrough. Use the checks under each question.')
             final_direction = ('Select Download as Word document. Open the DOCX to check your answers. Put any required '
                                'evidence, including images or instructor-accessible links, inside this document. In Canvas, '
                                'select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment '
@@ -428,6 +431,11 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
         payload['askLabel'] = dict(label_pairs)['ask']
     serialized = json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     docx_script = (ASSETS / 'walkthrough-docx.js').read_text() if config.get('export_filename') else ''
+    # Use learner-facing aliases in Word only. Keep the raw field labels and
+    # cells for the feedback service, and unrelated walkthroughs byte-stable.
+    if docx_script and any(row.get('display_question') for task in config['tasks']
+                           for row in task.get('rows', [])):
+        docx_script += (ASSETS / 'walkthrough-docx-labels.js').read_text()
     table_script = (ASSETS / 'walkthrough-tables.js').read_text() if has_table else ''
     step_style = f"<style>{(ASSETS / 'walkthrough-steps.css').read_text()}</style>" if group_ids else ''
     if config.get('stacked_tables'):

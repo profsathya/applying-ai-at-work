@@ -1151,6 +1151,15 @@ def render_hosted_artifact(
         )
     hosted_info = artifact_hosted_info(md_path, manifest_path, manifest_data, fm)
     state_entry = _state_entry_for_artifact(md_path, manifest_path, fm, state or manifest_data)
+    if fm.get("publish") is False and (
+        _load_homepage_metadata(course_dir_for_manifest(manifest_path)) or {}
+    ).get("hide_unpublished_items") is True:
+        # Keep a useful destination for bookmarks, not a stale submit button.
+        # The original assignment's hosted path and Canvas identity stay intact.
+        fm = {**fm, "type": "page", "delivery_mode": "canvas_native", "page_presentation": "reading",
+              "guided_assignment": {}, "submission_type": "none", "title": "This item isn’t in the current sprint"}
+        body = f"There’s nothing to turn in here. Return to Sprint {fm['sprint']} to find the current activities."
+        item_position = None
     document = render_artifact_document(
         fm,
         body,
@@ -1328,6 +1337,9 @@ def validate_homepage_metadata(course_dir: Path) -> list[str]:
 
     if payload is None:
         return []
+
+    if not isinstance(payload.get("hide_unpublished_items", False), bool):
+        errors.append(f"{path}: hide_unpublished_items must be a boolean")
 
     forbidden = ("<iframe", "<script", "<style", "javascript:", "onload=")
     for text in _walk_homepage_strings(payload):
@@ -2541,6 +2553,10 @@ def render_hosted_files(
             raise ValueError("; ".join(homepage_errors))
 
     items = _load_artifact_items(index_files)
+    # Grouping normally appends unlisted activities. Preserve staged identities
+    # in source/state without reintroducing them in the indexes or progress map.
+    if homepage and homepage.get("hide_unpublished_items") is True:
+        items = [(path, fm) for path, fm in items if fm.get("publish", True)]
     items_by_sprint: dict[int, list[tuple[Path, dict]]] = {}
     for item in items:
         sprint = int(item[1]["sprint"])
