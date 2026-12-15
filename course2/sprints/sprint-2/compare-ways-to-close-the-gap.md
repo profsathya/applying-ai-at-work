@@ -16,13 +16,13 @@ learner_labels: true
 
 # Find two or three ways to close the gap
 
-In week 3, open **Problem frame, tested** and your review notes. Which need did you keep or change, and why? If you’re waiting for feedback, [request another reviewer](schedule-a-15-minute-check-in.html) and sketch options while you wait. Use your **Integrated Problem Document** or [restart brief](frame-the-problem.html#restart-brief-template) for context.
+Open **Problem frame, tested** and your Sprint 1 review notes. Which need did you keep or change, and why? If that review is pending, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait.
 
-- **Section 4a or item 3:** What must any solution do?
-- **Section 4b or item 4:** Where do two needs compete?
-- **Section 4c or item 5:** What does the current approach miss?
+- **Requirements and tradeoff** in your Restart brief, or **Integrated Problem Document 4a and 4b**: What must any solution do? Which needs compete?
+- **Evidence and baseline** in your brief, or **Integrated Problem Document 4c** and your Sprint 1 check: What already helps, where does it fail and what did you count before trying a change?
+- **People and constraints** in your brief, or your **501 Stakeholder Map**: Who benefits, who takes on work and whose permission would you need?
 
-Look at your **Stakeholder Map** or **item 2**. If you can’t meet both needs, who loses out? Whose permission would you need? Carry one unanswered question forward from week 2 and compare options using what you’ve checked.
+Carry any open question that affects your choice. Don’t plan another problem check unless your evidence no longer fits. You’re comparing ways to meet the needs, not reframing the problem.
 
 ## Look in three places
 
@@ -32,7 +32,7 @@ The packer from week 2 had to reopen two bags. They could change **how they pack
 
 ### How the packer compared two options
 
-The packer used items 2–5 of the restart brief for the first table in **Options and direction**. In “Requirement fit,” use your own needs from 501 Section 4a or item 3 of your brief.
+The packer compared how each option would meet the same need: catch a missed item without adding too much work or delay. Use your own tested needs in **Requirement fit**.
 
 #### Option 1. Group the slip by shelf
 

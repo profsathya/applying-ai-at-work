@@ -33,7 +33,7 @@ Add a line in your own words about **how you like to work**. For instance, “I 
 Keep names, employer documents and other people’s messages out of the chat. Don’t upload your files. After the note, add a short example from your work:
 
 - **Using your CIS 501 work?** “My 501 problem is [one sentence]. One thing a solution needs to do is [requirement]. What should I check before comparing options?”
-- **Using a restart brief or starting fresh?** “The last time I [routine], [what went wrong]. I saw [observation]. I don’t know [open question]. Ask me one question to help me decide what to check.” If you already started the brief, use items 1 and 2 without copying your notes into the chat.
+- **Taking the 501 catch-up route or starting a new project?** “The last time I [routine], [what went wrong]. I saw [observation]. I don’t know [open question]. Ask me one question to help me decide what to check.” If you already started your Restart brief, share a short, anonymous summary rather than copying your notes.
 
 **Still choosing a problem?** Try the fictional handoff from the video: “At shift change, unfinished requests sometimes lose their owner. The next lead needs to know who’s responsible.” Use it to test your Dojo, not as evidence for your own project.
 
@@ -51,4 +51,9 @@ Keep one private note outside the chat. For your first entry, describe what happ
 
 When AI shapes a decision, save a short, anonymous excerpt with that entry. Keep full chats private.
 
-Next in Canvas, open [Prepare for your kickoff](prepare-for-your-kickoff.html). Bring your 501 work or use the restart brief.
+If you want a kickoff, select **Next** in Canvas for **Prepare for your kickoff**. Otherwise, choose your route:
+
+- **Passed CIS 501?** Open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1**.
+- **No CIS 501 Pass?** Open [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem) in **Modules → If you didn’t take 501, start here · Week 1**. Complete both modules and wait for the readiness decision before Sprint 1.
+
+[Continue to Prepare for your kickoff](prepare-for-your-kickoff.html){.back-link}

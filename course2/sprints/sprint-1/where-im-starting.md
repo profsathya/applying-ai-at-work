@@ -25,7 +25,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502 · Sprint 1, week 1. This required check-in doesn’t count toward your grade. Use Readiness Report Parts 4 and 5 or restart brief item 6. What did you find or what got in the way? What will you do next, and what’s your baseline or plan?'
+  - 'CIS 502 · Sprint 1, week 1. This required check-in doesn’t count toward your grade. Use Readiness Report Parts 4 and 5 or the Readiness and next check section of your cleared Restart brief. What did you find or what got in the way? What will you do next, and what’s your baseline or plan?'
   - The date of the check is in the first row.
   tasks:
   - id: starting-point
@@ -58,7 +58,7 @@ guided_assignment:
       cells:
       - text: 'What you did this week
 
-          Which direction did you choose in your Readiness Report, Part 5: My direction (or item 6 of your restart brief),
+          Which direction did you choose in your Readiness Report, Part 5: My direction (or Readiness and next check in your Restart brief),
           and what did you actually do?'
       - text: ''
         response: true
@@ -102,11 +102,11 @@ guided_assignment:
         example: Follow-up messages the incoming lead sends per shift. Six over two ordinary shifts, or three per shift. I will note any unusually busy shift.
         avoid: A number with no unit or period. "Lots of messages" or "six messages" cannot be compared later; "three per shift" can.
     criteria:
-    - Each row answers its own question. Name what you tried for Readiness Report Part 5 or restart brief item 6. Keep what you found separate
+    - Each row answers its own question. Name what you tried for Readiness Report Part 5 or Readiness and next check in your Restart brief. Keep what you found separate
       from your explanation, give a reason for keeping, updating or switching, and give a count with its unit, an observation
       to watch or when you will start one.
   final_check:
-  - I dated my check, named my direction from Readiness Report Part 5 or restart brief item 6 and said what I actually tried.
+  - I dated my check, named my direction from Readiness Report Part 5 or Readiness and next check in your Restart brief and said what I actually tried.
   - I said what I found or what blocked me, separate from my explanation.
   - I said whether I will keep, update or switch the problem, and why.
   - I named what I will count or watch next, with its unit, or when I will start.
@@ -121,7 +121,7 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-Open your project log. Find the gap you chose and your direction in **Readiness Report Parts 4 and 5** or **item 6** of your restart brief. Use your latest check, even if you made it while building your brief. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
+Open your project log. Find the gap you chose and your direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your cleared Restart brief. Use your latest check, even if you made it during catch-up. If your reviewer named a condition, note how you addressed it or what you’ll check next. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
 
 Need help turning this in? [Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
 

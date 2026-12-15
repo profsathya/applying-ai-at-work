@@ -11,4 +11,4 @@ publish: true
 
 # Sprint 0 · Get set up
 
-Start with Welcome and Your path through CIS 502. Set up your private Dojo chat and a project log. If you haven’t passed CIS 501, build your restart brief before Sprint 1. There’s nothing to submit in Sprint 0. Follow your instructor’s attendance directions separately.
+Start with Welcome and Your path through CIS 502. Set up your private Dojo chat and a project log. Passed CIS 501? Bring your work straight to Sprint 1 after setup. Otherwise, complete the two modules labeled **If you didn’t take 501, start here**, then get your readiness decision before starting Sprint 1. There’s nothing to submit in Sprint 0. Follow your instructor’s attendance directions separately.

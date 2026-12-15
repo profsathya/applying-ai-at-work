@@ -1,6 +1,6 @@
 # CIS 502 restart practice pages
 
-These two Markdown sources are for existing CTI 286 module items 18112 and 18113. The Canvas module and both Pages stay unpublished. This folder is deliberately outside production discovery: the ordinary publisher cannot adopt unmapped Canvas records and may create duplicates.
+These are the two earlier reading practices for CTI 286 module items 18112 and 18113. The two-week proposal lives in [its own review guide](../501-bridge/release-checklist.md) and does not replace these items in place. The course is unpublished; the old module and pages may be marked Published inside that shell. The older release procedure below is historical and not instructions to re-release these practices. This folder remains outside production discovery because the ordinary publisher cannot adopt unmapped Canvas records without risking duplicates.
 
 The renderer uses the same reading template and iframe shell as the course. It writes local files only. To rebuild the two approved Pages files against the current 286 deployment-state snapshot, run from the repository root:
 

@@ -1,12 +1,17 @@
-# CIS 502 — Designing Solutions with AI
+# CIS 502 · Designing Solutions with AI
 
-[Open the CTI Canvas course](https://cti-courses.instructure.com/courses/286). The course has six shared modules, starting with onboarding. Learners without a CIS 501 Pass complete two additional practices before Sprint 1. In weeks 1–10, learners check a problem, choose a solution, design and challenge a first version, try it in use, revise it using evidence and tell the story of what happened.
+[Open the CTI Canvas course](https://cti-courses.instructure.com/courses/286). The course has six shared modules, starting with onboarding. The two 501 catch-up modules prepare learners without a recorded CIS 501 Pass to join the same 502 work. They do not count as a CIS 501 Pass or change the certificate requirement.
 
 ## Two ways into Sprint 1
 
-Both paths start at Welcome → Your path through CIS 502 → Dojo. The kickoff is optional. Participants with a 501 Pass use their existing work. They can recover a missing file or change projects without repeating the two practices. Everyone else staying in 502 completes [Build your restart brief](review/catch-up/README.md) first. Reuse the same private notes in the first two walkthroughs. Do not collect a second upload, arrange a second kickoff or treat the brief as a recorded 501 Pass.
+Both paths open **Welcome**, choose **Your path through CIS 502**, then set up the private 502 Dojo and project log. The kickoff is optional.
 
-Winter 2027 [section 40125](https://daweb2.deanza.edu/schedule/class-details.html?crn=40125&q=W&y=2027) runs January 18 through March 26. Use the pace chart in [Your path through CIS 502](sprints/sprint-0/your-path-through-cis-502.md), not timed locks. The two extra weeks are inside the same term: the sample catch-up route reuses the early evidence and allows one week each for Sprints 1 and 2. Keep weeks 5–10 available for the trial, revision and final. Help late starters make a realistic plan. Recheck the dates on Welcome and Your path before reusing the shell in another term.
+- **Passed CIS 501:** Bring the Integrated Problem Document, Readiness Report Parts 4 and 5, and Stakeholder Map. Go directly to **Check your starting point**. If a file is missing or the project changed, reuse what fits and do one current check in Sprint 1. No catch-up modules or readiness review.
+- **No CIS 501 Pass, staying in CIS 502:** Complete both modules labeled **If you didn’t take 501, start here**: [Week 1](sprints/sprint-6/501-bridge-find-a-problem.md) and [Week 2](sprints/sprint-7/501-bridge-test-baseline.md). Build one private [Restart brief](sprints/sprint-7/501-bridge-readiness-review.md). Send it to the designated course reviewer in a private Canvas Inbox thread. Revise if asked and wait for **Ready for Sprint 1**. Use the evidence again in Sprint 1 without redoing the checks or uploading the full brief there.
+
+Winter 2027 [section 40125](https://daweb2.deanza.edu/schedule/class-details.html?crn=40125&q=W&y=2027) runs January 18 through March 26. Use the [suggested pace chart](sprints/sprint-0/your-path-through-cis-502.md), not timed locks. Both catch-up weeks fit inside the same term. They take about 6–8 active hours altogether plus contact, review and revision time. The sample pace reuses the early evidence and allows one week each for Sprints 1 and 2. Keep weeks 5–10 available for the trial, revision and final. Help late starters plan once they have access and account for any delayed review.
+
+See [reviewer and release readiness](review/501-bridge/release-checklist.md) before releasing this route. The earlier [two-practice route](review/catch-up/README.md) is not part of these modules. Keep its identities intact and hide the old route as a separate, approved release step.
 
 ## Maintaining this course
 
@@ -22,7 +27,7 @@ The nine walkthroughs and four independent sprint reflections each take one Word
 
 | Week | Graded file | What to look for |
 |---|---|---|
-| 2 | Problem frame, tested | Cost, gap, a dated real check, a baseline and two to four needs grounded in evidence. Reuse relevant 501 work after a current check or start from the restart brief. |
+| 2 | Problem frame, tested | Cost, gap, a dated real check, a baseline and two to four needs grounded in evidence. Reuse relevant 501 work or the cleared Restart brief; check again only if dated evidence no longer fits. |
 | 3 | Options and direction | Different approaches, a choice tied to needs and constraints, and the starting measure carried forward. |
 | 6 | Here’s my first version | Compare the plan with the version. Check one choice against the Dojo challenge, the human review and the rough test. Then check the dated outcome separately from evidence of use. Don’t collect the plan again. A labeled rehearsal needs a next occasion. |
 | 8 | Here’s what I changed and why | One real use in week 6 or 8, even a failed attempt. A second look at the same use is not a second trial. If a safe trial is unavailable, bring the case to the teaching team rather than inventing evidence or a substitute. |
@@ -30,4 +35,4 @@ The nine walkthroughs and four independent sprint reflections each take one Word
 
 The four required progress files (weeks 1, 4, 5 and 7) and Sprint 1–4 reflections carry no course weight. In week 4, look for the rough test, two distinct signals and a dated prediction before real use. The earlier **First draft of the plan** assignment stays unpublished with its completion requirement cleared; learners draft privately and submit **Draft solution design** once. Retain the Options export filename for continuity after the move to Sprint 2.
 
-Review the tested problem in week 2 and challenge the draft plan in week 4, live or in writing. A pending request is not a review. Arrange backup when needed. Scan weeks 5 and 7 updates for blockers, missing use, risk and requests for support; don’t require another appointment from everyone. The kickoff and week 9 story review are optional.
+For all learners, review the tested problem in week 2 and challenge the draft plan in week 4, live or in writing. These are separate from the newcomer readiness review. A pending request is not a review. Arrange backup when needed. Scan weeks 5 and 7 updates for blockers, missing use, risk and requests for support; don’t require another appointment from everyone. The kickoff and week 9 story review are optional.

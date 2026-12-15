@@ -27,7 +27,7 @@ Sketch who does what, whose need it serves and who takes on extra work. Is the b
 
 ## Find the assumption that could undo it
 
-Earlier you checked whether the **problem** kept happening. Now test an **assumption about your solution**: what needs to be true for it to work? The packer is counting on marking each line *as the item goes in*.
+Earlier you checked whether the **problem** kept happening. Don’t count that check as evidence that your new design works. Now test an **assumption about your solution**: what needs to be true for it to work? The packer is counting on marking each line *as the item goes in*.
 
 List three to five things your idea depends on. Pair each with a quick check. Here are three for the slip:
 
@@ -52,7 +52,7 @@ A complete bag can’t tell you whether anyone used the slip. Some orders were c
 
 > The baseline is what happened: **2 of the last 5 pickups reopened** to add a missing item. The prediction is **0 of the next 5 pickups reopened**. Both use the same count out of five. Your week 4 walkthrough asks for both in the last row of “The rough test.”
 
-Write your prediction before any trial. Keep it as written once real use begins. In your project log, give each occasion its own dated row with both signals and anything unusual.
+Use the same outcome unit and starting point from **Options and direction** unless you changed problems. Write your prediction before any trial. Keep it as written once real use begins. In your project log, give each occasion its own dated row with both signals and anything unusual.
 
 ## Save a private draft
 

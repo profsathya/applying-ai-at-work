@@ -13,4 +13,4 @@ submission_type: none
 
 # Sprint 1 · Choose a direction
 
-In week 1, check what’s happening now. In week 2, decide which problem to keep working on. Show who pays the cost, what you’ve checked and what any solution needs to do. Save the choice of solution for week 3.
+Bring your current 501 work or your cleared Restart brief. In week 1, review your latest check. In week 2, decide which problem to keep working on. Show who pays the cost, what you’ve checked and what any solution needs to do. Save the choice of solution for week 3.
