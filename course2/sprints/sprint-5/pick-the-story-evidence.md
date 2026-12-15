@@ -22,7 +22,7 @@ Imagine handing a colleague two or three things that show what you tried. Choose
 | **Problem frame, tested** (week 2) and **Options and direction** (week 3) | Who felt the gap, what you observed before the change and why you chose that approach. Trace the needs to your 501 work or [restart brief](artifact:cis502-prepare-for-your-kickoff). |
 | **Draft solution design** and **Here’s my first version** | Your week 4 prediction and what happened in real use. Keep the same unit as your starting measure. A photo, excerpt or short demonstration can show the version, not prove that someone used it. |
 | Your check-in updates and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx) | A dated trial, a stakeholder reaction or your own observation as the only user, and the evidence behind your revision. A small tally can show a change as well as its limits. |
-| The AI excerpts and decisions in your project log | A moment when you redirected AI or chose a different path. Save that moment for your reflection. |
+| Your Sprint 1–4 reflections and project log | Find a moment you disagreed with AI or changed course. Pair that decision with a dated note for Part 2. Don’t upload those files again. |
 
 ## Optional written example: the pickup slip
 

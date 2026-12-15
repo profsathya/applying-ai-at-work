@@ -16,7 +16,10 @@ learner_labels: true
 
 # Check your starting point
 
-Open **Part 5: My direction** in your 501 **Readiness Report** or **item 6** of your [restart brief](artifact:cis502-prepare-for-your-kickoff). What could change your mind? Try one check this week. If you already tried it this week, use that result.
+What would change your mind about the problem? Try one check this week. If you already tried it this week, use that result.
+
+- **Bringing a 501 Readiness Report?** Pick a gap from **Part 4: What I still need to learn**. Use **Part 5: My direction** to decide how to check it.
+- **Using a restart brief?** Find the same two things in [item 6](artifact:cis502-prepare-for-your-kickoff): what you need to learn and how you’ll check it.
 
 Want help getting started? [Ask for a kickoff or written feedback](artifact:cis502-schedule-a-15-minute-check-in). If you’re blocked, note what you tried, what got in the way and what you can check next.
 
@@ -31,7 +34,7 @@ Keep what you’ve already checked. Add what you learn to the private **project 
 - **Does your guess hold up?** Watch what happens, read a source or try a small, reversible step with permission. Mark what you checked and what’s still a guess, including any AI suggestion.
 - **How often, or how much?** Record a count or a dated observation before you change anything.
 
-**From a restart brief to “Where I’m starting.”** The fictional shop worker wrote “watch and measure” in item 6 of the [restart brief example](artifact:cis502-prepare-for-your-kickoff). That was a plan. Here are the check-in rows *after* the worker tried it:
+**From a question to “Where I’m starting.”** The packer in the [pickup example](artifact:cis502-prepare-for-your-kickoff) wondered, “Was that one missing item a fluke?” The direction was “watch and measure.” Here’s what the packer could write *after* checking five orders:
 
 | Where I’m starting | What the worker can now say |
 |---|---|

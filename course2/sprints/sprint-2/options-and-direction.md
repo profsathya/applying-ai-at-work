@@ -180,6 +180,7 @@ guided_assignment:
   - I compared at least two genuinely different options and said where each came from and how I checked it.
   - I named the requirement that decided my choice, what I give up and the resources I have.
   - I recorded my baseline with its unit, or when and how I will get one.
+  - I left out names, including my own.
 points: 50
 grading_type: pass_fail
 allowed_extensions:

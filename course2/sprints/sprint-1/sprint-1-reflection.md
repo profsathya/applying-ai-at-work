@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Sprint 1 Reflection
+title: Sprint 1 Reflection Canvas Walkthrough
 slug: sprint-1-reflection
 artifact_id: cis502-sprint-1-reflection
 sprint: 1
@@ -8,7 +8,7 @@ week: 2
 module: Sprint 1 · Choose a direction
 position: 5
 publish: true
-delivery_mode: canvas_native
+delivery_mode: guided_assignment
 submission_type: file_upload
 allowed_extensions: [docx]
 completion_requirement: must_submit
@@ -17,18 +17,73 @@ omit_from_final_grade: true
 points: 0
 learner_labels: true
 learning_goal: Notice how you use AI and your own judgment, and decide what to carry into the next sprint.
+guided_assignment:
+  version: '1.0'
+  standalone: true
+  presentation: walkthrough
+  independent_reflection: true
+  criteria_open: true
+  stacked_tables: true
+  feedback_omission_reason: Reflect on your own work without AI.
+  export_filename: cis502-s1-reflection.docx
+  tasks:
+  - id: reflection
+    kind: table
+    prompt: Five questions about how you worked
+    instruction_section: Five questions about how you worked
+    feedback_enabled: false
+    feedback_omission_reason: Reflect on your own work without AI.
+    bold_field_names: true
+    header_rows: 0
+    columns:
+    - id: question
+      label: Question
+      width: 4
+    - id: answer
+      label: Your answer
+      width: 6
+    rows:
+    - id: takeaway
+      label: "What stuck with you, and what was hard?"
+      cells:
+      - text: "What stuck with you, and what was hard?\n\nSay why."
+      - text: ''
+        response: true
+    - id: ai
+      label: "Did AI help you do something you couldn’t have done on your own?"
+      cells:
+      - text: "Did AI help you do something you couldn’t have done on your own?\n\nName the moment. If it didn’t, say so."
+      - text: ''
+        response: true
+    - id: judgment
+      label: "What did you bring that AI couldn’t?"
+      cells:
+      - text: "What did you bring that AI couldn’t?\n\nThink of a decision, something you knew about the people involved, or a detail you noticed firsthand."
+      - text: ''
+        response: true
+    - id: habits
+      label: "What did you notice about how you work?"
+      cells:
+      - text: "What did you notice about how you work?\n\nWhat will you keep doing or try differently next sprint?"
+      - text: ''
+        response: true
+    - id: pace
+      label: "How did the pace and workload feel this sprint?"
+      cells:
+      - text: "How did the pace and workload feel this sprint?\n\nA few words are fine."
+      - text: ''
+        response: true
+    criteria:
+    - Answer all five in your own words. Be specific, even if your plan didn’t work or AI didn’t help.
+    - Leave out names, including your own.
 ---
 
 # Sprint 1 Reflection
 
-Think about a time you almost changed your mind about the problem. What did you notice that someone outside your situation might have missed? Use that moment if it helps, or choose another from this sprint.
+This reflection is required but doesn’t count toward your grade. You’ll use it again in Sprint 5.
+
+[Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
 
 ## Five questions about how you worked
 
-1. **What stuck with you, and what was hard?** Say why.
-2. **Did AI help you do something you couldn’t have done on your own?** Name the moment. If it didn’t, say so.
-3. **What did you bring that AI couldn’t?** Think of a decision, something you knew about the people involved, or a detail you noticed firsthand.
-4. **What did you notice about how you work?** What will you keep doing or try differently next sprint?
-5. **How did the pace and workload feel this sprint?**
-
-In a Word document, number your answers 1–5. A couple of sentences each is enough. Write them yourself, without AI, and leave out other people’s names. Upload the .docx to **Sprint 1 Reflection** in Canvas. This reflection is required but doesn’t count toward your grade. Keep your copy to look back on in Sprint 5.
+Think of a moment when you reconsidered the problem or noticed something easy to miss. A sentence or two per answer is enough.

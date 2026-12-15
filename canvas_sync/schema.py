@@ -302,11 +302,23 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
     tasks = config.get('tasks', [])
     if not isinstance(tasks, list):
         tasks = []
+    if config.get('independent_reflection') and not walkthrough:
+        errors.append(f'{label}: independent_reflection requires walkthrough presentation')
     if not walkthrough and any(isinstance(task, dict) and task.get('kind') == 'table' for task in tasks):
         errors.append(f'{label}: table tasks require walkthrough presentation')
     if walkthrough:
         writable_tasks = [task for task in tasks if isinstance(task, dict)
                           and not (task.get('kind') == 'table' and task.get('read_only') is True)]
+        if config.get('independent_reflection'):
+            if (not writable_tasks or payload.get('submission_type') != 'file_upload'
+                    or payload.get('allowed_extensions') != ['docx']
+                    or config.get('submission_format', 'word') != 'word'):
+                errors.append(f'{label}: independent_reflection requires a writable DOCX walkthrough')
+            if (config.get('feedback_endpoint') or config.get('feedback_availability')
+                    or any(task.get('feedback_enabled') is not False for task in writable_tasks)
+                    or any(row.get('feedback_enabled') for task in writable_tasks
+                           for row in task.get('rows', []) if isinstance(row, dict))):
+                errors.append(f'{label}: independent_reflection requires AI feedback to be disabled')
         if writable_tasks and not config.get('feedback_endpoint') and not config.get('feedback_omission_reason'):
             errors.append(f'{label}: walkthrough response tasks require feedback_endpoint or feedback_omission_reason')
         if config.get('standalone') and payload.get('walkthrough_after'):

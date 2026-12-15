@@ -61,18 +61,20 @@ Your five graded files are due in weeks **2, 3, 6, 8 and 10**. To pass, earn **C
 
 ## How to turn in a Canvas Walkthrough
 
-Watch a fictional example in Canvas Student View. You don’t need to upload anything for this practice.
+Watch this 36-second example. Use these same steps for your sprint reflections. There’s nothing to turn in here.
 
 ```video
 {"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
 ```
+
+**Canvas already knows who submitted your work.** Leave your name out of the document and the filename. Refer to other people by role.
 
 1. At the bottom of the walkthrough, select **Download as Word document** and check the file.
 2. Scroll back to the top of the Canvas assignment and select **Start Assignment** (or **New Attempt**).
 3. Under **File Upload**, choose the .docx you just downloaded. Select **Submit Assignment**.
 4. Wait for Canvas to confirm the submission, then look for your filename in **Submission Details**. Keep a copy.
 
-**Working later or on another device?** Your draft stays in this browser when storage is available. Download a Word copy before switching. AI feedback is optional and doesn't grade or submit your work.
+**Working later or on another device?** Your draft stays in this browser when storage is available. Download a Word copy before switching. Where offered, AI feedback is optional. Write your reflections yourself, without AI.
 
 **No Next button?** Open **Modules** and choose the next item in your sprint.
 

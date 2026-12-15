@@ -196,6 +196,7 @@ guided_assignment:
   - Show what AI and your instructor challenged and what you decided.
   - Pair three to five assumptions with checks, report the rough test and carry two distinct signals and your
     prediction into Sprint 3.
+  - Leave out names, including your own.
 allowed_extensions:
 - docx
 ---

@@ -110,6 +110,7 @@ guided_assignment:
   - I said what I found or what blocked me, separate from my explanation.
   - I said whether I will keep, update or switch the problem, and why.
   - I named what I will count or watch next, with its unit, or when I will start.
+  - I left out names, including my own.
 points: 0
 grading_type: pass_fail
 omit_from_final_grade: true
@@ -120,9 +121,9 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-Open your project log and either **Part 5: My direction** in your **Readiness Report** or **item 6** of your [restart brief](artifact:cis502-prepare-for-your-kickoff). Use the check you tried in week 1. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
+Open your project log. Find the gap you chose and your direction in **Readiness Report Parts 4 and 5** or **item 6** of your [restart brief](artifact:cis502-prepare-for-your-kickoff). Use the check you tried in week 1. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
 
-Need help turning this in? [Watch “How to submit a Canvas Walkthrough” on the Welcome page](artifact:cis502-welcome-to-cis-502). Downloading the Word file does not submit it.
+Need help turning this in? [Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502). Downloading the Word file does not submit it.
 
 ## Record your starting point
 

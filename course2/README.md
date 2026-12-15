@@ -12,7 +12,7 @@
 
 ## Submissions and scoring
 
-Nine active walkthroughs and four reflections take Word files. Use **Complete** when the essential evidence is present; otherwise choose **Incomplete** and identify what to revise. Keep the restricted staff scoring record separate. If a check is unsafe or a baseline is missing, ask what blocked it and agree on the next safe check. A plan is not observed evidence. No booking or staff reply is an automatic Canvas lock.
+All 13 active assignments are Canvas Walkthroughs with one Word upload each, including four independent sprint reflections without AI feedback. Use **Complete** when the essential evidence is present; otherwise choose **Incomplete** and identify what to revise. Keep the restricted staff scoring record separate. If a check is unsafe or a baseline is missing, ask what blocked it and agree on the next safe check. A plan is not observed evidence. No booking or staff reply is an automatic Canvas lock.
 
 | Week | Graded file | What to look for |
 |---|---|---|

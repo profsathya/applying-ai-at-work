@@ -101,7 +101,7 @@ guided_assignment:
     - Name a feasible next move, labeled as proposed until someone uses it, and any help you need.
   final_check:
   - I dated the update, named the occasion and version and said whether it is new since Here’s my first version.
-  - I paraphrased anyone else’s words and removed names.
+  - I paraphrased anyone else’s words and removed names, including my own.
   - I picked my next check or adjustment and identified any help I need.
 points: 0
 grading_type: pass_fail

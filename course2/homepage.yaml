@@ -110,7 +110,7 @@ modules:
   support_milestone: Optional story review
   open: false
   goal: Show your actual solution, the evidence from use and the judgment you contributed.
-  prereq: Bring your project log and Here’s what I changed and why from Sprint 4.
+  prereq: Bring your project log, your Sprint 1–4 reflections and Here’s what I changed and why from Sprint 4.
   groups:
   - label: Work through these in order
     items:

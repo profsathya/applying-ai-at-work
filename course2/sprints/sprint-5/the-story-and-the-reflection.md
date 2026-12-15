@@ -131,7 +131,7 @@ guided_assignment:
     written in its row.
   - My reflection explains a decision that was mine, a tradeoff, where my ideas came from, a moment AI and I differed
     or I changed course, and what I would take on next.
-  - I checked that my instructor has access to any linked files, paraphrased other people’s words and removed private details.
+  - I checked access to any linked files, paraphrased other people’s words and removed private details, including my own name.
 allowed_extensions:
 - docx
 learning_goal: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
