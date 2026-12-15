@@ -48,4 +48,6 @@ This section runs **January 18 through March 26, 2027**. The course is self-pace
 
 **Joining late?** Start with the same steps. Don’t wait for a date on the chart. Ask your instructor for help adjusting the pace so you can try your change in a real situation before March 26.
 
-Next in Canvas, open [Set up your 502 Dojo](set-up-your-502-dojo.html) in Sprint 0.
+In Canvas, select **Next** to open **Set up your 502 Dojo**. If you don’t see **Next**, choose that page under **Modules → Sprint 0**.
+
+[Continue to Set up your 502 Dojo](set-up-your-502-dojo.html){.back-link}
