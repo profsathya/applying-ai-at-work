@@ -369,7 +369,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                            'the Word document and any other files named in the instructions above, then select '
                            'Submit Assignment. Saving or downloading here does not submit your work.')
         if config.get('independent_reflection'):
-            intro = ('This Canvas Walkthrough is for your own reflection. Write without AI. '
+            intro = ('Write this reflection yourself, without AI. '
                      'Your draft saves in this browser on this device when storage is available.')
             final_direction = ('Select Download as Word document and check your answers in the file. '
                                'In Canvas, select Start Assignment, choose File Upload and attach the Word document (.docx). '
@@ -462,7 +462,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                       '<button type="button" id="walk-clear-no">Keep draft</button></div>' if has_writable else '')
     return f'''<style>{(ASSETS / 'guided-walkthrough.css').read_text()}</style>{step_style}
 <div class="guided-workspace guided-walkthrough" id="guided-workspace">
-<aside class="walk-intro"><h2>How this Canvas Walkthrough works</h2><p>{html.escape(intro)}</p>
+<aside class="walk-intro"><h2>{'How to complete this reflection' if config.get('independent_reflection') else 'How this Canvas Walkthrough works'}</h2><p>{html.escape(intro)}</p>
 <p>{records}</p>
 {feedback_intro}
 <p id="walk-save-status" role="status" aria-live="polite">{html.escape(save_message)}</p></aside>
