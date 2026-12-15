@@ -81,16 +81,19 @@ guided_assignment:
   - I checked the problem outside the chat. I can tell what I observed from what I’m guessing.
   - My starting point describes the problem before I changed anything. I flagged any missing evidence.
   - I can trace each of my two to four needs to something I checked.
-  - I removed identifying details. I know what I still need to learn and how I’ll check it.
+  - I know what I still need to learn and how I’ll check it.
+  - I removed identifying details, including my own name.
 ---
 
 # Problem frame, tested
 
 Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Your last answer can be a short list.
 
-**Starting without 501 files?** Use your restart brief and this week’s observations. **Bringing 501 work?** Reuse the parts of your Integrated Problem Document that still fit. Follow up on one question from your Readiness Report. Say what changed or still holds. You don’t need to upload the earlier documents.
+**Starting without 501 files?** Use your restart brief and this week’s observations. **Bringing 501 work?** Reuse the parts of your Integrated Problem Document that still fit. Follow up on a gap from Part 4 of your Readiness Report using the direction you chose in Part 5. Say what changed or still holds. You don’t need to upload the earlier documents.
 
 The examples follow one fictional packer. Replace them with your own observations. If your first idea doesn’t hold up, test your backup. If a check isn’t safe or possible, say what got in the way and ask for help. Don’t make up a result.
+
+[Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502) if you need the upload steps.
 
 ## What did the problem cost someone?
 

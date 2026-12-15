@@ -368,7 +368,14 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                            'Select Download as Word document below. In Canvas, select Start Assignment, attach '
                            'the Word document and any other files named in the instructions above, then select '
                            'Submit Assignment. Saving or downloading here does not submit your work.')
-        if word_upload and frontmatter.get('allowed_extensions') == ['docx']:
+        if config.get('independent_reflection'):
+            intro = ('This Canvas Walkthrough is for your own reflection. Write without AI. '
+                     'Your draft saves in this browser on this device when storage is available.')
+            final_direction = ('Select Download as Word document and check your answers in the file. '
+                               'In Canvas, select Start Assignment, choose File Upload and attach the Word document (.docx). '
+                               'Select Submit Assignment and check for the submission confirmation. '
+                               'Downloading alone does not submit your work.')
+        elif word_upload and frontmatter.get('allowed_extensions') == ['docx']:
             intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
                      'Write your own answer first. ' + (config.get('feedback_availability') or
                      'Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.'))
@@ -410,6 +417,8 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
     records = ('Keep the downloaded Word document as your durable copy after submitting it.' if word_upload else
                'Keep your own copy in your workbook or another document you can return to. '
                'Use the copy or download controls below before leaving this page.')
+    if config.get('independent_reflection'):
+        records = 'Submit just the Word file. Keep a copy so you can look back at what you wrote.'
     if destination and not word_upload:
         records = (f'Keep your own copy in <a href="{html.escape(destination["url"], quote=True)}" '
                    f'target="_blank" rel="noopener">{html.escape(destination["label"])}</a>. '

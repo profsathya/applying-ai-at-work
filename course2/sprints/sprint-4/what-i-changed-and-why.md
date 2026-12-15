@@ -122,7 +122,7 @@ guided_assignment:
     or explained why there has been no new use.
   - In Here’s my first version or in this submission, I documented at least one real use, even one that went badly.
   - I copied my Sprint 2 assumption signal, baseline and prediction as written, or wrote "none recorded."
-  - I described what the person did with a labeled paraphrase and no names, and captioned one piece of evidence.
+  - I labeled my paraphrase, captioned one piece of evidence and left out names, including my own.
   - I judged the riskiest assumption separately from the outcome and stated the limits of the comparison.
   - I showed my version and decision, identified what remains untested, and kept the evidence or accessible link
     inside this DOCX.

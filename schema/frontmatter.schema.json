@@ -168,6 +168,10 @@
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*\\.docx$"
         },
+        "independent_reflection": {
+          "type": "boolean",
+          "description": "Word walkthrough written without AI. Use reflection-specific directions rather than asking for evidence or promising instructor feedback."
+        },
         "submission_format": {
           "type": "string",
           "enum": ["word", "pdf_from_document"]

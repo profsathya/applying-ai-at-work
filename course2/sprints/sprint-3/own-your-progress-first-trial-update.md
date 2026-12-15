@@ -119,6 +119,7 @@ guided_assignment:
   final_check:
   - I dated the update, distinguished a rehearsal or plan from real use, and named my next move.
   - I included a question for my instructor or said I can continue on my own.
+  - I left out names, including my own.
 allowed_extensions:
 - docx
 learning_goal: Distinguish what the current trial shows from what you still need to learn, and ask for useful help.

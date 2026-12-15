@@ -141,6 +141,7 @@ guided_assignment:
   - I described an observation, its limits and a next check.
   - I reported a real use, even one that went badly, or said that I have only a demo or rehearsal so far and named
     the next real occasion.
+  - I left out names, including my own.
 allowed_extensions:
 - docx
 ---

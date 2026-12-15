@@ -26,7 +26,7 @@ Bring one problem and one question into week 1. If you’re not sure where to st
 |---|---|
 | **Integrated Problem Document** | Section 4a: two to four requirements and what’s confirmed or inferred. Section 4b: one conflict. Section 4c: what existing approaches meet or miss. |
 | **Stakeholder Map** | Who feels the impact, who sets a limit and your “Next question to ask.” |
-| **Readiness Report** | Find your verdict, then use **Part 5: My direction** for your next check. For example, “Ready with conditions: check whether missed items are a pattern.” |
+| **Readiness Report** | Find your verdict. Pair one gap from **Part 4: What I still need to learn** with **Part 5: My direction**. What could you check this week? |
 | **Learning Plan** (if you have it) | Part D, Results for CIS 502. Record the results in your project log as you get them. |
 
 ## Restart brief template {#restart-brief-template}
