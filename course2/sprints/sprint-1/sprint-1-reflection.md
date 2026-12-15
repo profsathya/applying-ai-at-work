@@ -6,7 +6,7 @@ artifact_id: cis502-sprint-1-reflection
 sprint: 1
 week: 2
 module: Sprint 1 · Choose a direction
-position: 6
+position: 5
 publish: true
 delivery_mode: canvas_native
 submission_type: file_upload
@@ -21,7 +21,7 @@ learning_goal: Notice how you use AI and your own judgment, and decide what to c
 
 # Sprint 1 Reflection
 
-Think about the moment you chose one way to tackle your problem over another. What went into that choice that someone outside your workplace might have missed? Use that moment if it helps, or pick another from this sprint.
+Think about a time you almost changed your mind about the problem. What did you notice that someone outside your situation might have missed? Use that moment if it helps, or choose another from this sprint.
 
 ## Five questions about how you worked
 

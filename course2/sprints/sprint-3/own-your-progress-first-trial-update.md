@@ -126,7 +126,7 @@ learning_goal: Distinguish what the current trial shows from what you still need
 
 # Own your progress · First trial update
 
-Open your **Draft solution design** at Step 3, row “What the test supports and leaves open,” and the most recent entry in your project log. Find the assumption you decided to watch. Before your week-5 conversation or written review, use a few short answers to tell your instructor where you are. This check-in is required, not counted in your grade. It is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Open your **Draft solution design** at Step 3, row “What the test supports and leaves open,” and the most recent entry in your project log. Find the assumption you decided to watch. In week 5, use a few short answers to tell your instructor where you are. Flag any obstacle or safety concern. No separate meeting is required. This check-in is required, not counted in your grade. It is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
 
 ## Give your instructor a dated update
 

@@ -15,7 +15,7 @@ completion_requirement: must_view
 
 # Share a written or recorded story
 
-Choose the format that makes your work easiest to see. A short written account with a photo or a small table can do the same job as a recording.
+In week 9, draft your story privately. There’s nothing to submit separately this week. Keep the story for your week 10 Word file. A short written account with a photo or a small table can do the same job as a recording.
 
 ## If you write
 

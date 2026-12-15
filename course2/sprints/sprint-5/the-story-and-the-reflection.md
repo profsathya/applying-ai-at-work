@@ -143,7 +143,7 @@ Open your own outline, the version you tried, your project log and **Here’s wh
 
 ## Show the solution in context
 
-Start with your own outline. Introduce the problem and who experienced it. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use. If you include what someone said, paraphrase it and remove names. AI feedback is off for the story and the reflection because they report on other people; check them with the list under each box.
+Start with your own outline. Introduce the problem, who experienced it and your starting measure from week 2. Compare your week 4 prediction with what happened, or explain why you can’t. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use. If you include what someone said, paraphrase it and remove names. AI feedback is off for the story and the reflection because they report on other people; check them with the list under each box.
 
 Write the story here, or enter the full link to your short recorded story and a sentence telling the viewer what to watch. Store the recording on a drive you already use, give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. A filename alone will not give your reader access.
 
@@ -159,7 +159,7 @@ If you have two pieces, leave the third row empty.
 
 ## Reflect in your own words
 
-Read back your Sprint 1–4 reflections. Look for one place your thinking changed, or a decision you would make the same way again. Use your notes to write this part yourself; you don’t need to upload them again. Your story already says what happened. In a few short paragraphs, cover:
+Read your Sprint 1–4 reflections and find one decision you can trace to a dated note. Use that moment to explain your thinking. **Write this part yourself, without AI.** You don’t need to upload those notes again. In a few short paragraphs, cover:
 
 1. What changed, and what is still open.
 2. What your stakeholder said along the way, paraphrased. If you were the only user, what you noticed in your own use.
@@ -170,6 +170,6 @@ Read back your Sprint 1–4 reflections. Look for one place your thinking change
 
 In the volunteer project, one lead missed the card inside the binder. That observation explains why its maker moved the card to the cover; the count alone would leave the choice unexplained. Earlier, the Dojo suggested adding an instructions field, and the maker rejected it to keep the card quick to fill in at the end of a shift. Find the equivalent decision in your own work.
 
-AI feedback is off for the reflection. Check it with the list under the box, then decide whether and how to revise.
+Use the checklist under the box to review your reflection.
 
 After exporting, open the DOCX and check that the story, evidence index and reflection travel together. Insert any remaining images and save the file before uploading it. Keep this copy as your portfolio record.

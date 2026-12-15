@@ -6,12 +6,13 @@ artifact_id: cis502-draft-solution-design
 sprint: 2
 week: 4
 module: Sprint 2 · Plan and challenge the first version
-position: 5
+position: 6
 publish: true
 learner_labels: true
 delivery_mode: guided_assignment
 completion_requirement: must_submit
-points: 50
+points: 0
+omit_from_final_grade: true
 grading_type: pass_fail
 submission_type: file_upload
 guided_assignment:
@@ -27,7 +28,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502 Sprint 2, Draft solution design: the first version the learner will put into real use in Sprint 3,
+  - 'CIS 502 Sprint 2, week 4, Draft solution design (required progress, not graded): the first version the learner will put into real use in Sprint 3,
     one decision shaped by a Dojo and an instructor challenge, and the rough test behind it.'
   tasks:
   - id: version
@@ -201,7 +202,7 @@ allowed_extensions:
 
 # Draft solution design
 
-Open your **Own your progress · First draft of the plan**, the Dojo and instructor notes in your project log, and the result of your rough test. You are choosing what to put into real use in Sprint 3. Include a disappointing result if that is what you observed. This assignment is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Open your private plan, Dojo and instructor notes, and rough test result. Submit one Word file in week 4 before real use. This progress check is required but doesn’t count toward your grade. In week 6, use this plan to explain one design decision in **Here’s my first version**. You won’t need to upload the plan again.
 
 ## One version in use
 
@@ -209,7 +210,7 @@ Walk through one ordinary use of the version you can make in hours, one field at
 
 ## One design decision
 
-Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names. AI feedback is off for this step because it reports what other people said; use the checklist under the box. If your instructor challenge hasn't happened yet, request written comments in Canvas Inbox and note the date you asked.
+Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names. AI feedback is off for this step because it reports what other people said; use the checklist under the box. If you’re still waiting, date the request in your log and [ask for a backup reviewer](artifact:cis502-schedule-a-15-minute-check-in). Keep drafting. Add the actual question when you hear back.
 
 **Worked example.** The Dojo suggested adding an instructions field. The instructor asked where the incoming lead looks first. The designer kept the card to two fields because outgoing leads have little time, and tested whether anyone could find it. A question about visibility changed the test, even though the card stayed the same.
 
@@ -219,4 +220,4 @@ Pair each of your top three to five assumptions with a quick way to check it, an
 
 For example, a lead who finds a card **after a prompt** shows that its words may be clear, while discovery remains uncertain. On the next shift, record whether the lead finds it unprompted. Count follow-up questions separately. If a rough test has yet to happen, leave those rows open, run a small safe check, then return to finish this task.
 
-For the last row, open **Own your progress · First draft of the plan** at Step 2, **Choose two signals, predict the outcome and name your uncertainty**, row “Your prediction.” Keep both signals as they were or revise them after the test. Copy your prediction, or revise it and say why, before the first real use. Keep this file handy in Sprint 3. In Sprint 4 you'll copy this prediction beside what actually happened, so leave it as written once real use begins.
+For the last row, look back at your private draft. Use the baseline from **Problem frame, tested**. Record your prediction in the same unit and over a comparable period. If your rough check changed the prediction, say why. Date it before the first real use and keep this Word file unchanged. In weeks 6 and 8, compare what happened with this entry.

@@ -27,10 +27,14 @@ In the fictional volunteer example, a shift lead can fill in **next owner** and 
 
 ## Walk through the handoff
 
-Follow each step once from each person’s position. What can the person see? What do they need to remember? Who has extra work? If it’s your own routine, walk through what will happen on a busy day. Fix a point of friction before you try it. In the example, a practice handoff uses a sample card whose next action says only “call back.” The incoming lead asks whom to call. Rewriting the entry to name the person, “call the donor about Friday pickup,” gives them something to act on.
+Follow each step once from each person’s position. What can the person see? What do they need to remember? Who has extra work? If it’s your own routine, walk through what will happen on a busy day. Fix a point of friction before you try it. In the example, a practice handoff uses a sample card whose next action says only “call back.” The incoming lead asks whom to call. Changing it to “call the donor about Friday pickup” gives them something to act on.
 
-Use the Dojo as an editor. Give it one bounded task, using invented details. You might ask, “Here are two fictional cards. One has an action but no owner. Identify the missing field and show your reason.” Check its output against the cards yourself. A screenshot cropped to mock data, a voice description or pasted text will do. In your project log, save a short, redacted exchange with the date, what AI offered and what you accepted or changed. A practice handoff lets you check the wording. Only a real shift will tell you whether anyone finds the card.
+## Check what AI helped you make
+
+Break the work into one step you can try at a time. Give your Dojo a small job with invented details, by text or voice. For example, “Check these two sample cards for a missing owner. Point to what you used to decide.” Try one complete card and one with only an action. Did it catch the gap without inventing an owner?
+
+Before anyone relies on the result, check it yourself against a real case you’re allowed to use. Keep that case out of the chat. Save the useful prompt, date and what you kept or fixed in your log. A good sample still can’t tell you whether anyone finds the card on shift.
 
 ## Make the week 5 update
 
-Open [Own your progress · First trial update Canvas Walkthrough](artifact:cis502-own-your-progress-first-trial-update). Submit a short update, then [request a 15-minute trial check-in](artifact:cis502-schedule-a-15-minute-check-in) with your instructor through Canvas Inbox. If a live meeting cannot happen, ask for written feedback on the same question. If your instructor is unavailable, ask to be connected with another member of the teaching team. Start your real trial when you and the people involved are ready. You can use the feedback on your next round.
+Submit [Own your progress · First trial update](artifact:cis502-own-your-progress-first-trial-update) in week 5. You don’t need another appointment. If you’re stuck, missing permission or still waiting for a plan review, [ask for help](artifact:cis502-schedule-a-15-minute-check-in) in Canvas Inbox. Rehearse privately while you wait. Start real use only when the review is done and everyone involved is ready.

@@ -19,8 +19,8 @@ Imagine handing a colleague two or three things that show what you tried. Choose
 
 | Where to look | What it can show |
 |---|---|
-| Your 501 **Integrated Problem Document** or [Sprint 0 restart brief](artifact:cis502-prepare-for-your-kickoff), plus Sprint 1 **Options and direction** | The original gap, the people affected and why you chose this direction. Use these to set the scene. |
-| **Draft solution design** and **Here’s my first version** | What you intended, what you actually made, and how someone could use it. A photo, excerpt or short demonstration can show the working version. |
+| **Problem frame, tested** (week 2) and **Options and direction** (week 3) | Who felt the gap, what you observed before the change and why you chose that approach. Trace the needs to your 501 work or [restart brief](artifact:cis502-prepare-for-your-kickoff). |
+| **Draft solution design** and **Here’s my first version** | Your week 4 prediction and what happened in real use. Keep the same unit as your starting measure. A photo, excerpt or short demonstration can show the version, not prove that someone used it. |
 | Your check-in updates and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx) | A dated trial, a stakeholder reaction or your own observation as the only user, and the evidence behind your revision. A small tally can show a change as well as its limits. |
 | The AI excerpts and decisions in your project log | A moment when you redirected AI or chose a different path. Save that moment for your reflection. |
 
@@ -37,6 +37,10 @@ Imagine handing a colleague two or three things that show what you tried. Choose
 
 ## Write the outline yourself
 
-Before you open your Dojo, jot down **the problem**, **what you made or changed**, **where the evidence shows real use**, and **what the evidence supports**. Write the story from that outline or use it as speaking notes. The Dojo may ask what is unclear in the story. Check every factual claim against your notes and decide what to keep. Remove identifying details from anything you share; a blank layout and a dated count can stand in for a private photo or form. Keep the captions and any instructor-accessible links beside your outline. You will enter them in the final walkthrough’s evidence table and submit them in the same DOCX as the story.
+In week 9, outline **the problem**, **what you tried**, **what the person did or said** and **the result you can support**. If you were the only user, draw on your own observation. Use the outline to write or record the story yourself.
+
+If you want a second look, give your Dojo only anonymous claims and captions. Ask, “Which claim goes beyond the evidence? Don’t rewrite it.” Check the reply against your log. For the packer, “I moved the boxes” is supported. “Moving them prevented mistakes” isn’t.
+
+Keep your captions and restricted links with the outline for the final walkthrough. A blank layout and a dated count can replace a private photo.
 
 If you would like an [optional week-9 review](artifact:cis502-schedule-a-15-minute-check-in) before you submit, send your outline and one evidence caption to your instructor through Canvas Inbox. Ask to talk it through or request written comments so you have time to revise.

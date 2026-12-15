@@ -14,11 +14,11 @@ completion_requirement: must_view
 
 # Prepare for your kickoff
 
-Bring one problem and one question to the same week-1 kickoff. Choose the starting point that fits the work you have.
+Bring one problem and one question into week 1. If you’re not sure where to start, ask for a kickoff.
 
-**Have CIS 501 work?** Use your latest files below. Missing a file or changed problems? Fill in just the parts you need using the seven prompts. Then [arrange your kickoff](#arrange-the-kickoff).
+**Have CIS 501 work?** Use your latest files below. Missing a file or changed problems? Fill in just the parts you need using the seven prompts. Then [plan your first check](#arrange-the-kickoff).
 
-**No CIS 501 files?** [Open the restart brief template](#restart-brief-template). Make one set of private notes to bring to the same kickoff. There’s nothing to upload.
+**No CIS 501 files?** [Open the restart brief template](#restart-brief-template). Keep your notes private. There’s nothing to upload.
 
 ## What to bring from 501
 
@@ -26,28 +26,37 @@ Bring one problem and one question to the same week-1 kickoff. Choose the starti
 |---|---|
 | **Integrated Problem Document** | Section 4a: two to four requirements and what’s confirmed or inferred. Section 4b: one conflict. Section 4c: what existing approaches meet or miss. |
 | **Stakeholder Map** | Who feels the impact, who sets a limit and your “Next question to ask.” |
-| **Readiness Report** | Your readiness verdict says whether the problem is ready to carry forward, ready with conditions or not ready yet. Example: “Ready with conditions: check whether missed items are a pattern.” Use **Part 5: My direction** to find your next check. |
+| **Readiness Report** | Find your verdict, then use **Part 5: My direction** for your next check. For example, “Ready with conditions: check whether missed items are a pattern.” |
 | **Learning Plan** (if you have it) | Part D, Results for CIS 502. Record the results in your project log as you get them. |
 
 ## Restart brief template {#restart-brief-template}
 
-Copy items 1–7 into a document or note you control. Replace each **[Write here]** with your own notes and save a copy before you leave. Use roles instead of names. Keep the brief private and mark gaps as unknown.
+Copy items 1–7 into a private note. Replace **[Write here]** with your answers. Use roles, not names. Mark gaps as unknown. If you already have a problem you can observe, [start with item 1](#problem-now).
 
-### 1. The problem now
+### Still choosing a problem?
 
-What happened last time, to whom and at what cost? Pick a routine you can observe and safely try changing by week 8.
+Before you ask AI, jot down two or three snags from work, home or your community. Who pays the cost? What would be better? What are you assuming? Here’s a fictional example:
+
+- **Packing orders.** I follow the slip but sometimes reopen a bag. The customer waits. I want every item packed the first time. I’m guessing this happens often.
+- **Changing shifts.** I text the next shift about returns. They still call me after I leave. I want them to know what to do. I’m guessing they saw my text.
+
+Give your Dojo an anonymous version. Ask, “What am I taking for granted? Whose problem am I missing?” Choose one, say why and keep a backup. The worker picked packing because they could check five orders on the next shift. Returns could wait.
+
+### 1. The problem now {#problem-now}
+
+Describe what went wrong last time, not the tool you want. Who paid the cost? What would be different? Choose a routine you can safely try changing by week 8. Keep one backup.
 
 > **Your notes:** [Write here]
 
 ### 2. People and evidence
 
-Who was affected and who sets a limit? What did you observe? Where did you learn it? What’s a guess?
+Who needs what? Who sets a limit or gives permission? Separate what you saw or heard from what you’re guessing. If you spoke to someone, paraphrase by role.
 
 > **Your notes:** [Write here]
 
 ### 3. Two to four requirements
 
-What must any solution do? For each need, note a source, mark it confirmed or inferred and say how you’d check it. Leave the tool choice open.
+What must any solution do? For each need, name the source and how you’d check it. Mark what you’ve verified **confirmed** and what you’re guessing **inferred**. Leave the tool choice open.
 
 > **Your notes:** [Write here]
 
@@ -65,11 +74,11 @@ What do people do now? For each requirement, what does that approach meet or mis
 
 ### 6. Your readiness verdict and next check
 
-Are you ready to compare options, **ready after one check** or not ready yet? Say why. Name one check and the result that could change your mind.
+Ready now, **ready after one check** or not ready yet? Why? What guess could undo your plan? Name one thing you need to learn, how you’ll check it and what result would change your mind.
 
 > **Your notes:** [Write here]
 
-If you’re **ready after one check**, enter Sprint 1 with that check planned and try it there. You don’t need a completed 501 artifact. If you’re **not ready yet** or you can’t do the check safely, note what’s blocking you and ask your instructor at kickoff or [request written feedback](artifact:cis502-schedule-a-15-minute-check-in). Don’t invent a result.
+**Ready after one check?** Plan it here and try it in Sprint 1. **Not ready or can’t check safely?** Bring the obstacle to kickoff or [request written feedback](artifact:cis502-schedule-a-15-minute-check-in). Don’t invent a result.
 
 ### 7. Your kickoff question
 
@@ -79,16 +88,16 @@ What’s ready, what have you tried and where are you stuck? Write one question 
 
 ### Worked restart brief · Preparing pickup orders (fictional)
 
-1. **Problem.** I reopened a sealed bag for a missing item. The customer waited.
-2. **Evidence.** I pack the orders. The shift lead assigns one person. The slip listed the item. I suspect I skip lines between shelves.
+1. **Problem.** I reopened a sealed bag for a missing item. The customer waited. I want each bag complete the first time.
+2. **Evidence.** The customer needs the whole order. The shift lead allows one packer. I saw the missing item on the slip. I suspect I skip lines between shelves.
 3. **Needs.** The order confirms every item belongs in the bag. I’ll check the bag against the slip. The schedule confirms I work alone. Can I finish without help? A short wait might matter, too. That’s a guess I could check by asking.
 4. **Conflict.** A final check at pickup could catch a miss but make everyone wait.
 5. **Current approach.** I can use the printed order alone. It didn’t prevent the miss. I haven’t timed pickup yet.
-6. **Next check.** Ready after one check. I’ll watch and measure: count how many of my next five bags I reopen for a missing item. If none, I’ll check whether that day was unusual.
+6. **Next check.** Ready after one check. Is this a pattern? I’ll watch and measure: how many of my next five bags do I reopen for a missing item? If none, I’ll check another shift before choosing this problem.
 7. **Kickoff.** I have one example and the slip. If I reopen an order twice, should I count it twice?
 
-## Arrange the kickoff
+## Plan your first check {#arrange-the-kickoff}
 
-[Schedule a 15-minute check-in](artifact:cis502-schedule-a-15-minute-check-in) for week 1 or ask for written feedback in Canvas Inbox. Bring your Dojo note, your 501 work or restart brief and one question. Keep the files private. Check that your Dojo follows your preferences.
+In week 1, [check your starting point](artifact:cis502-return-to-your-problem). Try the check in item 6 or your Readiness Report for **Where I’m starting**. If you need help, [ask for a kickoff](artifact:cis502-schedule-a-15-minute-check-in) or written advice. Keep your private notes and 501 files.
 
-In Sprint 1, [check your starting point](artifact:cis502-return-to-your-problem). Try the check in item 6 and record what you found or what got in the way for **Where I’m starting**. Use items 2–5 for **Options and direction**. Keep the same notes for your final story. Don’t upload the brief or start a second project.
+In week 2, use what you found to update the needs in item 3 or Section 4a. Bring **Problem frame, tested** and one question to your first required review.

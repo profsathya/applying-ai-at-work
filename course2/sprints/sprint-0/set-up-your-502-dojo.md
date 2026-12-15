@@ -49,6 +49,14 @@ Keep names, employer documents and other people’s messages out of the chat. Do
 
 Send your starter or ask, “What would you need to know before we choose a solution?” Check whether the Dojo asks you a focused question. If it jumps to an answer, point it back to your note. Save the note for Sprint 1. Nothing here is submitted. If the replies still aren’t useful, try [Personalize your AI coach](artifact:cis502-personalize-your-ai-coach) before you move on.
 
-In Sprint 1 you will start a dated **project log**. When an AI exchange shapes a decision, add a short, safe excerpt to it, what you used it for, and what you changed or decided yourself. A line or two is enough to find the decision again. Bring a redacted example to a check-in when useful. Keep full conversations private.
+## Start one project log
+
+Keep a private note outside the chat. Write your first line about the test you just ran. Use the same five prompts through week 10:
+
+> **Date · What I tried · What happened · What I decided and why · What’s next**
+>
+> Monday · I asked for one question at a time. The Dojo asked what I saw at the last handoff. I’ll keep that instruction because it made me check a guess. Next shift, I’ll watch where the lead looks first.
+
+When AI shapes a decision, save a short, anonymous excerpt with that entry. Keep full chats private.
 
 Next, [prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) with your 501 work or a restart brief.

@@ -18,7 +18,7 @@ Pick one problem you can observe and try a small change in a real situation. By 
 
 **Have CIS 501 work?** Bring your latest files. Fill in only what’s missing if your problem has changed.
 
-**No CIS 501 files?** Start at [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) and open the **Restart brief template**. Keep one set of private notes. Either way, bring one problem to the same kickoff and use that work in Sprint 1.
+**No CIS 501 files?** Start at [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff) and open the **Restart brief template**. Keep one set of private notes. Both routes start with the same question in Sprint 1: is this problem worth solving?
 
 ```video
 {"src":"assets/welcome.mp4","title":"Welcome to CIS 502: From a problem to a trial (44 seconds)","captions":"assets/welcome.vtt"}
@@ -48,14 +48,16 @@ Start with something small enough to try on a normal day: a checklist, a message
 
 | When | What you'll do |
 |---|---|
-| Weeks 1–2 | Check your starting point and choose an option. Ask your instructor for a week-1 kickoff. |
-| Weeks 3–4 | Ask your Dojo to challenge the plan, then get a human review in late week 3 or early week 4. |
-| Weeks 5–8 | Try a small version in real use around week 5, and change it based on what you learn. Check in with your instructor in weeks 5 and 7. |
-| Weeks 9–10 | Show what you did and write your own reflection. The week-9 review is optional. |
+| Weeks 1–2 | Check the problem in week 1. In week 2, submit **Problem frame, tested** and review it with a person. |
+| Week 3 | Compare options and submit **Options and direction**. |
+| Week 4 | Draft a plan privately. Ask the Dojo first, then a person. Try a small check and submit **Draft solution design**. |
+| Weeks 5–6 | Post your first trial update. In **Here’s my first version**, compare your plan with what you tried. |
+| Weeks 7–8 | Post your revision update. Use evidence from at least one real use in **Here’s what I changed and why**. |
+| Weeks 9–10 | Draft your story, then submit **The story and the reflection** in one file. |
 
-Request check-ins through **Canvas Inbox**. If you can't meet live, ask for written feedback.
+[Arrange the two required reviews](artifact:cis502-schedule-a-15-minute-check-in) for weeks 2 and 4. Meet for 15 minutes or ask for written feedback. A week 1 kickoff, extra help during the trial and a week 9 story review are optional.
 
-Both routes lead to the same five graded assignments, one per sprint. To pass, meet the requirements for all five. Your instructor will tell you what to revise. The **Own your progress** check-ins and Sprint 1–4 reflections are required but don’t count toward your grade. Work is marked **Complete/Incomplete**.
+Your five graded files are due in weeks **2, 3, 6, 8 and 10**. To pass, earn **Complete** on all five. The progress files in weeks 1, 4, 5 and 7 and the Sprint 1–4 reflections are required but don’t count toward your grade.
 
 ## How to turn in a Canvas Walkthrough
 
@@ -74,4 +76,4 @@ Watch a fictional example in Canvas Student View. You don’t need to upload any
 
 **No Next button?** Open **Modules** and choose the next item in your sprint.
 
-For now, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo) and arrange your kickoff. Your instructor’s attendance instructions are separate.
+For now, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo) and choose a problem to check. Your instructor’s attendance instructions are separate.

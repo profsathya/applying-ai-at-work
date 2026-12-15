@@ -12,8 +12,6 @@ publish: true
 
 # Sprint 2 · Plan and challenge the first version
 
-Bring **Options and direction** from Sprint 1, the requirement your direction needs to meet and your project log. By the end of week 4, someone should be able to read your design, tell who will do what, and see how you will find out whether it works.
+Open **Problem frame, tested** and your review notes. In week 3, compare two or three ways to meet the needs you checked. Choose one in **Options and direction**.
 
-In week 3, sketch how the smallest usable version could work. Submit **Own your progress · First draft of the plan** before you ask anyone to challenge it. Ask your Dojo for a weak spot, then request a challenge from your instructor through Canvas Inbox. Aim for late week 3 or early week 4 so you have time to respond.
-
-In week 4, test a risky part cheaply and submit **Draft solution design** with what changed. Keep the trial small enough that you can change direction. You will put the first version into real use around week 5 and compare it with this plan.
+In week 4, sketch a plan in your log. Ask your Dojo what could go wrong, then get a human challenge live or in writing. Try a small, safe check. Submit **Draft solution design** with both signals and your prediction before real use. That progress file is required but doesn’t count toward your grade. You’ll compare it with what you tried in week 6.

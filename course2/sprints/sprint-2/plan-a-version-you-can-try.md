@@ -4,9 +4,9 @@ title: Plan a version you can try
 slug: plan-a-version-you-can-try
 artifact_id: cis502-plan-a-version-you-can-try
 sprint: 2
-week: 3
+week: 4
 module: Sprint 2 · Plan and challenge the first version
-position: 2
+position: 4
 publish: true
 learner_labels: true
 page_presentation: reading
@@ -15,17 +15,19 @@ completion_requirement: must_view
 
 # Plan a version you can try
 
-Open **Options and direction** at Step 2, row “Your choice,” and find the requirement that mattered most. Picture the first time someone will use your idea. What happens first? Who takes over? What would make it worth their time?
+Open **Options and direction** at Step 2, row “Your choice.” What would you expect to see if your idea met that need? Make a rough plan now so you can spot what surprises you in the first trial. In week 6 you’ll compare the version you tried with this plan.
 
 ## Follow one use from start to finish
 
 The fictional shop worker copies one pickup order onto a slip grouped by shelf. At each shelf, the worker puts the item in the bag and marks its line in a check area at the bottom of the slip. Then the worker seals the bag. Nobody else has to double-check it at the counter, but the worker now spends time copying the order before packing.
 
-Sketch your steps the same way. For each key step, name the person, the action and the stakeholder need it serves. Include a likely limit such as time, permission or access. Choose what you can make in a few hours, when you can start and whether the benefit justifies the burden for those involved.
+Sketch who does what, whose need it serves and who takes on extra work. Is the benefit worth that person’s time? If you need more than a few hours to build it, cut the first version down.
+
+**What counts as done for now?** Name the first day and the smallest thing someone could use. “By Thursday I can pack one order with a handwritten slip” is enough. Reprinting every order form can wait.
 
 ## Find the assumption that could undo it
 
-An **assumption** is something your design needs to be true that you haven't checked. For the shelf slip to work, the worker has to use the lines *as items go in*. If the worker checks them all from memory afterward, the bag could still be missing something.
+Earlier you checked whether the **problem** kept happening. Now test an **assumption about your solution**: what needs to be true for it to work? For the shelf slip, the worker has to mark lines *as items go in*. Checking from memory afterward could still leave a bag short.
 
 List three to five things your idea depends on. Pair each with a quick check. Here are three for the slip:
 
@@ -45,8 +47,10 @@ One signal tells you **what happened to the problem**. Another tells you **wheth
 
 > The outcome row starts with the observed count: **2 of the last 5 pickups reopened** to add a missing item. The prediction row says **0 of the next 5 pickups reopened**. Both count reopened bags out of five. Only the first has happened. Even if all five stay closed, check the line marks separately before saying why.
 
-Write your own prediction before any trial. Keep its original wording once real use begins, even if the result surprises you.
+Write your prediction before any trial. Keep it as written once real use begins. In your project log, give each occasion its own dated row with both signals and anything unusual.
 
-In your project log, give each date or occasion its own row. Add columns for the outcome count or observation, the assumption check and anything unusual. Use comparable occasions where you can.
+## Save a private draft
 
-Open [Own your progress · First draft of the plan Canvas Walkthrough](artifact:cis502-first-draft-of-the-plan) with your Sprint 1 decision beside you. The check-in is required, not counted in your grade. Bring the exported draft to your instructor challenge.
+In your log, date a short note: who does what, the need and cost, when you’ll try it, the two signals, your starting point and prediction, and the uncertainty you most want someone to question. Keep that draft. Don’t turn it in separately.
+
+Now [challenge the plan](artifact:cis502-challenge-the-plan). Use the Dojo first, then share your outline with a person. Save the result of your small check for **Draft solution design**.

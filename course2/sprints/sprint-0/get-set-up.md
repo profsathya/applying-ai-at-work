@@ -11,4 +11,4 @@ publish: true
 
 # Sprint 0 · Get set up
 
-Set up your Dojo, get your 501 work or restart brief ready and arrange your kickoff. Keep these notes private. Follow your instructor’s attendance directions separately.
+Set up your private Dojo, bring your 501 work or start a restart brief, and keep a project log. Nothing to submit here. Follow your instructor’s attendance directions separately.

@@ -17,12 +17,17 @@ submission_type: none
 
 Open **Inbox** in Canvas and compose a message. Choose **CIS 502**, then select your instructor under **Teachers**. Say which check-in you’re arranging, what you’d like help with and two times you could meet. Include your time zone. Look for your instructor’s reply in Inbox.
 
-## What to bring
+## Two required reviews
 
-- **Week 1, kickoff:** Bring your 501 work or [restart brief](artifact:cis502-prepare-for-your-kickoff) and one question about where to start.
-- **Late week 3 or early week 4, plan challenge:** Ask your Dojo first. Attach your exported first draft and name the assumption you’d like your instructor to challenge.
-- **Week 5, first trial:** Share your first trial update and one question about trying the version in real work.
-- **Week 7, revision:** Bring your revision update and one observation that might change your next move.
-- **Week 9, optional story review:** If you want feedback, share an outline and one evidence caption.
+A 15-minute conversation or written feedback in **Canvas Inbox** works for either review. Use roles instead of names. Share only the part you want help with.
 
-**Can’t meet live?** Ask the same question in Inbox and request written feedback instead. If your instructor is unavailable, ask the teaching team for another reviewer. There’s nothing to upload on this page.
+- **Week 2 · Check the problem.** Bring **Problem frame, tested**. Ask which need you may have missed or what might change your decision. Keep the reviewer’s question and your response in your project log for week 3.
+- **Week 4 · Challenge the plan.** After you choose an option in week 3, sketch one use and ask your Dojo what could go wrong. Send the rough plan and one uncertainty. Use the reviewer’s question to choose a small check before you submit **Draft solution design**.
+
+**Still waiting?** Note when you asked and request another reviewer from the teaching team. Keep drafting. Say what’s pending rather than inventing a response. A Dojo answer doesn’t replace a person’s review. Add the feedback to your log when it arrives.
+
+## When else to ask for help
+
+A week 1 kickoff is optional. The **First trial update** in week 5 and **Revision update** in week 7 are required Word files, not extra appointments. If you’re stuck or can’t try your idea safely, ask for help right away. In week 9, you can request a story review with an outline and one evidence caption.
+
+There’s nothing to upload on this page.

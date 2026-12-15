@@ -1,0 +1,127 @@
+---
+type: assignment
+title: Problem frame, tested Canvas Walkthrough
+slug: problem-frame-tested
+artifact_id: cis502-problem-frame-tested
+sprint: 1
+week: 2
+module: Sprint 1 · Choose a direction
+position: 4
+publish: true
+learner_labels: true
+points: 50
+grading_type: pass_fail
+submission_type: file_upload
+completion_requirement: must_submit
+allowed_extensions:
+- docx
+delivery_mode: guided_assignment
+learning_goal: Use a real check to decide whether a problem is worth pursuing and what a solution must do.
+guided_assignment:
+  version: '1.0'
+  standalone: true
+  presentation: walkthrough
+  criteria_open: false
+  purpose: Use a real check to decide whether a problem is worth pursuing and what a solution must do.
+  feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+    and your instructor, not the AI feedback service.
+  export_filename: cis502-s1-problem-frame-tested.docx
+  document_prefix:
+  - CIS 502, Sprint 1 · Problem frame, tested. Use your checked needs, baseline and next question in Options and direction.
+  tasks:
+  - id: cost
+    kind: response
+    prompt: What did the problem cost someone?
+    instruction_section: What did the problem cost someone?
+    criteria:
+    - A specific occasion, the affected person or role and a concrete cost.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+    reports_on_people: true
+  - id: gap
+    kind: response
+    prompt: What already helps, and where does it fall short?
+    instruction_section: What already helps, and where does it fall short?
+    criteria:
+    - A real source or routine, what it already does and one remaining gap.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+    reports_on_people: true
+  - id: assumption
+    kind: response
+    prompt: What could make you change your mind?
+    instruction_section: What could make you change your mind?
+    criteria:
+    - A challengeable assumption about the problem, a dated check outside the chat and what it showed.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+    reports_on_people: true
+  - id: baseline
+    kind: response
+    prompt: Where are you starting?
+    instruction_section: Where are you starting?
+    criteria:
+    - A before-change count with a unit and period, or a dated observation you can repeat.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+  - id: requirements
+    kind: response
+    prompt: What will you work on, and what must any solution do?
+    instruction_section: What will you work on, and what must any solution do?
+    criteria:
+    - An evidence-based choice and two to four testable needs with a source for each.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+  final_check:
+  - I checked the problem outside the chat. I can tell what I observed from what I’m guessing.
+  - My starting point describes the problem before I changed anything. I flagged any missing evidence.
+  - I can trace each of my two to four needs to something I checked.
+  - I removed identifying details. I know what I still need to learn and how I’ll check it.
+---
+
+# Problem frame, tested
+
+Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Your last answer can be a short list.
+
+**Starting without 501 files?** Use your restart brief and this week’s observations. **Bringing 501 work?** Reuse the parts of your Integrated Problem Document that still fit. Follow up on one question from your Readiness Report. Say what changed or still holds. You don’t need to upload the earlier documents.
+
+The examples follow one fictional packer. Replace them with your own observations. If your first idea doesn’t hold up, test your backup. If a check isn’t safe or possible, say what got in the way and ask for help. Don’t make up a result.
+
+## What did the problem cost someone?
+
+What did you see last time? Who lost time, effort or money, or faced a risk? Separate what you know from what you think. If someone told you, paraphrase by role. If it’s your own problem, describe your experience.
+
+> **Example.** A customer waited while I reopened a sealed pickup bag to add a missing item. Customer, paraphrased: the extra wait mattered because they had to leave.
+
+## What already helps, and where does it fall short?
+
+Check a workaround outside the chat. Which needs does it meet or miss? Who sets a limit or gives permission? Say what you checked and what’s still unknown.
+
+> **Example.** One packer can use the printed order. It lists every item but doesn’t show what’s in the bag. The shift lead sets staffing.
+
+## What could make you change your mind?
+
+Which guess would change your choice of problem if it were wrong? What did you check, when and what did you find? One observation can answer this question and give you a starting count.
+
+> **Example.** If this was a one-time mistake, I’d look at a different problem. On Tuesday of week 1 I watched the next five ordinary pickups. It happened again.
+
+## Where are you starting?
+
+Record a count with its unit and time period or a dated observation you can repeat. No baseline yet? Say what’s missing, how and when you’ll check it, and ask for help before trying a change.
+
+> **Example.** On Tuesday, before changing anything, I reopened 2 of 5 bags to add a missing item. I counted each order once, even if I reopened it twice.
+
+## What will you work on, and what must any solution do?
+
+Keep, revise or switch? Say why. List two to four needs, the evidence for each and how you’d check it. Where do they compete? Name one thing you still need to learn and your next step.
+
+> **Example.** Keep it. Two pickups ran late. (1) Pack every item on the order. Count reopened bags. (2) Work alone, as scheduled. Note any help. Extra checks might keep customers waiting. I’ll time the next five pickups to learn how much room I have.
+
+Submit one Word file for this grade. For **Complete**, show the cost and the gap, a real check, a starting point and two to four needs backed by evidence. A check that changed your mind counts.
+
+[Arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in) live or in writing. Ask, “What would make you reconsider this problem?” Record the reply and your decision in your log. While waiting, sketch ideas privately and ask for a backup if needed. Update **restart brief item 3** or **501 Section 4a** for week 3.

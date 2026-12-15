@@ -3,10 +3,10 @@ type: assignment
 title: Options and direction Canvas Walkthrough
 slug: options-and-direction
 artifact_id: cis502-options-and-direction
-sprint: 1
-week: 2
-module: Sprint 1 · Choose a direction
-position: 5
+sprint: 2
+week: 3
+module: Sprint 2 · Plan and challenge the first version
+position: 3
 publish: true
 delivery_mode: guided_assignment
 submission_type: file_upload
@@ -25,7 +25,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 1 graded assignment: Options and direction. Two or three options compared against the requirements from Section 4a or restart brief item 3, the direction chosen, and the baseline Sprint 2 builds on.'
+  - 'CIS 502, Sprint 2, week 3: Options and direction. Use the needs and starting measure from Problem frame, tested. Keep this file for your week 4 plan.'
   tasks:
   - id: options
     kind: table
@@ -189,18 +189,24 @@ learning_goal: Choose a direction you can try and explain why it fits your evide
 
 # Options and direction
 
-Bring your **Where I’m starting** check-in and either **items 2–5 of your restart brief** or your **Stakeholder Map** and **Integrated Problem Document** (sections 4a–4c). By the end of week 2, choose one option that addresses a gap in the current approach. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
+Open **Problem frame, tested**. Use the needs you checked, including any you changed after review. If a reply is pending, say so and [ask for a backup](artifact:cis502-schedule-a-15-minute-check-in). By the end of week 3, choose one way to close the gap. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
 
 ## Compare two or three options
 
-Answer each row for each option, starting with a short name for it. Include one source or observation you checked in your setting, your field or another field. Label anything suggested by AI that you have not checked. If a row repeats what someone told you, write a labeled paraphrase and leave out names before you request feedback. Two options are enough. Leave the third column empty unless you have a third direction to compare.
+Give each option a short name. Two are enough. Leave the third column blank unless you have a third option.
+
+For each, name a source or observation you checked in your setting, your field or another field. Label unchecked AI suggestions. If you describe what someone said, label it as a paraphrase and leave out names before requesting feedback.
 
 Each option should be a different response to the same gap. In the fictional handoff, an incoming lead needs to see who owns the next action, while the outgoing lead has little time to write. A paper order slip described by a café worker suggested a two-field binder card. A neighboring volunteer group suggested a second option: a standing two-minute spoken handoff at shift change. A chat message with the card's two fields would not be a third option. It is the card in another tool.
 
-In **Requirement fit**, name one need each option meets and one it strains. If you used the restart brief, **item 3 of your brief takes the place of Section 4a**.
+In **Requirement fit**, name one need each option meets and one it strains. Who benefits and who takes on extra work? Use the needs you updated in **restart brief item 3** or **501 Section 4a**.
 
 ## Choose a direction
 
-Which requirement mattered most? Explain why one option is worth trying and what you give up by choosing it. Name the time, tools and people available. Bring forward your baseline from the row “What you'll count or watch next” in your check-in, or from your project log: a starting count with its unit, or a dated observation. If you have neither, say when and how you will capture one. Sprint 2 builds on it.
+Which requirement tipped the decision? Explain what you give up by choosing this option. Check what you can actually use this week: time, materials, permission and help. If you need someone’s agreement, separate “they said yes” from “I still need to ask.”
 
-The volunteer chose the card because the binder and two willing leads were already there, and it kept writing to two fields. Choosing it gives up the chance to ask the outgoing lead a question on the spot. Three follow-up messages per shift gives the pair a starting measure. Whether the next lead will actually read the card is the question they take into Sprint 2. Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for your Sprint 2 design.
+Copy your week 2 baseline with its unit and time period, or your dated observation. If you switched problems, explain why and use the new starting point. Still missing evidence? Say when and how you’ll get it. Don’t invent a count.
+
+The volunteer chose the card because the binder and two willing leads were already there, and it kept writing to two fields. Choosing it gives up the chance to ask the outgoing lead a question on the spot. Three follow-up messages per shift gives the pair a starting measure. Whether the next lead will actually read the card is the question they take into week 4.
+
+Submit the exported Word file in **Options and direction** in Sprint 2. The filename still starts with `cis502-s1`. Keep a copy for your plan.
