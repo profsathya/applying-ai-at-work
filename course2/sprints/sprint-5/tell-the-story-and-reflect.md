@@ -12,8 +12,8 @@ publish: true
 
 # Sprint 5 · Tell the story and reflect
 
-Open the version you tried, your project log and **Here’s what I changed and why** from Sprint 4. Your reader needs to see what you made or changed and understand what actually happened when someone used it. A routine that broke down can tell a useful story when you have evidence of where it broke and a reason for the next change.
+Could someone follow what you tried and see where it worked or broke down? Pull up the version you used, your project log and **Here’s what I changed and why** from Sprint 4.
 
-In week 9, choose two or three pieces of evidence, draft your own outline and decide whether to tell the story in writing or in a short video. If an outside ear would help, request a week-9 conversation or written comments from your instructor through Canvas Inbox. Make any changes before the course closes.
+In week 9, pick two or three pieces of evidence and make your own outline. You can write the story or record a short video. Want a second opinion? Ask your instructor in Canvas Inbox for a conversation or written comments this week. Leave time to revise before the course closes.
 
-In week 10, submit **The story and the reflection** once. Part 1 is your evidence-backed story. Part 2 is your own account of what happened and the judgments that were yours to make.
+In week 10, turn in **The story and the reflection** as one file. In Part 1, show what happened when someone tried your solution. In Part 2, explain a decision you made and why.

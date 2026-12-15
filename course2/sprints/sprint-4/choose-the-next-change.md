@@ -16,24 +16,24 @@ learner_labels: true
 
 # Choose the smallest useful change
 
-Begin where your solution is now. Weeks 5–8 are one stretch of building, using, listening and revising. You can return to any part of that work.
+Look at your latest log entry. What would you try next?
 
-**If you have not used it yet,** choose one ordinary occasion you have permission to use. Make the smallest version that can do the job, try it, and record what happened. For a routine, the whole version could be an agreement to name the next owner aloud during one real handoff. Ask what the other person heard and what they did next. A rehearsal helps you prepare; it leaves the effect during real work unknown.
+**Haven’t tried it yet?** Find one real task you have permission to try. A small change is enough. At the next handoff, for example, agree to say out loud who will take the request. Ask the other person what they heard and what they did next. Record what happened. You can practice first, but a rehearsal won’t tell you what happens on shift.
 
-**If you tried it but lack a record,** write down what you remember in your project log and label it as a recollection. On the next occasion, capture a dated observation or a redacted artifact as it happens. Ask permission before taking or sharing a photo. Paraphrase what people said and remove names. A captioned note can preserve the result without identifying anyone.
+**Tried it but didn’t take notes?** Write down what you remember and label it as a recollection. Next time, date a note or save a redacted example as you go. Ask permission before taking or sharing a photo. Paraphrase what people said and remove names. A note with a caption may be all you need.
 
-**If the result surprised you,** return to your riskiest assumption. Put your Sprint 2 prediction beside what you actually saw. Check the other assumptions in **Draft solution design** if they help explain the difference. If you’d like another perspective, ask your instructor to challenge your interpretation, live or in writing. Use the response of the person who tried it, or your own observation if you are the only user, to decide what needs to change.
+**Surprised by the result?** Compare your Sprint 2 prediction with what you saw. Start with your riskiest assumption and check the others in **Draft solution design** if they might explain the difference. What did the person who tried it say or do? If that was you, use your own observations. You can ask your instructor for another reading, live or in writing.
 
-**If a change is justified,** try the smallest adjustment that addresses the evidence. Mark it as proposed until you actually use it. If the first version works for now, record the evidence for keeping it and what might change your mind.
+**Ready to make a change?** Pick the smallest one that addresses what went wrong. Label it as proposed until you try it. If you’d keep the first version, say why and what might change your mind.
 
 ## From a missed target to one change
 
-The [fictional pickup trial](artifact:cis502-follow-the-first-real-use) left the packer with a choice. A final check at pickup might catch a missing item, but it would leave the bottom-row boxes just as hard to match to items while packing. On Tuesday of week 7, the packer kept the shelf order and moved each box onto its item line:
+In the [fictional pickup trial](artifact:cis502-follow-the-first-real-use), one option was to check each bag again at pickup. That might catch a mistake, but the packer would still have trouble matching each box to its item after an interruption. On Tuesday of week 7, the packer kept the shelf order and moved each box onto its item line:
 
 > **Revised blank slip** · [Shelf] · [Item] · □ Packed
 
-Friday of week 5 is still the **last real use**. The tally (each item marked as packed on three of five orders; two bags reopened) explains the choice; it does not test the redraw. The packer’s next question is whether a box beside each item makes the routine easier to resume after an interruption. There is no result for the new slip yet.
+The **last real use** was still Friday of week 5. The packer marked every item as it went in on just three of five orders and reopened two bags. That explains why they moved the boxes. The next time someone interrupts them, will they be able to pick up where they left off? They haven’t tried the new slip yet.
 
 ## Bring the decision to your walkthrough
 
-Caption your own dated note, tally, redacted photo or demo: which version does it show, and what can you tell from it? In [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why), put the evidence or an accessible link in the same DOCX as your assumption check and decision. Keep **cis502-s4-what-i-changed-and-why.docx** for Sprint 5; the caption can follow the evidence into your final story.
+Add a caption to your dated note, tally, redacted photo or demo. Which version does it show? What can you tell from it? In [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why), put your evidence or an accessible link in the same Word file as your assumption check and decision. Save **cis502-s4-what-i-changed-and-why.docx** so you can reuse the evidence and caption in Sprint 5.

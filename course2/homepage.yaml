@@ -1,8 +1,8 @@
 hide_unpublished_items: true
 course:
   title: CIS 502 · Designing Solutions with AI
-  lead: Bring your CIS 501 work, or use the private restart brief if you’re starting without it.
-    By week 10, show what happened when you tried your solution, including what fell short and why.
+  lead: Start with a problem from CIS 501 or use the private restart brief if you don’t have those files.
+    By week 10, you’ll show what you tried and what you learned, even if it didn’t work.
   footer: Computing Talent Initiative · De Anza College · Designing Solutions with AI
 modules:
 - sprint: 0
@@ -23,13 +23,13 @@ modules:
     - slug: schedule-a-15-minute-check-in
       meta: Weeks 2 and 4 · Meet for 15 minutes or request written feedback
     - slug: personalize-your-ai-coach
-      meta: Optional practice · Test one coaching preference
+      meta: Optional practice · Try one change to how your Dojo replies
 - sprint: 1
   title: Sprint 1 · Choose a direction
   tag: Weeks 1–2
   support_milestone: Week 2 problem review
   open: false
-  goal: Check your starting point in week 1. In week 2, test the problem and review it with a person.
+  goal: In week 1, find out how often the problem happens or who it affects. In week 2, review what you learned with your instructor.
   prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report, or your Sprint 0 restart brief.
   groups:
   - label: Work through these in order
@@ -47,19 +47,19 @@ modules:
   tag: Weeks 3–4
   support_milestone: Week 4 plan challenge
   open: false
-  goal: Choose a solution in week 3. In week 4, draft a plan, ask your Dojo and a person to challenge it, then try a small check.
-  prereq: Bring Problem frame, tested, your review notes and your project log.
+  goal: Choose an approach in week 3. In week 4, ask your Dojo and then your instructor to question your plan. Try a small test.
+  prereq: Bring your week 2 file (Problem frame, tested), review notes and project log.
   groups:
   - label: Work through these in order
     items:
     - slug: compare-ways-to-close-the-gap
-      meta: Week 3 · Compare approaches to the gap
+      meta: Week 3 · Compare two or three ways to solve the problem
     - slug: options-and-direction
       meta: Week 3 · Graded submission · Complete/Incomplete
     - slug: plan-a-version-you-can-try
       meta: Week 4 · Draft privately in your project log
     - slug: challenge-the-plan
-      meta: Week 4 · Get a human challenge after the Dojo
+      meta: Week 4 · Ask your Dojo first, then your instructor
     - slug: draft-solution-design
       meta: Week 4 · Required check-in · Not counted in your grade
     - slug: sprint-2-reflection
@@ -69,8 +69,8 @@ modules:
   tag: Weeks 5–6
   support_milestone: Week 5 written update
   open: false
-  goal: Put a first version into real use and show what you observed.
-  prereq: Bring your Draft solution design, with its rough test and two signals, and your project log.
+  goal: Try your first version during a real task. Show what you or someone else did and what happened.
+  prereq: Bring your project log and Draft solution design. Find your rough test and two signals in Step 3.
   groups:
   - label: Work through these in order
     items:
@@ -89,8 +89,8 @@ modules:
   tag: Weeks 7–8
   support_milestone: Week 7 written update
   open: false
-  goal: Use the same outcome and assumption measures to decide what to change or keep.
-  prereq: Keep using the version from Here’s my first version and record each new use in your project log.
+  goal: Did the problem improve? Did anyone use your solution as planned? Use both answers to decide what to keep or change.
+  prereq: Start with your most recent trial, even if it’s the one in Here’s my first version. Record any new use in your project log.
   groups:
   - label: Work through these in order
     items:
@@ -109,7 +109,7 @@ modules:
   tag: Weeks 9–10
   support_milestone: Optional story review
   open: false
-  goal: Show your actual solution, the evidence from use and the judgment you contributed.
+  goal: Show your solution and what happened when you tried it. Explain one decision you made and why.
   prereq: Bring your project log, your Sprint 1–4 reflections and Here’s what I changed and why from Sprint 4.
   groups:
   - label: Work through these in order

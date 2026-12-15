@@ -80,10 +80,10 @@ guided_assignment:
 
 # Sprint 4 Reflection
 
-This reflection is required but doesn’t count toward your grade. You’ll use it again in Sprint 5.
+This reflection is required but doesn’t count toward your grade. Keep it for Sprint 5.
 
-[Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
+Need help uploading your file? [Watch the 36-second example on the Welcome page](artifact:cis502-welcome-to-cis-502).
 
 ## Five questions about how you worked
 
-Think of the moment you decided what to keep or change, or realized you didn’t have enough evidence yet. A sentence or two per answer is enough.
+What helped you decide to keep or change your solution? If you’re still unsure, think about what’s missing. A sentence or two per answer is enough.

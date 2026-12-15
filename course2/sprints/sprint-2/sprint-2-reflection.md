@@ -80,10 +80,10 @@ guided_assignment:
 
 # Sprint 2 Reflection
 
-This reflection is required but doesn’t count toward your grade. You’ll use it again in Sprint 5.
+This reflection is required but doesn’t count toward your grade. Keep it for Sprint 5.
 
-[Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
+Need help uploading your file? [Watch the 36-second example on the Welcome page](artifact:cis502-welcome-to-cis-502).
 
 ## Five questions about how you worked
 
-Think of advice you took or set aside when someone or the Dojo challenged your plan. A sentence or two per answer is enough.
+Think of one suggestion from your instructor or the Dojo. Did you take it or set it aside? A sentence or two per question is enough.

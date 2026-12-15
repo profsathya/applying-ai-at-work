@@ -25,7 +25,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 1, week 1 check-in (required, not counted in the grade): the first check from Readiness Report Part 5 or restart brief item 6, the result or blocker, the decision and the baseline or plan.'
+  - 'CIS 502 · Sprint 1, week 1. This required check-in doesn’t count toward your grade. Use Readiness Report Parts 4 and 5 or restart brief item 6. What did you find or what got in the way? What will you do next, and what’s your baseline or plan?'
   - The date of the check is in the first row.
   tasks:
   - id: starting-point
@@ -88,7 +88,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: Keep. Requests still lose their owner at shift change, and the skipped checklist supports my requirement that any routine take very little writing during a busy shift.
+        example: I’ll keep this problem. The next lead still had to ask who was handling each request. On a busy shift, people skipped the checklist, so any new routine needs to take very little writing.
         avoid: Keeping the problem by default. Point to something you saw, or say what would make you update it.
     - id: baseline
       label: What you'll count or watch next
@@ -123,10 +123,14 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 Open your project log. Find the gap you chose and your direction in **Readiness Report Parts 4 and 5** or **item 6** of your [restart brief](artifact:cis502-prepare-for-your-kickoff). Use the check you tried in week 1. [See the pickup example](artifact:cis502-return-to-your-problem) if you’re not sure what counts. This check-in is required but doesn’t count toward your grade.
 
-Need help turning this in? [Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502). Downloading the Word file does not submit it.
+Need help turning this in? [Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
 
 ## Record your starting point
 
-A volunteer planned to watch one shift change. “The lead skipped the old checklist during Tuesday’s handoff” is something they saw. “The checklist is too long” is their explanation, which they still need to check. They kept the problem and began counting follow-up messages per shift.
+A volunteer watched Tuesday’s shift change and wrote, “The lead skipped the old checklist.” They suspected the checklist was too long, but they hadn’t asked the lead yet. They kept the problem and started counting follow-up messages per shift.
 
-Use a sentence or two in each row. If you switch problems, label the new starting point. If your action is blocked, say what you tried, the obstacle and the next check you can reach. If a row repeats what someone told you, write a labeled paraphrase and leave out names. AI feedback is off for the row “What you found or what blocked you,” so check it with the list under the table. Save the file for [Problem frame, tested](artifact:cis502-problem-frame-tested) in week 2.
+Use a sentence or two in each row. If you switched problems, label your new starting point. If you got stuck, say what you tried, what got in the way and what you can check next.
+
+When you report what someone said, label it as a paraphrase and leave out names. Use the checklist under the table for “What you found or what blocked you.” AI feedback is off for that row.
+
+Save the file for [Problem frame, tested](artifact:cis502-problem-frame-tested) in week 2.

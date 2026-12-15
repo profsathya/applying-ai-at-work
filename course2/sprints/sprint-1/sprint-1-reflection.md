@@ -80,10 +80,10 @@ guided_assignment:
 
 # Sprint 1 Reflection
 
-This reflection is required but doesn’t count toward your grade. You’ll use it again in Sprint 5.
+This reflection is required but doesn’t count toward your grade. Keep it for Sprint 5.
 
-[Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
+Need help uploading your file? [Watch the 36-second example on the Welcome page](artifact:cis502-welcome-to-cis-502).
 
 ## Five questions about how you worked
 
-Think of a moment when you reconsidered the problem or noticed something easy to miss. A sentence or two per answer is enough.
+When you checked your problem, did anything surprise you or change your mind? Think back to that moment as you answer. A sentence or two per question is enough.
