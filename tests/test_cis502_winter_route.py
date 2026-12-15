@@ -112,6 +112,16 @@ class WinterRoute(TestCase):
         self.assertNotIn("artifact:cis502-return-to-your-problem", wait)
         self.assertIn("artifact:cis502-return-to-your-problem", ready)
 
+    def test_bridge_teaches_both_candidate_frames_and_a_real_current_practice(self):
+        lesson = self.items[WEEK1[0]][2]
+        self.assertLess(lesson.index("Draft two seven-part frames"), lesson.index("Test, widen, then choose"))
+        for phrase in ("Write without AI first", "For **each** frame", "Save both first drafts", "safe way to investigate"):
+            self.assertIn(phrase, lesson)
+        measurement = self.items[WEEK2[0]][2]
+        for phrase in ("most likely to be wrong", "Go look at what people already use", "Record where and when", "full revised frame"):
+            self.assertIn(phrase, measurement)
+        self.assertIn("what fixing the gap would ask", self.items[WEEK2[1]][2])
+
     def test_scope_excludes_the_unmapped_legacy_practices(self):
         drafts = [str((PRACTICE / "sprints/sprint-0" / (slug + ".md")).relative_to(ROOT)) for slug in RETIRED]
         self.assertFalse(resolve_targets(ROOT, drafts))

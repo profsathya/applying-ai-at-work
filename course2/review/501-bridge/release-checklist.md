@@ -2,7 +2,9 @@
 
 **Review draft for CTI Canvas course 286 only.** This branch adds a two-week route. Merging course sources to main starts the protected release. Review this draft before authorizing that step. Keep the course unpublished. No changes to CIS 501, another Canvas instance, student enrollment, assignment grade weights or existing module requirements.
 
-## Staff the review before relying on it
+## Staff the review before opening to learners
+
+Staging in unpublished course 286 can happen ahead of staffing. Do not open the course to learners until the review route is staffed.
 
 1. Assign a primary and backup who can receive private CIS 502 Inbox messages. Tell learners which **one** recipient to select under **Teachers** and how to ask for the backup. Verify the exact course and message routing in the approved environment without sending a message during review. Do not publish a promised response window until the teaching team has agreed it can meet it. Budget time for initial reads and revisions around the catch-up window; written review is fully equivalent to the optional 15-minute call.
 2. Review one redacted, five-section Restart brief against [the learner checklist](../../sprints/sprint-7/501-bridge-readiness-review.md). Do not score it or request another upload. A conversation, actual dated check, usable baseline, two to four evidence-linked needs and a credible next check must be visible. A plan, a guess, a simulated stakeholder or an AI reply is not evidence. Allow a credible different source or backup problem; do not waive evidence just to meet the pacing chart.

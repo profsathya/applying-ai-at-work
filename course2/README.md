@@ -11,7 +11,7 @@ Both paths open **Welcome**, choose **Your path through CIS 502**, then set up t
 
 Winter 2027 [section 40125](https://daweb2.deanza.edu/schedule/class-details.html?crn=40125&q=W&y=2027) runs January 18 through March 26. Use the [suggested pace chart](sprints/sprint-0/your-path-through-cis-502.md), not timed locks. Both catch-up weeks fit inside the same term. They take about 6–8 active hours altogether plus contact, review and revision time. The sample pace reuses the early evidence and allows one week each for Sprints 1 and 2. Keep weeks 5–10 available for the trial, revision and final. Help late starters plan once they have access and account for any delayed review.
 
-See [reviewer and release readiness](review/501-bridge/release-checklist.md) before releasing this route. The earlier [two-practice route](review/catch-up/README.md) is not part of these modules. Keep its identities intact and hide the old route as a separate, approved release step.
+See [reviewer and release readiness](review/501-bridge/release-checklist.md) before opening this route to learners. The earlier [two-practice route](review/catch-up/README.md) is not part of these modules. Keep its identities intact and hide the old route as a separate, approved release step.
 
 ## Maintaining this course
 

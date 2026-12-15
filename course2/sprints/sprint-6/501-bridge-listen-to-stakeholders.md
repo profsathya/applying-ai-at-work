@@ -14,7 +14,7 @@ completion_requirement: none
 
 # Listen where the problem happens
 
-Find a person who has dealt with the problem you framed. Ask about one real occasion, not whether they like your solution. Plan **60 to 85 minutes**, including preparation, a brief conversation or written exchange, and time to sort your notes. Make the request early so you can keep working while you wait.
+Find a person who has dealt with the problem you framed. Ask about one real occasion, not whether they like your solution. Plan **55 to 75 minutes**, including preparation, a brief conversation or written exchange, and time to sort your notes. Make the request early so you can keep working while you wait.
 
 **From CIS 501 · Integrate people and context (46 sec).** The clip refers to Sprint Three of 501. Its point here: another person may see a cost, constraint or pressure you missed. Separate what they tell you from what you infer. AI may help you think of questions; it cannot answer on their behalf.
 
@@ -44,6 +44,6 @@ Write the date, role and how you heard from them. Paraphrase what they reported,
 
 If you don’t hear back, follow up once or ask your backup. Use authorized observation time while waiting. If you still have no safe way to hear from someone affected, note the blocker and consider the backup problem. Don’t replace the conversation with an imagined person, an AI answer or a request that hasn’t been answered.
 
-In Canvas, select **Next** to open **Use evidence to revise your frame**. No **Next**? Look under **Modules → 501 catch-up Week 1**.
+In Canvas, select **Next** to open **Use evidence to revise your frame**. No **Next**? Find it in the Week 1 **If you didn’t take 501, start here** module.
 
 [Continue to Use evidence to revise your frame](501-bridge-revise-your-frame.html){.back-link}

@@ -14,7 +14,7 @@ completion_requirement: none
 
 # Use evidence to revise your frame
 
-Put the first version of your frame next to what you saw and what someone told you. What can you now say with more confidence? Take **60 to 80 minutes** to log a real observation, revise the frame and plan the next check.
+Put the first version of your frame next to what you saw and what someone told you. What can you now say with more confidence? Take **50 to 65 minutes** to log a real observation, revise the frame and plan the next check.
 
 ## Start section 3: Evidence and baseline
 

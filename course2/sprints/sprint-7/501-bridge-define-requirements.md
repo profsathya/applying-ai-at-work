@@ -23,7 +23,7 @@ Open **Requirements and tradeoff** and **Readiness and next check** in your Rest
 A **requirement** says what any workable solution must achieve or protect. “Use a shared tracker” names a tool. “The incoming lead can name the next owner of each open order before taking new work” tells you how to judge a tracker or any other option.
 
 1. Write two to four requirements. For each, name the observation, permitted record or stakeholder role behind it. Mark **confirmed** or **inferred**. If the desired timing or limit hasn't been checked, flag it instead of inventing a threshold.
-2. Describe one tradeoff. Who benefits, who would carry extra work, and what would you need to protect? If it's only a likely tradeoff, say what you'll ask to verify it.
+2. Describe one tradeoff. Who benefits, who would carry extra work, and what would you need to protect? Add a line under **Who and cost** in your frame about what fixing the gap would ask of people. You can point to that line here. If it’s only a likely tradeoff, say what you’ll ask to verify it.
 3. Compare the current routine and, if available, one other real practice or earlier attempt against your requirements. State one thing each already does and one gap it leaves. If you couldn't verify another real attempt, say what you checked and where you would look next. Don't pick a solution yet.
 
 > **Example · Community repair desk**
