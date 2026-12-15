@@ -21,13 +21,13 @@ If your Dojo gives you a long list or jumps straight to a fix, show it what woul
 ## Test one preference
 
 1. **Ask a question.** In your Dojo, use a short, anonymous example. Try: “Unfinished requests sometimes lose their owner at shift change. What would you ask before we choose a fix?”
-2. **Name the behavior you want.** If the answer guesses at a fix, say: “Ask me one question about what I actually saw. Wait for my answer before suggesting a fix.” If length is the issue, try: “Give me two short options, with one tradeoff for each.”
-3. **Try the same question again.** Add your line to your coaching note and start a fresh chat with the updated note. Compare the replies. Did the new one ask instead of guessing, or give you options you can actually compare? Keep the line if it helped. Otherwise, say what was off and change just that line.
+2. **Tell it what to do differently.** If it suggests a fix too soon, say: “Ask me one question about what I actually saw. Wait for my answer before suggesting a fix.” If the answer is too long, try: “Give me two short options, with one tradeoff for each.”
+3. **Try the same question again.** Add your line to your coaching note and start a fresh chat with the updated note. Compare the replies. Did you get the question or the two options you asked for? If not, change just that line and try again.
 
-For the handoff example, “Build a shared dashboard” skips the evidence. “What happened the last time the next shift didn't know who owned a request?” gives you something to answer before you choose what to build.
+“Build a shared dashboard” assumes you need a new tool. “What happened the last time the next shift didn’t know who owned a request?” takes you back to the handoff before you decide what needs to change.
 
 ## Keep what works
 
-Save your updated note for Sprint 1. Paste it into a new Dojo chat when you need it. If a reply drifts later, point to the line you want it to follow and ask again. Keep names, employer documents and other people's messages out of your tests.
+Save your updated note for Sprint 1. Paste it into a new Dojo chat when you need it. If the Dojo slips back into giving you long lists, remind it which line to follow. Keep names, employer documents and other people's messages out of your tests.
 
-Nothing is submitted.
+There’s nothing to turn in.

@@ -16,18 +16,20 @@ learner_labels: true
 
 # What happened when someone used it?
 
-Open **Draft solution design** at Step 3, row “The two signals for the first real use,” and **Here’s my first version** at Step 2, your first real use. Put the outcome you wanted beside the assumption you most needed to test. They answer different questions. A result can improve even when the assumption fails.
+Did the problem get any better? Did anyone use your solution the way you expected? You might answer yes to the first question and no to the second.
+
+Find “The two signals for the first real use” in Step 3 of **Draft solution design**. Compare them with what you recorded in Step 2 of **Here’s my first version**.
 
 ## Read the two signals separately
 
-The fictional volunteer team chose a two-field card for shift handoffs. Their **outcome** was fewer messages asking who would follow up. Their **riskiest assumption** was that the incoming lead would find and read the card before sending a message. The team recorded which cards were read at that point.
+The volunteer team wanted fewer messages asking who would follow up after each shift. That’s the **outcome** they tracked. Their **riskiest assumption** was that the incoming lead would find and read the card before asking. They kept a separate count for that.
 
 | Comparable period | Follow-up messages per shift | Cards read before first follow-up |
 | --- | --- | --- |
 | Two shifts before the card | 6 messages ÷ 2 shifts = 3 | No card in use yet |
 | Two shifts with the card inside the binder | 4 ÷ 2 = 2 | 1 of 2 |
 
-One lead asked who owned the request before opening the binder. The lead said the card was buried. The count fell, but the assumption held in only one of two shifts.
+On one shift, the incoming lead asked who was handling the request before opening the binder. They said the card was buried. Messages fell from three per shift to two, but only one of the two leads read the card first.
 
 ## Fix this version or try a different approach?
 
@@ -37,8 +39,8 @@ If your Dojo says, “The card cut follow-ups,” ask which number shows the car
 
 ## Read your own evidence
 
-- **Record the use.** Note the date, version, outcome and assumption signal in your log. If you're revisiting the Sprint 3 trial, use its original date and say there was no later use. If you've only rehearsed, name your next real occasion.
-- **Compare like with like.** Copy your original Sprint 2 prediction and use the baseline's unit and context. If you don't have a starting count, use an earlier dated observation or say you don't know how much changed.
-- **Ask what happened.** Ask the user where they paused or changed their routine. Label your paraphrase and remove names before requesting feedback. If you're the only user, record what you actually did. Your instructor can help you interpret the evidence.
+- **Date the entry.** Note the version and both signals in your log. If the Sprint 3 trial is still your most recent one, keep its date and say so. If you’ve only rehearsed, say when you can try it for real.
+- **Compare like with like.** Copy your Sprint 2 prediction. If you counted messages per shift, count them per shift again under similar conditions. If you have no starting count, use an earlier dated observation or say you don’t know how much changed.
+- **Ask the person who tried it.** Where did they pause or change their routine? Label your paraphrase and remove names before requesting feedback. If you’re the only user, record what you did. Ask your instructor if you’re unsure what to make of the evidence.
 
-In [Revision update Canvas Walkthrough](artifact:cis502-revision-update), use **Next move** for the change you’d try and any [help you need](artifact:cis502-schedule-a-15-minute-check-in) in week 7. A proposed change isn’t a result yet. Submit the DOCX in Canvas. Keep it for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.
+In week 7, open [Revision update Canvas Walkthrough](artifact:cis502-revision-update). In **Next move**, describe the change you’d try and any [help you need](artifact:cis502-schedule-a-15-minute-check-in). Mark the change as proposed until you try it. Submit the DOCX in Canvas and keep it for [Here’s what I changed and why Canvas Walkthrough](artifact:cis502-what-i-changed-and-why) in week 8.

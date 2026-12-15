@@ -13,4 +13,4 @@ submission_type: none
 
 # Sprint 3 · Try the first version
 
-Open your **Draft solution design** from Sprint 2. In weeks 5 and 6, put a version into a real routine and add what you observe to your project log. Your first version and those log entries will give you something specific to change in Sprint 4.
+In weeks 5 and 6, try the version you planned in **Draft solution design**. Keep a note in your project log of what people did and what happened to the problem. You’ll use both observations to decide what to change in Sprint 4.
