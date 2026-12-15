@@ -1,6 +1,12 @@
 # CIS 502 — Designing Solutions with AI
 
-[Open the CTI Canvas course](https://cti-courses.instructure.com/courses/286). The course is built on six modules, beginning with onboarding before week 1. In weeks 1–10, learners check a problem, choose a solution, design and challenge a first version, try it in use, revise it using evidence and tell the story of what happened.
+[Open the CTI Canvas course](https://cti-courses.instructure.com/courses/286). The course has six shared modules, starting with onboarding. Learners without a CIS 501 Pass complete two additional practices before Sprint 1. In weeks 1–10, learners check a problem, choose a solution, design and challenge a first version, try it in use, revise it using evidence and tell the story of what happened.
+
+## Two ways into Sprint 1
+
+Both paths start at Welcome → Your path through CIS 502 → Dojo. The kickoff is optional. Participants with a 501 Pass use their existing work. They can recover a missing file or change projects without repeating the two practices. Everyone else staying in 502 completes [Build your restart brief](review/catch-up/README.md) first. Reuse the same private notes in the first two walkthroughs. Do not collect a second upload, arrange a second kickoff or treat the brief as a recorded 501 Pass.
+
+Winter 2027 [section 40125](https://daweb2.deanza.edu/schedule/class-details.html?crn=40125&q=W&y=2027) runs January 18 through March 26. Use the pace chart in [Your path through CIS 502](sprints/sprint-0/your-path-through-cis-502.md), not timed locks. The two extra weeks are inside the same term: the sample catch-up route reuses the early evidence and allows one week each for Sprints 1 and 2. Keep weeks 5–10 available for the trial, revision and final. Help late starters make a realistic plan. Recheck the dates on Welcome and Your path before reusing the shell in another term.
 
 ## Maintaining this course
 

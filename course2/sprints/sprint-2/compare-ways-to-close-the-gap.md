@@ -16,7 +16,7 @@ learner_labels: true
 
 # Find two or three ways to close the gap
 
-In week 3, open **Problem frame, tested** and your review notes. Which need did you keep or change, and why? If you’re waiting for feedback, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait. Use your **Integrated Problem Document** or [restart brief](artifact:cis502-prepare-for-your-kickoff) for context.
+In week 3, open **Problem frame, tested** and your review notes. Which need did you keep or change, and why? If you’re waiting for feedback, [request another reviewer](schedule-a-15-minute-check-in.html) and sketch options while you wait. Use your **Integrated Problem Document** or [restart brief](frame-the-problem.html#restart-brief-template) for context.
 
 - **Section 4a or item 3:** What must any solution do?
 - **Section 4b or item 4:** Where do two needs compete?

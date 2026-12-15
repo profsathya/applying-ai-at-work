@@ -16,9 +16,7 @@ completion_requirement: must_view
 
 Think of a time you had to redo something, like reopening a bag you’d just sealed because you missed an item. Over the next ten weeks, you’ll look into a problem like that, try a small change and show what happened, even if it didn’t work.
 
-**Have CIS 501 work?** Bring your latest files. If you’ve changed problems, update only the parts you need.
-
-**No CIS 501 files?** Use the **Restart brief template** on [Prepare for your kickoff](artifact:cis502-prepare-for-your-kickoff). Keep your notes private. Either way, you’ll start Sprint 1 by deciding whether the problem is worth solving.
+**We strongly recommend taking CIS 501 first.** The certificate requires a Pass in both CIS 501 and CIS 502. If you haven’t passed 501 and are staying in 502, you’ll need about two weeks of extra work before Sprint 1, with the same March 26 finish. The next page shows how to fit it in.
 
 ```video
 {"src":"assets/welcome.mp4","title":"Welcome to CIS 502: From a problem to a trial (44 seconds)","captions":"assets/welcome.vtt"}
@@ -37,9 +35,9 @@ Keep the change small enough to try on a normal day. A checklist, a message temp
 | Weeks 7–8 | Post your revision update. In **Here’s what I changed and why**, show at least one time you or someone else used your solution for a real task. |
 | Weeks 9–10 | Draft your story, then submit **The story and the reflection** in one file. |
 
-[Arrange the two required reviews](artifact:cis502-schedule-a-15-minute-check-in) for weeks 2 and 4. Meet for 15 minutes or ask for written feedback. A week 1 kickoff, extra help during the trial and a week 9 story review are optional.
+[Arrange the two required reviews](schedule-a-15-minute-check-in.html) for weeks 2 and 4. Meet for 15 minutes or ask for written feedback. A week 1 kickoff, extra help during the trial and a week 9 story review are optional.
 
-Your five graded files are due in weeks **2, 3, 6, 8 and 10**. To pass, earn **Complete** on all five. You’ll also turn in progress updates in weeks 1, 4, 5 and 7 and a reflection at the end of each of the first four sprints. These are required but don’t count toward your grade.
+To pass CIS 502, earn **Complete** on all five graded files (weeks **2, 3, 6, 8 and 10**). Canvas shows **Incomplete** if you need to revise one. You’ll also turn in progress updates in weeks 1, 4, 5 and 7 and a reflection at the end of each of the first four sprints. These are required but don’t count toward your grade.
 
 ## How to turn in a Canvas Walkthrough
 
@@ -62,4 +60,4 @@ If a row offers AI feedback, you can choose whether to use it. Write your reflec
 
 **No Next button?** Open **Modules** and choose the next item in your sprint.
 
-Next, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo). Follow your instructor’s separate instructions for attendance.
+Select **Next** in Canvas or open [Your path through CIS 502](your-path-through-cis-502.html). Follow your instructor’s separate instructions for attendance.

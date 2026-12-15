@@ -89,7 +89,7 @@ guided_assignment:
 
 Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Your last answer can be a short list.
 
-**Starting without 501 files?** Use your restart brief and this week’s observations. **Bringing 501 work?** Reuse the parts of your Integrated Problem Document that still fit. Follow up on a gap from Part 4 of your Readiness Report using the direction you chose in Part 5. Say what changed or still holds. You don’t need to upload the earlier documents.
+**Using a restart brief?** Bring the dated check you recorded. If it still fits your problem, you don’t need to repeat it. **Bringing 501 work?** Reuse the parts of your Integrated Problem Document that still fit. Follow up on a gap from Part 4 of your Readiness Report using the direction you chose in Part 5. Say what changed or still holds. You don’t need to upload the earlier documents.
 
 The examples follow the fictional packer from the restart brief. Use your own observations. If the problem doesn’t hold up, try your backup. If you can’t check safely, say what got in the way and ask for help. Don’t make up a result.
 
@@ -111,7 +111,7 @@ Look at how people handle the problem now, outside the chat. What does that appr
 
 What are you assuming about the problem? Pick one assumption that would make you switch problems if it turned out to be wrong. Say how and when you checked it and what you found. You can use the same observation for your starting count.
 
-> **Example.** If this was a one-time mistake, I’d look at a different problem. On Tuesday of week 1, I tracked my next five pickups and had to reopen two bags.
+> **Example.** If this was a one-time mistake, I’d look at a different problem. On Tuesday, I tracked my next five pickups and had to reopen two bags.
 
 ## Where are you starting?
 
@@ -127,4 +127,4 @@ Will you keep, revise or switch problems? Explain why. List two to four needs. F
 
 Turn in one Word file. For **Complete**, show the cost and the gap, a real check, a starting point and two to four needs backed by evidence. A check that changed your mind counts.
 
-[Arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in) live or in writing. Ask, “What would make you reconsider this problem?” Record the reply and your decision in your log. While you wait, sketch ideas privately and ask for another reviewer if needed. Update **restart brief item 3** or **501 Section 4a** for week 3.
+[Arrange your week 2 review](../activities/schedule-a-15-minute-check-in.html) live or in writing. Ask, “What would make you reconsider this problem?” Record the reply and your decision in your log. While you wait, sketch ideas privately and ask for another reviewer if needed. Update **restart brief item 3** or **501 Section 4a** for week 3.

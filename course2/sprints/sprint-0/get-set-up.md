@@ -11,4 +11,4 @@ publish: true
 
 # Sprint 0 · Get set up
 
-Set up a private chat for your 502 Dojo and start a project log. Bring your CIS 501 work if you have it. Otherwise, use the restart brief. There’s nothing to submit in Sprint 0. Follow your instructor’s attendance directions separately.
+Start with Welcome and Your path through CIS 502. Set up your private Dojo chat and a project log. If you haven’t passed CIS 501, build your restart brief before Sprint 1. There’s nothing to submit in Sprint 0. Follow your instructor’s attendance directions separately.
