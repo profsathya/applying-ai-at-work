@@ -82,6 +82,7 @@ class TestedFramePath(unittest.TestCase):
             _, fm, body = self.items[slug]
             with self.subTest(slug=slug):
                 self.assertEqual(fm["artifact_id"], f"cis502-{slug}")
+                self.assertEqual(fm["title"], f"Sprint {sprint} Reflection")
                 self.assertEqual(fm["delivery_mode"], "guided_assignment")
                 config = fm["guided_assignment"]
                 self.assertTrue(config["independent_reflection"])
@@ -99,6 +100,8 @@ class TestedFramePath(unittest.TestCase):
                 self.assertNotIn('data-walk-feedback="', html)
                 self.assertNotIn("Your instructor marks Complete", html)
                 self.assertNotIn("Put any required evidence", html)
+                self.assertIn("How to complete this reflection", html)
+                self.assertNotIn("Canvas Walkthrough", html)
                 for phrase in ("without AI", "File Upload", "Submit Assignment", "including your own"):
                     self.assertIn(phrase, html)
                 self.assertIn("artifact:cis502-welcome-to-cis-502", body)

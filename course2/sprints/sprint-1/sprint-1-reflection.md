@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Sprint 1 Reflection Canvas Walkthrough
+title: Sprint 1 Reflection
 slug: sprint-1-reflection
 artifact_id: cis502-sprint-1-reflection
 sprint: 1
