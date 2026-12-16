@@ -9,7 +9,7 @@ position: 2
 publish: true
 learner_labels: true
 page_presentation: reading
-completion_requirement: none
+completion_requirement: must_view
 ---
 
 # Find a problem worth solving

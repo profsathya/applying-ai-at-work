@@ -39,7 +39,7 @@ def link(href: str, label: str, *, aria: str = "") -> str:
 def shell(title: str, body: str, *, frame: str | None = None, next_url: str = "", prev_url: str = "") -> str:
     frame_html = f'<iframe title="{escape(title, quote=True)}" src="{escape(frame, quote=True)}"></iframe>' if frame else ""
     nav = " ".join(link(f"{MOCK}/{COURSE}/{path}", text) for path, text in (
-        ("home.html", "Home"), ("modules.html", "Modules"), ("inbox/request.html", "Inbox demonstration")))
+        ("home.html", "Home"), ("modules.html", "Modules"), ("review/request.html", "Submission comments demonstration")))
     footer = ('<nav aria-label="Module item navigation">'
               + (link(prev_url, "← Previous", aria="Previous Module Item") if prev_url else "")
               + (link(next_url, "Next →", aria="Next Module Item") if next_url else "")
@@ -61,7 +61,7 @@ section {{ margin:1.2rem 0;padding:.65rem 1rem;border:1px solid #c4d0db;border-r
 h1 {{ margin:.2rem 0 .7rem; font-size:1.65rem; }}
 </style></head><body><header>
 <nav aria-label="Demo course navigation">{nav}</nav>
-<p class="notice">Draft rehearsal · simulated Canvas shell and Inbox · no sign-in, submissions or messages</p>
+<p class="notice">Draft rehearsal · simulated Canvas shell and submission comments · no sign-in, submissions or messages</p>
 </header><main><h1>{escape(title)}</h1>{body}{frame_html}{footer}</main></body></html>'''
 
 
@@ -120,7 +120,7 @@ def build(output: Path) -> None:
 <p>Review the build in a simulated Canvas layout, from Home through the native module list. This is not the live Canvas course.</p>
 <ul>
 <li>For returning learners, select Home, then Welcome, and use Next to find the direct start in Sprint 1.</li>
-<li>For newcomers, use both catch-up weeks, then try the fictional revision and clearance in the Inbox demonstration.</li>
+<li>For newcomers, use both catch-up weeks, then try the fictional revision and clearance in the submission comments demonstration.</li>
 </ul>
 <p>Nothing you enter here is a course submission. Use invented examples only. The preview makes no Canvas writes.</p>"""
         + link(preview_url("home.html"), "Open course Home")))
@@ -136,25 +136,25 @@ def build(output: Path) -> None:
             fm["title"], "", frame=rendered, next_url=artifact_url(sequence[i+1]) if i<len(sequence)-1 else "",
             prev_url=artifact_url(sequence[i-1]) if i else ""))
 
-    review = fm_by_id["cis502-501-bridge-readiness-review"]
-    write(output, f"{COURSE}/inbox/request.html", shell("Simulated Inbox · request pending", """
-<p>This fictional private thread demonstrates the review. No real message will be sent.</p>
-<p><strong>Learner:</strong> I sent my five-section brief. I wrote that some work-order slips have no next owner but didn’t include the date or starting measure.</p>
+    review = fm_by_id["cis502-501-bridge-tested-problem-frame"]
+    write(output, f"{COURSE}/review/request.html", shell("Simulated submission comments · request pending", """
+<p>These fictional assignment comments demonstrate the review. No real assignment will be submitted.</p>
+<p><strong>Learner:</strong> I uploaded the revised Restart brief. I wrote that some work-order slips have no next owner but didn’t include the date or starting measure.</p>
 <p>Wait for a reviewer’s decision before starting Sprint 1.</p>"""
-        + link(preview_url("inbox/revise.html"), "Open example reviewer reply")))
-    write(output, f"{COURSE}/inbox/revise.html", shell("Simulated Inbox · Revise", """
+        + link(preview_url("review/revise.html"), "Open example reviewer reply")))
+    write(output, f"{COURSE}/review/revise.html", shell("Simulated submission comments · Revise", """
 <p><strong>Reviewer:</strong> Revise Evidence and baseline. Describe when you checked which open orders lacked an owner, and what the check can’t show.</p>
-<p>Use the same brief and reply in the same thread. Don’t start Sprint 1 yet.</p>"""
-        + link(preview_url("inbox/ready.html"), "Open example revision and clearance")))
-    write(output, f"{COURSE}/inbox/ready.html", shell("Simulated Inbox · Ready for Sprint 1", """
+<p>Update the same Word file and resubmit. Don’t use the brief in your Sprint 1 project yet.</p>"""
+        + link(preview_url("review/ready.html"), "Open example revision and clearance")))
+    write(output, f"{COURSE}/review/ready.html", shell("Simulated submission comments · Ready for Sprint 1", """
 <p><strong>Learner:</strong> I checked eight open orders at two quiet handoffs and two had no next owner. Both led to follow-up questions. I can’t tell from this what happens on busy shifts.</p>
 <p><strong>Reviewer:</strong> Ready for Sprint 1. Reuse your dated baseline and keep a busy handoff as your next check.</p>"""
-        + link(artifact_url(review), "Return to Get your readiness review")))
+        + link(artifact_url(review), "Return to Tested and revised problem frame")))
     localize(output, mappings)
     (output / "README.txt").write_text(
         "CIS 502 | Two-week 501 catch-up draft\n"
         "Extract the complete folder, then open START-HERE.html in Chrome or another browser.\n"
-        "Use Home, Modules and Inbox demonstration in the preview. No login is needed.\n"
+        "Use Home, Modules and the submission comments demonstration in the preview. No login is needed.\n"
         "This is a simulated course review. It does not connect to Canvas or register submissions.\n"
         "If your browser limits videos or captions in local files, serve this directory over localhost.\n"
         "From this directory: python3 -m http.server 8000 --bind 127.0.0.1\n"

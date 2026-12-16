@@ -8,7 +8,7 @@ module: 'If you didn’t take 501, start here · Week 2: Test your frame'
 position: 2
 publish: true
 submission_type: none
-completion_requirement: none
+completion_requirement: must_view
 learner_labels: true
 page_presentation: reading
 learning_goal: 'Check an assumption with real evidence and record a baseline you can use later.'

@@ -2,7 +2,7 @@ hide_unpublished_items: true
 course:
   title: CIS 502 · Designing Solutions with AI
   lead: Open Welcome and set up your Dojo. Passed CIS 501? Go straight to Sprint 1.
-    No CIS 501 Pass and staying in 502? Work through both “If you didn’t take 501, start here” modules and get a “Ready for Sprint 1” reply from your instructor in Canvas Inbox.
+    No CIS 501 Pass and staying in 502? Work through both “If you didn’t take 501, start here” modules and wait for “Ready for Sprint 1” in your Week 2 assignment comments.
     Allow about two weeks within the same self-paced term. The catch-up work does not replace a recorded Pass in 501 for the certificate.
   footer: Computing Talent Initiative · De Anza College · Designing Solutions with AI
 modules:
@@ -43,13 +43,15 @@ modules:
       meta: Talk to someone affected and find out who sets limits
     - slug: 501-bridge-revise-your-frame
       meta: Record what you checked and decide what to check next
+    - slug: 501-bridge-draft-problem-frame
+      meta: Submit your draft · Word · Not counted in your grade
 - sprint: 7
   order: 2
   title: 'If you didn’t take 501, start here · Week 2: Test your frame'
   tag: 501 catch-up · Week 2 of 2
   open: false
   goal: Check an assumption, measure what happens now and use the evidence to decide what any solution must do.
-  prereq: Bring your Week 1 Restart brief. Get a “Ready for Sprint 1” reply from your instructor before starting Sprint 1.
+  prereq: Complete Week 1 and bring the same Restart brief. Wait for “Ready for Sprint 1” before using it in your project.
   groups:
   - label: Finish and review your Restart brief
     items:
@@ -58,7 +60,9 @@ modules:
     - slug: 501-bridge-define-requirements
       meta: Identify two to four testable needs and one tradeoff
     - slug: 501-bridge-readiness-review
-      meta: Required for the catch-up route · Private Canvas Inbox · Not graded
+      meta: See what your instructor checks and where to find their decision
+    - slug: 501-bridge-tested-problem-frame
+      meta: Submit your revision · Word · Wait for Ready for Sprint 1
 - sprint: 1
   order: 3
   title: Sprint 1 · Choose a direction

@@ -21,7 +21,7 @@ Start with your private project log. What do you still need to know? What have y
 - **Passed CIS 501?** Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you wrote “not ready yet,” that was a judgment about the problem. You still skip catch-up. Check what got in the way or switch to a workable problem.
 - **Missing files or starting over after 501?** Use any evidence that still fits. Name one gap and choose a way to check it below.
 - **Got Ready for Sprint 1?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
-- **Still waiting or asked to revise?** Return to [Get your readiness review](artifact:cis502-501-bridge-readiness-review). Wait for clearance before starting this sprint.
+- **Still waiting or asked to revise?** Check your [Week 2 submission comments](artifact:cis502-501-bridge-tested-problem-frame). You can read ahead, but don’t use the frame in your Sprint 1 project until your instructor writes **Ready for Sprint 1**.
 
 ## Turn your direction into a check
 
