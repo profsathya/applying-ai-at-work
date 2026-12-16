@@ -27,7 +27,7 @@ guided_assignment:
     and your instructor, not the AI feedback service.
   export_filename: cis502-s1-problem-frame-tested.docx
   document_prefix:
-  - CIS 502, Sprint 1 · Problem frame, tested. Bring your baseline, the needs you checked and your next question to Options and direction.
+  - CIS 502, Sprint 1 · Problem frame, tested. Bring your baseline, your requirements and your next question to Options and direction.
   tasks:
   - id: cost
     kind: response
@@ -78,10 +78,11 @@ guided_assignment:
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
   final_check:
-  - I checked the problem outside the chat. I can tell what I observed from what I’m guessing.
-  - My starting point describes the problem before I changed anything. I flagged any missing evidence.
-  - I can trace each of my two to four needs to something I checked.
-  - I know what I still need to learn and how I’ll check it.
+  - I named who paid the cost, what already helps and where it falls short.
+  - I dated my check outside the chat and separated what I confirmed from what I inferred.
+  - I gave a starting count with its unit and time period or a dated observation I can repeat. I flagged any missing evidence.
+  - I explained why I’ll keep, revise or switch problems. For each of my two to four requirements, I named the source and how I’ll test it.
+  - I noted where requirements might compete and what I’ll check next.
   - I removed identifying details, including my own name.
 ---
 
@@ -100,7 +101,7 @@ The pickup examples are fictional. Use your own observations.
 
 ## What did the problem cost someone?
 
-Think back to the last time it happened. Who had to wait, redo work, spend money or take a risk? Separate what you know from what you suspect. Paraphrase what people told you and identify them by role. If it happened to you, describe your experience.
+Think back to the last time it happened. Who had to wait, redo work, spend money or take a risk? Paraphrase what people told you and identify them by role. If it happened to you, describe your experience.
 
 > **Example.** A customer waited while I reopened a sealed pickup bag to add a missing item. Customer (paraphrased): They were in a hurry and needed to leave.
 
@@ -112,9 +113,11 @@ Look at how people handle the problem now, outside the chat. What does that appr
 
 ## What could make you change your mind?
 
-What are you assuming about the problem? Pick one assumption that would make you switch problems if it turned out to be wrong. Say how and when you checked it and what you found. You can use the same observation for your starting count.
+Pick one assumption that would make you switch problems if it turned out to be wrong. When and how did you check it outside the chat? What did you find?
 
-> **Example.** If this was a one-time mistake, I’d look at a different problem. On Tuesday, I tracked my next five pickups and had to reopen two bags.
+A claim is **confirmed** when you checked it against an independent source or observation and it held. A claim you believe but haven’t checked is **inferred**. You can use the same observation for your starting count.
+
+> **Example.** If this was a one-time mistake, I’d look at a different problem. On Tuesday, I had to reopen two of five bags. That confirms it happened more than once. I suspect interruptions played a part, but that’s still inferred.
 
 ## Where are you starting?
 
@@ -124,15 +127,21 @@ Record a count with its unit and time period or a dated observation you can repe
 
 ## What will you work on, and what must any solution do?
 
-Will you keep, revise or switch problems? Explain why. List two to four needs. For each, say how you know it matters and how you’ll check whether your solution meets it. Where do the needs compete? What do you still need to learn, and what will you do next?
+A **requirement** says what any solution must do or must not disrupt. Start with Section 4a of your Integrated Problem Document or **Requirements and tradeoff** in your Restart brief. Use your new evidence if you switched problems.
 
-> **Example.** I’ll keep it. I reopened two bags.
+1. **Your decision.** Will you keep, revise or switch problems? Which finding helped you decide?
+2. **Your requirements.** List two to four needs without naming a tool or fix. For each, say how you know it matters and how you’ll test it.
+3. **Your next check.** Where might the requirements compete? How will you find out?
+
+> **Pickup example.** I’ll keep the problem. I reopened two of five bags.
 >
-> - **Catch missing items before sealing.** A customer had to wait. I’ll count bags I reopen to add an item.
+> - **Catch missing items before sealing.** A customer had to wait. I’ll count how many bags I reopen to add an item.
 > - **Work with one packer.** I’m usually alone at pickup. I’ll note when I need help.
 >
-> A second check might keep customers waiting, too. I’ll time my next five pickups to see how much time I have.
+> Checking every item alone might keep customers waiting. I’ll time my next five pickups to see how much time I have.
 
-Turn in one Word file. For **Complete**, show the cost and the gap, a real check, a starting point and two to four needs backed by evidence. A check that changed your mind counts.
+For **Complete**, show the cost, gap, dated check and starting point. Use that evidence to explain your decision and two to four testable requirements. A check that changed your mind counts.
 
-[Arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in) live or in writing. Ask, “What would make you reconsider this problem?” Record the reply and your decision in your log. While you wait, sketch ideas privately and ask for another reviewer if needed. Mark any need you changed after review and why. Take that version into week 3.
+**Submit, then get your review. Use the feedback in Options and direction.**
+
+[Arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in) live or in writing. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?” Save the reply in your log. Which requirement will you keep or change, and why? While you wait, mark the review pending, sketch ideas privately and ask for another reviewer if needed.
