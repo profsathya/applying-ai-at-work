@@ -8,7 +8,7 @@ module: 'If you didn’t take 501, start here · Week 2: Test your frame'
 position: 3
 publish: true
 submission_type: none
-completion_requirement: none
+completion_requirement: must_view
 learner_labels: true
 page_presentation: reading
 learning_goal: 'Use evidence to define what a solution must do and pick one gap to investigate next.'

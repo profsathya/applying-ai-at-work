@@ -8,7 +8,7 @@ module: 'If you didn’t take 501, start here · Week 2: Test your frame'
 position: 4
 publish: true
 submission_type: none
-completion_requirement: none
+completion_requirement: must_view
 learner_labels: true
 page_presentation: reading
 learning_goal: 'Share a private brief and use a human reviewer’s decision to know when to start Sprint 1.'
@@ -48,18 +48,12 @@ Watch the fictional repair-desk brief go from **Revise** to **Ready for Sprint 1
 {"src":"assets/readiness-example.mp4","title":"Worked example: From Revise to Ready for Sprint 1","captions":"assets/readiness-example.vtt"}
 ```
 
-## Share privately and wait for the decision
+## Submit privately and wait for the decision
 
-1. **Redact your copy.** Use roles, not names. Leave out identifying details, original work files, screenshots and public links.
-2. **Check the recipient.** In Canvas **Inbox**, select **CIS 502 → Teachers**. Select only the person named as your reviewer or backup. No name yet? Ask your instructor who to contact before sending the brief. Don’t send it to a group.
-3. **Ask for a written decision.** Use the subject **501 catch-up readiness review**. Paste the brief or attach a redacted copy. Prefer a 15-minute conversation? Offer two times and your time zone. Ask the reviewer to confirm the decision in that thread afterward. The checklist is the same either way.
+Use roles, not names. Leave out identifying details, original work files, screenshots and public links. In Canvas, select **Next** to open [Tested and revised problem frame Canvas Walkthrough](artifact:cis502-501-bridge-tested-problem-frame) and submit your updated Word file. Don’t send a second copy in Inbox.
 
-**Revise?** Update the evidence the reviewer asked for. Reply in the same thread and wait for a new decision.
+Look for a written decision in the **submission comments** on that assignment. **Revise** means update and resubmit the same file. **Ready for Sprint 1** means your instructor has cleared you to reuse the frame. A submission checkmark or **Next** button is not a decision.
 
-**No reply?** Follow up there and ask the teaching team for a backup reviewer and help adjusting your pace. Finish Sprint 0 or improve the brief while you wait.
+**No reply?** Ask your instructor in Canvas Inbox to check the assignment or connect you with a backup reviewer. Don’t attach the brief again. Finish Sprint 0, read ahead or improve the brief while you wait.
 
-**Wait for your reviewer to reply “Ready for Sprint 1.”** Neither you nor your Dojo can make that decision. Don’t select **Next** into Sprint 1 before the reviewer clears you.
-
-## Once you're cleared
-
-Save the review decision and any next check in your private log. In **Modules → Sprint 1 · Choose a direction**, open [Check your starting point](artifact:cis502-return-to-your-problem). Keep the dated check, baseline and requirements from this brief. Reuse them if they still fit rather than doing the same work again.
+Once cleared, keep the comment and any next check in your private log. Open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1 · Choose a direction** and reuse your evidence if it still fits.

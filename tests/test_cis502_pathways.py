@@ -30,7 +30,7 @@ class TestedFramePath(unittest.TestCase):
                 cls.items[fm["slug"]] = (path, fm, body)
 
     def test_one_file_per_grade_and_no_review_booking_lock(self):
-        graded, progress, reflections = [], [], []
+        graded, progress, reflections, bridge = [], [], [], []
         for slug, (_, fm, _) in self.items.items():
             if fm["type"] != "assignment" or not fm["publish"]:
                 continue
@@ -43,7 +43,10 @@ class TestedFramePath(unittest.TestCase):
                 graded.append((fm["week"], slug))
             else:
                 self.assertTrue(fm["omit_from_final_grade"], slug)
-                (reflections if slug.endswith("-reflection") else progress).append(fm["week"])
+                if fm["sprint"] in (6, 7):
+                    bridge.append((fm["week"], slug))
+                else:
+                    (reflections if slug.endswith("-reflection") else progress).append(fm["week"])
         self.assertEqual(sorted(graded), [
             (2, "problem-frame-tested"), (3, "options-and-direction"),
             (6, "heres-my-first-version"), (8, "what-i-changed-and-why"),
@@ -51,6 +54,10 @@ class TestedFramePath(unittest.TestCase):
         ])
         self.assertEqual(sorted(progress), [1, 4, 5, 7])
         self.assertEqual(sorted(reflections), [2, 4, 6, 8])
+        self.assertEqual(sorted(bridge), [
+            (1, "501-bridge-draft-problem-frame"),
+            (2, "501-bridge-tested-problem-frame"),
+        ])
         _, review, body = self.items["schedule-a-15-minute-check-in"]
         self.assertIsNone(completion_requirement_for(review, "page"))
         for text in ("written feedback", "Week 2", "Week 4", "request another reviewer"):

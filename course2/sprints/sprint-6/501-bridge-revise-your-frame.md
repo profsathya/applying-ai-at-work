@@ -9,7 +9,7 @@ position: 4
 publish: true
 learner_labels: true
 page_presentation: reading
-completion_requirement: none
+completion_requirement: must_view
 ---
 
 # Use evidence to revise your frame
@@ -48,8 +48,6 @@ At the repair desk: “Are orders with no owner more likely to prompt a question
 
 The volunteer will compare two ordinary handoffs. Thursday can count if the records are available, detailed enough and cleared for use.
 
-Save sections 1–3 in the same brief. Nothing to upload here. If evidence is still pending, identify the next safe source; don’t mark the work done on the strength of a plan.
+Save sections 1–3 in the same brief. If evidence is still pending, identify the next safe source instead of presenting your plan as something you did.
 
-In Canvas, select **Next** for **Test an assumption and measure your starting point**. If **Next** doesn’t take you there, find it under **Modules → If you didn’t take 501, start here · Week 2: Test your frame**.
-
-[Continue to Test an assumption and measure your starting point](501-bridge-test-baseline.html){.back-link}
+In Canvas, select **Next** to open [Draft problem frame Canvas Walkthrough](artifact:cis502-501-bridge-draft-problem-frame). Submit your Word draft there before opening Week 2.
