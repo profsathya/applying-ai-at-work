@@ -28,8 +28,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502 Sprint 3 check-in: First trial update. A short, dated note on where the first version stands, what it
-    suggests about the riskiest assumption and the help the learner wants. Later updates arrive as New Attempts.'
+  - 'CIS 502 Sprint 3 check-in: First trial update. Date your update. What did you learn about your riskiest assumption? What help do you need? Submit any later update as a New Attempt.'
   tasks:
   - id: trial-update
     kind: table
@@ -79,8 +78,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Incoming lead, paraphrased: asked who "call back" meant. I changed the sample entry to name the
-          person to call.'
+        example: 'Incoming lead (paraphrased): They weren’t sure whom to call. I changed the sample to say “call the donor about Friday pickup.”'
         avoid: Reporting a rehearsal as if it were real use. Say which one you saw.
     - id: assumption
       label: What it suggests about your riskiest assumption
@@ -119,6 +117,7 @@ guided_assignment:
   final_check:
   - I dated the update, distinguished a rehearsal or plan from real use, and named my next move.
   - I included a question for my instructor or said I can continue on my own.
+  - I left out names, including my own.
 allowed_extensions:
 - docx
 learning_goal: Distinguish what the current trial shows from what you still need to learn, and ask for useful help.
@@ -126,10 +125,12 @@ learning_goal: Distinguish what the current trial shows from what you still need
 
 # Own your progress · First trial update
 
-Open your **Draft solution design** at Step 3, row “What the test supports and leaves open,” and the most recent entry in your project log. Find the assumption you decided to watch. In week 5, use a few short answers to tell your instructor where you are. Flag any obstacle or safety concern. No separate meeting is required. This check-in is required, not counted in your grade. It is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Use your latest log entry to tell your instructor how the week 5 trial is going. What got in the way? Flag any safety concerns. This written check-in is required but doesn’t count toward your grade. You don’t need a separate meeting.
 
 ## Give your instructor a dated update
 
-Answer each row in a sentence or two. If nobody has used the version yet, say what is ready, what held up the trial and the next real occasion. When you report what someone said, write a labeled paraphrase and remove names. AI feedback is off for the two rows about people; check them with the list under the table.
+Look back at **Draft solution design**, Step 3, “What the test supports and leaves open.” What did you learn about the assumption you chose to watch? A sentence or two per row is enough. If nobody has used your version yet, say what’s ready, what held you up and when you can try it.
 
-Bring the exported `cis502-s3-first-trial-update.docx` to your feedback conversation. Keep each downloaded file. For your next dated update, edit the same draft and submit it as a New Attempt.
+Paraphrase what people said, label it as a paraphrase and leave out names. AI feedback is off for the two rows about people. Use the checklist under the table for those.
+
+Keep each copy of `cis502-s3-first-trial-update.docx` for feedback. To send another dated update, edit this draft and submit the new file as a **New Attempt**.

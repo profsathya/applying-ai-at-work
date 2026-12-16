@@ -30,7 +30,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502 Sprint 3, week 6: Here’s my first version. Compare the version with the week 4 design after the Dojo and human challenges. Separate what people did from what happened to the problem.'
+  - 'CIS 502 Sprint 3, week 6: Here’s my first version. Compare what you tried with the week 4 plan you reviewed with the Dojo and your instructor. Separate what people did from what happened to the problem.'
   tasks:
   - id: version-decision
     kind: response
@@ -42,7 +42,7 @@ guided_assignment:
     feedback_enabled: true
   - id: first-use
     kind: table
-    prompt: What happened when the version met real use?
+    prompt: What happened when someone tried it?
     instruction_section: Read your first trial note
     header_rows: 0
     bold_field_names: true
@@ -57,6 +57,7 @@ guided_assignment:
     rows:
     - id: occasion
       label: Occasion and date
+      display_question: When and where did you or someone else use it for a real task?
       cells:
       - text: 'Occasion and date
 
@@ -89,8 +90,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'One incoming lead read the card before asking anything. The other, paraphrased: said the card was
-          buried in the binder.'
+        example: 'One incoming lead read the card before asking anything. Second lead (paraphrased): The card was buried in the binder.'
         avoid: Describing what you hoped they would do instead of what they actually did.
     - id: outcome
       label: Outcome signal compared with your baseline
@@ -101,8 +101,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: Follow-ups fell from six in two shifts to four in two shifts, or three per shift to two. That
-          meets my prediction of two or fewer.
+        example: We used to get six follow-ups in two shifts. This time we got four. That’s two per shift, down from three. I predicted two or fewer per shift.
         avoid: Claiming the card was read because messages fell.
     - id: assumption
       label: Assumption signal
@@ -141,28 +140,31 @@ guided_assignment:
   - I described an observation, its limits and a next check.
   - I reported a real use, even one that went badly, or said that I have only a demo or rehearsal so far and named
     the next real occasion.
+  - I left out names, including my own.
 allowed_extensions:
 - docx
 ---
 
 # Here’s my first version
 
-Put the version you tried beside your **Draft solution design**, **First trial update** and project log. In week 6, your grade covers the plan and what you tried. Submit this file only, not your week 4 file again. Your instructor marks this Complete when each essential task has the required evidence. Otherwise, you’ll get an Incomplete with a written note on what to revise.
+In week 6, your grade covers both your plan and what you tried. Have **Draft solution design**, your **First trial update** and your project log handy. Turn in just this walkthrough. You don’t need to upload your week 4 file again.
 
 ## Identify one design decision
 
 Show the wording of your card, the steps of your routine or the part of your solution someone used. Describe it here, link to a copy your instructor can open or insert a redacted image into the DOCX after export.
 
-Name the need. What did the week 4 plan ask someone to do? Explain one decision you kept or changed after the Dojo challenge, the human review and the rough test. Show why it mattered in use. Keep this in your own words. Leave out names, quotes and private comments. Record any user reaction in the next step.
+What need were you trying to meet? What did your week 4 plan ask someone to do? Explain one decision you kept or changed after the Dojo challenge, your instructor’s review and the rough test. What difference did that decision make when you tried it?
 
-**For example**, a sample card whose next action said only “call back” left the incoming lead unsure whom to call. Naming the person in the action field gave them something to act on. That rehearsal explained the wording change; the next handoff tested whether anyone would find the card.
+Use your own words. Leave out names, quotes and private comments. Save people’s reactions for the next step.
+
+In the volunteer example, “call back” became “call the donor about Friday pickup” after a practice handoff. The next shift gave the volunteer a chance to check something else: would anyone find the card?
 
 ## Read your first trial note
 
 Use one dated entry from your log. If you couldn’t watch, use a record of the task with permission. Label paraphrases and remove names. AI feedback is off for “Who used it,” “What they did or said” and “Assumption signal.” Use the checklist under the table.
 
-Open **Draft solution design**, Step 3, “The two signals for the first real use.” Compare your result with the starting point and prediction. Separately, say whether the assumption held, failed or is still unclear. What did you see that makes you think so?
+Find “The two signals for the first real use” in Step 3 of **Draft solution design**. Compare your result with your baseline and prediction. Did your assumption hold up? Point to what you saw, even if you’re still unsure.
 
 At least once across Sprints 3 and 4, show what someone did or said in **real use**, including your own experience if you’re the only user. Include both comparisons above. Report it here or in **Here’s what I changed and why** at the end of week 8. A use that went badly counts. A demo or rehearsal does not. If you’ve only rehearsed, say what it showed, write “not used yet” in the use rows and name your next real occasion.
 
-Keep the version and this record for Sprint 4. A failed attempt can supply exactly the evidence you need to decide what to change.
+Save this file and the version you tried. You’ll use them in Sprint 4 to decide what to change or keep.

@@ -1,4 +1,5 @@
 """Release contracts for the two entry points to the same CIS 502 project."""
+from copy import deepcopy
 import io
 import json
 from pathlib import Path
@@ -11,7 +12,8 @@ import zipfile
 
 from canvas_sync.completion import completion_requirement_for
 from canvas_sync.hosted_html import discover_artifact_files, render_hosted_files
-from canvas_sync.schema import parse_frontmatter
+from canvas_sync.schema import parse_frontmatter, validate_guided_assignment
+from canvas_sync.walkthrough import render_walkthrough_body
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,11 +63,86 @@ class TestedFramePath(unittest.TestCase):
         self.assertEqual([task["id"] for task in config["tasks"]],
                          ["cost", "gap", "assumption", "baseline", "requirements"])
         self.assertTrue(all(task["feedback_enabled"] is False for task in config["tasks"]))
-        for text in ("restart brief", "Readiness Report", "No baseline yet?", "two to four needs"):
+        for text in ("Restart brief", "Readiness Report", "No baseline yet?", "two to four needs"):
             self.assertIn(text, body)
         _, _, first_version = self.items["heres-my-first-version"]
         self.assertIn("week 4 plan", first_version)
         self.assertIn("rough test", first_version)
+
+    def test_reflections_use_five_existing_questions_without_ai_or_an_extra_file(self):
+        questions = [
+            "What stuck with you, and what was hard?",
+            "Did AI help you do something you couldn’t have done on your own?",
+            "What did you bring that AI couldn’t?",
+            "What did you notice about how you work?",
+            "How did the pace and workload feel this sprint?",
+        ]
+        for sprint in range(1, 5):
+            slug = f"sprint-{sprint}-reflection"
+            _, fm, body = self.items[slug]
+            with self.subTest(slug=slug):
+                self.assertEqual(fm["artifact_id"], f"cis502-{slug}")
+                self.assertEqual(fm["title"], f"Sprint {sprint} Reflection")
+                self.assertEqual(fm["delivery_mode"], "guided_assignment")
+                config = fm["guided_assignment"]
+                self.assertTrue(config["independent_reflection"])
+                self.assertTrue(config["standalone"])
+                self.assertTrue(config["stacked_tables"])
+                self.assertEqual(config["export_filename"], f"cis502-s{sprint}-reflection.docx")
+                self.assertFalse(config.get("feedback_endpoint"))
+                task, = config["tasks"]
+                self.assertFalse(task["feedback_enabled"])
+                prompts = [row["cells"][0]["text"].splitlines()[0] for row in task["rows"]]
+                self.assertEqual(prompts, questions)
+                html = render_walkthrough_body(fm, "", {})
+                self.assertEqual(html.count('data-walk-answer="'), 5)
+                self.assertEqual(html.count('id="walk-download"'), 1)
+                self.assertNotIn('data-walk-feedback="', html)
+                self.assertNotIn("Your instructor marks Complete", html)
+                self.assertNotIn("Put any required evidence", html)
+                self.assertIn("How to complete this reflection", html)
+                self.assertNotIn("Canvas Walkthrough", html)
+                for phrase in ("without AI", "File Upload", "Submit Assignment", "including your own"):
+                    self.assertIn(phrase, html)
+                self.assertIn("artifact:cis502-welcome-to-cis-502", body)
+                self.assertIn("Sprint 5", body)
+        _, _, guide = self.items["pick-the-story-evidence"]
+        self.assertIn("Your Sprint 1–4 reflections and project log", guide)
+        self.assertIn("Don’t upload those files again", guide)
+        _, _, final = self.items["the-story-and-the-reflection"]
+        self.assertIn("Read your Sprint 1–4 reflections", final)
+        self.assertIn("don’t need to upload those notes again", final)
+
+    def test_independent_reflections_reject_ai_or_non_word_configuration(self):
+        _, fm, _ = self.items["sprint-1-reflection"]
+        self.assertEqual(validate_guided_assignment("reflection", fm), [])
+        for bad in ({"feedback_endpoint": "https://example.invalid/.netlify/functions/walkthrough-feedback"},
+                    {"submission_format": "pdf_from_document"}, {"presentation": "reading"}):
+            changed = deepcopy(fm)
+            changed["guided_assignment"].update(bad)
+            errors = validate_guided_assignment("reflection", changed)
+            self.assertTrue(any("independent_reflection" in error for error in errors), bad)
+
+        for target in ("task", "row"):
+            changed = deepcopy(fm)
+            task = changed["guided_assignment"]["tasks"][0]
+            item = task if target == "task" else task["rows"][0]
+            item["feedback_enabled"] = True
+            errors = validate_guided_assignment("reflection", changed)
+            self.assertTrue(any("independent_reflection" in error for error in errors), target)
+
+    def test_readiness_gap_and_direction_lead_to_the_same_week_one_check(self):
+        for slug, phrases in [
+            ("prepare-for-your-kickoff", ("Part 4: What I still need to learn", "Part 5: My direction", "Restart brief")),
+            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Missing files")),
+        ]:
+            for phrase in phrases:
+                self.assertIn(phrase, self.items[slug][2])
+        for slug in ["where-im-starting", "problem-frame-tested"]:
+            self.assertIn("artifact:cis502-welcome-to-cis-502", self.items[slug][2])
+        welcome = self.items["welcome-to-cis-502"][2]
+        self.assertIn("submit-a-canvas-walkthrough.mp4", welcome)
+        self.assertIn("Leave your name out", welcome)
 
     def test_active_maps_skip_the_archived_upload_even_on_partial_render(self):
         slug = "first-draft-of-the-plan"
@@ -117,8 +194,8 @@ class TestedFramePath(unittest.TestCase):
                                 input=json.dumps(config).encode(), capture_output=True, check=True)
         with zipfile.ZipFile(io.BytesIO(result.stdout)) as doc:
             text = " ".join(ET.fromstring(doc.read("word/document.xml")).itertext())
-        for part in ("Requirement fit (501 Section 4a or restart brief item 3)",
-                     "From 501 Section 4a or restart brief item 3",
+        for part in ("Requirement fit",
+                     "Which need from Problem frame, tested does each option meet, and which does it strain?",
                      "From my restart brief", "From my earlier frame"):
             self.assertIn(part, text)
         self.assertNotIn("Which 501 requirement it serves", text)

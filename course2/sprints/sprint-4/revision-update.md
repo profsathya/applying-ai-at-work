@@ -26,11 +26,11 @@ guided_assignment:
     avoid: Trap to avoid
   document_prefix:
   - 'CIS 502 · Sprint 4 required check-in: Own your progress · Revision update.'
-  - One dated occasion or obstacle, what it suggests about the riskiest assumption, and the next move.
+  - Give the date. What did the trial or obstacle tell you about your riskiest assumption? What will you try next?
   tasks:
   - id: update
     kind: table
-    prompt: What happened on this occasion, what does it suggest, and what will you do next?
+    prompt: How did the trial go? What will you try next?
     instruction_section: Take stock before feedback
     feedback_enabled: true
     bold_field_names: true
@@ -54,9 +54,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: Monday, week 7. No shift has used the card since the two week-5 shifts in Here’s my first version,
-          so I am reporting those. The next shift is Thursday.
-        avoid: Re-reporting your Sprint 3 occasion as if it were new, or a rehearsal reported as real use.
+        example: Monday, week 7. I’m looking back at the two shifts from week 5 in Here’s my first version. No one has used the card since then. Our next shift is Thursday.
+        avoid: Counting the same shift twice or calling a rehearsal real use.
     - id: happened
       label: What happened
       reports_on_people: true
@@ -81,8 +80,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: The wording works once the card is found. Whether leads find it is now the doubt. The assumption
-          held once and failed once.
+        example: The leads understood the card once they saw it. I thought both would find it before asking, but only one did.
         avoid: Treating fewer follow-up messages as proof that the card was read.
     - id: next
       label: Next move
@@ -93,15 +91,14 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Proposed: move the card to the binder cover for the next two shifts and note whether each lead
-          reads it before asking. Question: are two shifts enough before the week 8 report?'
+        example: 'I’d like to move the card to the binder cover and see if each lead reads it before asking. Would two shifts give us enough to go on for week 8?'
         avoid: Describing the proposed change as if it has already worked.
     criteria:
     - Tie a dated attempt or obstacle to what it suggests about the riskiest assumption.
     - Name a feasible next move, labeled as proposed until someone uses it, and any help you need.
   final_check:
   - I dated the update, named the occasion and version and said whether it is new since Here’s my first version.
-  - I paraphrased anyone else’s words and removed names.
+  - I paraphrased anyone else’s words and removed names, including my own.
   - I picked my next check or adjustment and identified any help I need.
 points: 0
 grading_type: pass_fail
@@ -113,12 +110,14 @@ learning_goal: Use one recent trial or obstacle to decide what to check next.
 
 # Own your progress · Revision update
 
-Open **Here’s my first version** (cis502-s3-first-version.docx) at Step 2, rows “Assumption signal” and “Next check,” and the most recent dated entries in your project log. Open **Draft solution design** if you need the original assumption and measure. This check-in is required, not counted in your grade. Your instructor marks it Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+In **Here’s my first version** (cis502-s3-first-version.docx), find “Assumption signal” and “Next check” in Step 2. Compare those rows with your latest log entries. Check **Draft solution design** if you need the original assumption and measure.
 
-Submit one update in week 7. No separate meeting is required. If there’s no new trial, say which earlier occasion you’re reviewing. Log any later use for your week 8 file.
+Turn in one written update in week 7. It’s required but doesn’t count toward your grade. You don’t need a meeting. If you haven’t had another trial, say which earlier one you’re reviewing. Record any later use in your log for week 8.
 
 ## Take stock before feedback
 
-Answer each row in a sentence or two. If you alone use the solution, describe your own action. If you report what someone said, write a labeled paraphrase and remove names. AI feedback is off for the row “What happened”; check it with the list under the table. If a Dojo exchange changed the test, mention your decision and keep the dated, anonymized exchange in your project log.
+Write a sentence or two per row. If you worked alone, describe what you did. Paraphrase what others said, label it as a paraphrase and leave out names. Use the checklist under the table for “What happened.” AI feedback is off for that row.
+
+Did a Dojo reply change how you tested your idea? Say what you decided. Remove identifying details and save the exchange and date in your log.
 
 Keep the downloaded file for **Here’s what I changed and why** in week 8. If you need help interpreting a result or finding a safe opportunity, ask in Canvas Inbox.

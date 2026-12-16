@@ -62,7 +62,7 @@ guided_assignment:
         response: true
       guidance:
         example: 'Binder card: the outgoing lead fills in two fields, next owner and next action, on a card in the handoff binder. Spoken handoff: at shift change both leads stand at the desk for two minutes while the outgoing lead names each open request and its next owner.'
-        avoid: Same fields in a different tool is one option, not two. A chat message with the card's two fields is the card in another medium, not a different response to the gap.
+        avoid: Counting the same idea twice. Moving the two fields from a card to a chat message doesn’t change how the handoff works.
     - id: source
       label: Where the idea came from
       cells:
@@ -80,12 +80,12 @@ guided_assignment:
         avoid: Treating an AI suggestion as checked. Until a source, observation or conversation confirms it, label it a possibility.
     - id: requirement
       label: Which 501 requirement it serves
-      display_label: Requirement fit (501 Section 4a or restart brief item 3)
-      display_question: From 501 Section 4a or restart brief item 3, which need does each option meet, and which does it strain?
+      display_label: Requirement fit
+      display_question: Which need from Problem frame, tested does each option meet, and which does it strain?
       cells:
       - text: 'Which 501 requirement it serves
 
-          Which requirement from Section 4a does it meet, and which does it strain?'
+          Which requirement from your tested Problem Frame does it meet, and which does it strain?'
       - text: ''
         response: true
       - text: ''
@@ -150,7 +150,7 @@ guided_assignment:
         response: true
       guidance:
         example: The spoken handoff lets the incoming lead ask a question on the spot. With the card, she has to work from what the outgoing lead wrote.
-        avoid: Saying nothing is lost. Every choice gives something up; name it so a reader can see the trade.
+        avoid: Skipping what the other option does better. With a spoken handoff, for example, the next lead can ask a question right away.
     - id: resources
       label: What you have to try it
       cells:
@@ -180,6 +180,7 @@ guided_assignment:
   - I compared at least two genuinely different options and said where each came from and how I checked it.
   - I named the requirement that decided my choice, what I give up and the resources I have.
   - I recorded my baseline with its unit, or when and how I will get one.
+  - I left out names, including my own.
 points: 50
 grading_type: pass_fail
 allowed_extensions:
@@ -193,13 +194,13 @@ Open **Problem frame, tested**. Use the needs you checked, including any you cha
 
 ## Compare two or three options
 
-Give each option a short name. Two are enough. Leave the third column blank unless you have a third option.
+Give each option a short name. If you have two, leave the third column blank.
 
 For each, name a source or observation you checked in your setting, your field or another field. Label unchecked AI suggestions. If you describe what someone said, label it as a paraphrase and leave out names before requesting feedback.
 
-Each option should be a different response to the same gap. In the fictional handoff, an incoming lead needs to see who owns the next action, while the outgoing lead has little time to write. A paper order slip described by a café worker suggested a two-field binder card. A neighboring volunteer group suggested a second option: a standing two-minute spoken handoff at shift change. A chat message with the card's two fields would not be a third option. It is the card in another tool.
+In the volunteer handoff example, the incoming lead needs to know who’s handling each request. The outgoing lead has little time to write. A café worker’s order slip gave the volunteer one idea: a binder card with two fields. A nearby volunteer group gave them another: spend two minutes talking through open requests at shift change. Sending the same two fields in a chat message would still be the first idea.
 
-In **Requirement fit**, name one need each option meets and one it strains. Who benefits and who takes on extra work? Use the needs you updated in **restart brief item 3** or **501 Section 4a**.
+In **Requirement fit**, name one need each option meets and one it strains. Who benefits and who takes on extra work? Use the needs you updated in **Requirements and tradeoff** in your Restart brief or **501 Section 4a**.
 
 ## Choose a direction
 
@@ -207,6 +208,6 @@ Which requirement tipped the decision? Explain what you give up by choosing this
 
 Copy your week 2 baseline with its unit and time period, or your dated observation. If you switched problems, explain why and use the new starting point. Still missing evidence? Say when and how you’ll get it. Don’t invent a count.
 
-The volunteer chose the card because the binder and two willing leads were already there, and it kept writing to two fields. Choosing it gives up the chance to ask the outgoing lead a question on the spot. Three follow-up messages per shift gives the pair a starting measure. Whether the next lead will actually read the card is the question they take into week 4.
+The volunteer chose the card. They already had a binder and two leads willing to try it. Filling in two fields would be quick, but the incoming lead would lose the chance to ask a question on the spot. Right now, the lead sends three follow-up messages per shift. In week 4, the volunteer needs to check whether the next lead will even see the card.
 
-Submit the exported Word file in **Options and direction** in Sprint 2. The filename still starts with `cis502-s1`. Keep a copy for your plan.
+Turn in the Word file here in **Options and direction**, Sprint 2, even though the filename starts with `cis502-s1`. Keep a copy for your plan.

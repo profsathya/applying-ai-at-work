@@ -20,7 +20,7 @@ guided_assignment:
   presentation: walkthrough
   criteria_open: false
   stacked_tables: true
-  feedback_availability: Get AI feedback is available on evidence rows only. Use the checklists for your story and reflection.
+  feedback_availability: You can ask for AI feedback on the evidence rows only. Review your story and reflection with the checklists.
   purpose: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
@@ -29,8 +29,7 @@ guided_assignment:
     avoid: Trap to avoid
   document_prefix:
   - 'CIS 502 · Sprint 5 graded submission: The story and the reflection.'
-  - Part 1 is the story of one real use (written, or a recording link) with a captioned evidence index. Part 2
-    is the learner’s own reflection.
+  - Part 1 includes your written story or a link to your recording and a captioned evidence index. Part 2 is your own reflection.
   tasks:
   - id: story
     kind: response
@@ -75,10 +74,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Photo of the binder cover. Shows the two-field card on the cover, with next owner and next action
-          readable. Supports: an incoming lead can find the card without opening the binder. Inserted after export.'
-        avoid: Claiming a photo shows the card was read. A photo shows where something is; a tally or an observation
-          shows use.
+        example: 'Photo of the binder cover. You can read the next owner and next action without opening the binder. Inserted after export.'
+        avoid: Saying the photo proves a lead read the card. You’d need an observation or a tally for that.
     - id: piece-two
       label: Piece 2
       cells:
@@ -91,9 +88,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Shift tally from my project log. Shows six follow-ups in two shifts before the card, four with
-          it inside the binder, three with it on the cover, and both leads reading it on the cover. Supports: leads
-          read the card once it moved; the cause of the drop is unclear. Inserted after export.'
+        example: 'Shift tally from my log. I counted follow-ups over two shifts at a time. We had six before the card, four with it inside the binder and three with it on the cover. Both leads read it on the cover. I can’t tell what caused the drop. Inserted after export.'
         avoid: Calling the drop in follow-ups proof that the card caused it.
     - id: piece-three
       label: Piece 3 (optional)
@@ -107,8 +102,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Dated note, week 7, incoming lead (paraphrase, name removed). Shows she saw the next owner as she
-          picked up the binder. Supports: the card was usable during a real shift. Written in this row.'
+        example: 'Week 7 note, incoming lead (paraphrased, name removed): She saw who was responsible as she picked up the binder. She could use the card during a real shift. Written in this row.'
         avoid: A third item that repeats what the first two already show.
     criteria:
     - Each row names the item, the detail it shows and the one claim that detail supports.
@@ -119,7 +113,7 @@ guided_assignment:
     reports_on_people: true
     self_check:
     - 'Write it yourself. Say what changed, what is still open and what your stakeholder said, or what you noticed as the only user.'
-    prompt: Part 2 · What judgment was yours?
+    prompt: Part 2 · What did you decide, and why?
     instruction_section: Reflect in your own words
     criteria:
     - Say what changed, what is still open and what your stakeholder said (or what you noticed as the only user).
@@ -131,7 +125,7 @@ guided_assignment:
     written in its row.
   - My reflection explains a decision that was mine, a tradeoff, where my ideas came from, a moment AI and I differed
     or I changed course, and what I would take on next.
-  - I checked that my instructor has access to any linked files, paraphrased other people’s words and removed private details.
+  - I checked access to any linked files, paraphrased other people’s words and removed private details, including my own name.
 allowed_extensions:
 - docx
 learning_goal: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
@@ -139,19 +133,23 @@ learning_goal: Tell an evidence-backed story of the solution in use and explain 
 
 # The story and the reflection
 
-Open your own outline, the version you tried, your project log and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx). You will use the same evidence twice. First, show a reader what happened. Then explain a decision that mattered. Submit **one DOCX** with both parts by the end of week 10. Your instructor marks it Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Turn in **one DOCX** with both parts by the end of week 10. Have your own outline, the version you tried, your project log and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx) handy. Use the same evidence to tell the story in Part 1 and explain a decision in Part 2.
 
 ## Show the solution in context
 
-Start with your own outline. Introduce the problem, who experienced it and your starting measure from week 2. Compare your week 4 prediction with what happened, or explain why you can’t. Take the reader through one actual use of the solution. What did the user do or say? What changed or failed? Give the outcome your evidence supports and one limit. A sole user can report their own real use. If you include what someone said, paraphrase it and remove names. AI feedback is off for the story and the reflection because they report on other people; check them with the list under each box.
+Who had the problem? Use your outline to describe what you saw in week 2 and what you predicted in week 4. Walk your reader through one time someone used your solution. What did they do or say? If you were the only user, describe what you did.
 
-Write the story here, or enter the full link to your short recorded story and a sentence telling the viewer what to watch. Store the recording on a drive you already use, give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. A filename alone will not give your reader access.
+Compare the result with your starting measure and prediction, or explain why you can’t. What did you learn, even if the idea didn’t work? What’s one thing the evidence can’t tell you?
+
+Paraphrase what people said, label it as a paraphrase and leave out names. Use the checklist under each box to review your story and reflection. AI feedback is off for both to protect the people you write about.
+
+Write your story here, or paste the full link to your recording and say what to watch for. For a recording, use a drive you already have. Keep the link restricted and check that your instructor is listed as a viewer. A filename alone won’t open the recording.
 
 ## Build the evidence index
 
-Choose two or three items that support the story. In each row, name the item, say what detail it shows and name the one claim that detail supports. Then show the reader how to see it:
+Choose two or three items. For each one, point out a detail and say which claim it supports. Then tell your reader where to find it:
 
-- **A screenshot, photo or demo still:** after you download the DOCX, insert the redacted image next to its row and write “inserted after export” in its row.
+- **A screenshot, photo or demo still:** write “inserted after export” in the row. Add the redacted image next to it in the Word file after you download it.
 - **A video or longer demo:** paste the link to the file you shared with your instructor.
 - **A count or a short note:** write the relevant data in the row itself.
 
@@ -159,17 +157,17 @@ If you have two pieces, leave the third row empty.
 
 ## Reflect in your own words
 
-Read your Sprint 1–4 reflections and find one decision you can trace to a dated note. Use that moment to explain your thinking. **Write this part yourself, without AI.** You don’t need to upload those notes again. In a few short paragraphs, cover:
+Read your Sprint 1–4 reflections. Find one decision you can trace to a dated note. You don’t need to upload those notes again. **Write this part yourself, without AI.** Use a few short paragraphs to answer these questions:
 
-1. What changed, and what is still open.
-2. What your stakeholder said along the way, paraphrased. If you were the only user, what you noticed in your own use.
-3. A moment when you and AI saw things differently, or when you changed course. What did you notice, and what did you decide?
-4. A tradeoff: where things pulled in different directions, between people or between your own needs, and how you decided.
-5. Where your ideas came from, and how you combined what you learned from people, AI and your own experience.
-6. What you would take on next.
+1. What changed? What’s still open?
+2. What did your stakeholder tell you? Paraphrase their response. If you worked alone, what did you notice?
+3. When did you disagree with AI or change course? What did you notice and decide?
+4. Which needs were hard to meet at the same time? What tradeoff did you make?
+5. Where did your ideas come from? How did you combine what you learned from people, AI and your own experience?
+6. What would you take on next?
 
-In the volunteer project, one lead missed the card inside the binder. That observation explains why its maker moved the card to the cover; the count alone would leave the choice unexplained. Earlier, the Dojo suggested adding an instructions field, and the maker rejected it to keep the card quick to fill in at the end of a shift. Find the equivalent decision in your own work.
+In the volunteer project, one lead missed the card inside the binder. That’s why the volunteer moved it to the cover. The message count alone wouldn’t explain that choice. The Dojo had suggested adding instructions, but the volunteer wanted to keep the card quick to fill in at the end of a shift. Which decision in your project needs that kind of explanation?
 
 Use the checklist under the box to review your reflection.
 
-After exporting, open the DOCX and check that the story, evidence index and reflection travel together. Insert any remaining images and save the file before uploading it. Keep this copy as your portfolio record.
+Open the downloaded Word file. Check for your story, evidence index and reflection. Add any missing images and save before you upload. Keep a copy for your portfolio.
