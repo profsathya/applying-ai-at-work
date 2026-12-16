@@ -1,70 +1,65 @@
 ---
-purpose: Spec for the CIS 502 on-ramp, the one or two Canvas modules shown only to students who enter 502 without 501; what it contains, what it is compressed from, its one graded item and its Self-check lines, and what Jeremy's generator should build from
-status: v0.1, 15 December 2026 (Leslie with Claude, from Proposed arc v2 weeks 1 and 2 and the 502 build brief week 2 record; for the team's 11:45 check-in)
-depends_on: CIS 502 Sprint Planning, Proposed arc v2 (Leslie, draft) tab, rows 6 and 7; course2/design/502-build-brief.md (PR #320), section 2 week 2 record and section 3 exemplar moves; course1/design/sprint-1-self-checks.md (v0.4.1); course1/design/sprint-2-self-checks.md (v0.6); course1/design/self-check-guide.md
+purpose: Spec for the CIS 502 on-ramp, the one Canvas module shown only to students who enter 502 without 501; what it produces, its four items, where each is cut from in 501, the pass standard that gates Sprint 1, and what Jeremy builds from it
+status: v0.2, 16 December 2026 (Leslie with Claude; shape agreed with Leslie 16 December after the 15 December team meeting; replaces the two-module v0.1 of 15 December)
+depends_on: course1/sprints/sprint-14 (First frames walkthrough, Dojo Lab test widen choose, Problem Frame); course1/dojo/dojo-labs.txt; course1/design/sprint-1-self-checks.md (v0.4.1); course2/design/502-build-brief.md (PR #320), sections 3, 6, 7; team meeting 15 December (on-ramp after Sprint 0, pass or no pass, gates Sprint 1)
 ---
 
 # CIS 502 on-ramp
 
-## What it is and who sees it
+## What it is
 
-Two weeks of problem-finding and framing at the front of CIS 502, for students who enter without CIS 501. Shown only to them through Canvas "Assign To" (Clare and Tacey's plan, 14 December). Students who completed 501 never see it and start at Sprint 1 of the regular 502.
+One module, after Sprint 0 and before Sprint 1, shown only to students who enter 502 without 501 (Canvas "Assign To"). It produces one thing: a Problem Frame that a person has read and passed. Sprint 1 does not open for these students until it passes.
 
-The team's position, which the pages say plainly: this path is not recommended for students who want the certificate. It is the full 502 plus two weeks of condensed 501 in ten weeks, and they still have to take the full 501 later. The on-ramp exists so a student who stays in 502 anyway has a problem to work on.
+It is 501 Sprint 1 with the middle taken out. What is kept: finding a problem, framing two or three, the Dojo Lab that tests and widens them, and the Problem Frame. What is left out: the Sprint 1 introduction pages, the separate Brainstorm and Get underneath pages, the concept check, and the reflection. Testing the frame (a person, what exists, the riskiest assumption, a count) is not in the on-ramp; it is Sprint 1 week 2 of the main course, for everyone.
 
-What the on-ramp has to produce, because regular 502 Sprint 1 starts from it: a Problem Frame; two to four requirements; one person who feels the problem and what they said; one thing that already exists and where it falls short; the riskiest assumption and what was found; a baseline count. That is the list regular 502 pages point at (build brief, section 5).
+The pages say the load plainly: this is the full 502 plus this module, and the certificate still needs the full 501 later. The team does not recommend this path for students who want the certificate; the module exists so a student who stays in 502 anyway has a problem to work on.
 
-## Shape
+## The whole course, both kinds of student
 
-Two modules, one per week. One zero-point check-in, one graded item, one required 15-minute check-in. Nothing else.
+| | Took 501 | Did not take 501 |
+|---|---|---|
+| Sprint 0 | Welcome, set up the 502 Dojo, "how I like to work" note, book check-ins. Nothing graded. | Same. |
+| On-ramp | Not shown. | This module. Ends in a Problem Frame, pass or no pass. Sprint 1 opens when it passes. |
+| Sprint 1, weeks 1 to 2 | Return to the problem and do the next step from the Readiness Report; then test the frame (graded, week 2); required check-in. | Same pages. Week 1's "do your next step" is "do your first check" for them; the five moves are listed on that page for both groups. |
+| Sprints 2 to 5 | As built. | Same. |
 
-| Week | Module | Student does | Hands in |
-|---|---|---|---|
-| 1 | On-ramp 1: Find and frame a problem | Frames two or three problems from their own work or life in a short table. One Dojo Lab, test, widen, choose: the Dojo pushes on each frame and widens the field; the student picks one and names a backup. | Own your progress (0 points): First frames and my pick. The frames as a Word file, which one, which is the backup, why. |
-| 2 | On-ramp 2: Is it worth solving? | One question, four places. Ask one person who feels it. Look at one thing that already exists, outside the chat. Name what has to be true, pick the one most likely to be false, go and look. Take the count. Update the frame, give a verdict (pursue, or switch to the backup), write two to four requirements. | Graded (50 points): Problem Frame, tested. Then book the required check-in: is this worth solving? |
+Two changes to the main course follow from this: the week 2 "Problem frame, tested" page asks students to paste their frame, updated, which it does not yet do; and the Sprint 0 "restart brief" is retired, since this module replaces it.
 
-Week 1 is 501 Sprint 1 in one week. Week 2 is 501 Sprint 2 (Dig, What exists, taking stock), the one conversation from Sprint 3, and the requirements from Sprint 5 section 4a, in one week with one question. The 501 Sprint 5 synthesis is left out; after two weeks there is nothing to synthesize.
+## The four items
 
-## What to build each module from
+| # | Item | Type | What the student does | Hands in | Cut from |
+|---|---|---|---|---|---|
+| 1 | On-ramp: start here | Page | Why this module exists (you need a problem before 502 can start), what it produces, the load it adds, how it is graded (pass or no pass; Sprint 1 opens when it passes). Half a page of "words this course uses": a problem says who does not know, cannot do, or has to redo what; a requirement says what any solution must do, not which one; confirmed means you saw it or heard it from the person it is about, inferred means you believe it but have not checked; risk means how likely the answer you least want is, not how bad it would be. One line pointing forward: in Sprint 1 you will pick one thing to check about this problem first. | Nothing | 501 Sprint 5 intro, "Sprint 5 Concepts" (requirement, confirmed and inferred), in course voice already; the problem definition from the First frames record, line 2 |
+| 2 | First frames | Canvas walkthrough, 0 points, required, Word file | Card 1, find your problems: list five or six snags from the last two weeks at work, at home, or in your community (what did you redo, wait for, or not know), then mark the two or three where someone pays a cost. Cards 2 to 4, frame them: the seven-part frame table for each, Part 3c left out. Per-card checks as in 501: Part 2 says what is going wrong and for whom; Part 5 is the changed situation, not a fix; Part 3a and 3b name people and costs; Part 4 says how it is handled now and where that stops working; Part 6 lists assumptions with part and who. | The frames | 501 `first-frames-walk-through.md` (two or three frames, not three; Part 3c removed). Card 1 from 501 Brainstorm your list and Get underneath, one card, and Jeremy's restart brief "Still choosing a problem?" text |
+| 3 | Dojo Lab: test, widen, choose | Dojo Lab page, 0 points, required, transcript | The 501 lab as is. Paste the frames; the Dojo tests each (round 1 watches for a Part 2 condition or cause-as-fact, an unattached cost, a Part 4 with no failure point); widens (round 2); the student chooses one and names a backup (round 3, with the viability questions); close. Transcript submitted. | The transcript | 501 `dojo-lab-test-widen-choose.md` and the brief in `dojo-labs.txt`, unchanged except the 502 Dojo runs it and "name a backup" is said in the close |
+| 4 | Problem Frame | Canvas walkthrough, pass or no pass, required, Word file; gates Sprint 1 | Step 1: which problem and why, the four questions, including the runner-up. Step 2: the frame pasted whole, all seven parts in your own words, updated after the Dojo, 3c blank. Step 3: what changed because of the Dojo and what convinced you, and one suggestion you turned down and why. | The frame | 501 `problem-frame.md`, unchanged except the standing instruction (pass or no pass, gate) and the pass standard below |
 
-Compress, do not rewrite. The 501 pages below are approved and in the course voice. Each on-ramp page should be derived from them by cutting, with the exemplar moves from the build brief section 3 kept (direct opening, what you need, where to look, a sample in the running example, points on the lines, standing instruction with the pass mark and gate).
+Running example: whichever the main course uses (currently a shop worker packing pickup orders). The on-ramp should not introduce a second one.
 
-Module 1, Find and frame a problem:
-- `course1/sprints/sprint-14/first-frames-walk-through.md`. Keep the seven-part frame table and the per-card tests. Cut to two or three frames required (501 asked for three). Cut Part 3c entirely (it is filled in week 2 here, not Sprint 2). The Self-check lines carry over trimmed: complete frames; Part 2 says what is going wrong and for whom; Part 5 describes fixed without a fix; Part 3a and 3b name people and costs; Part 4 says how it is handled and where that stops working; Part 6 lists assumptions with part and who. Points can stay as in 501 since this is a check-in, not graded.
-- `course1/sprints/sprint-14/dojo-lab-test-widen-choose.md` and the brief in `course1/dojo/dojo-labs.txt`. Keep the three-part page (conversation, transcript, update) and the brief's rounds. Add "name a backup" to the close round. The 502 Dojo runs it; the brief goes into the 502 course document.
-- `course1/sprints/sprint-14/problem-frame.md`, Step 1 only (which problem and why, with the runner-up), as the check-in's questions. Steps 2 and 3 are not needed; the frame itself is pasted in week 2.
+## Pass standard for the Problem Frame
 
-Module 2, Is it worth solving?:
-- `course1/sprints/sprint-16/dig-into-your-assumptions-walk-through.md`. Cut to one assumption: what has to be true for this to be a problem worth solving, which is most likely to be false, go and look, what you found. Carry the 501 grading findings onto the page: an example of an assumption about the problem versus a detail inside it; "how risky" asked as "how likely is the answer that would end this."
-- `course1/sprints/sprint-16/what-exists-and-what-it-means.md`, Step 2 and the "go and look" paragraph added in PR #286. Cut to one thing that exists, with the three examples of looking (a product: its website, help pages, reviews; a practice: ask someone who does it; a resource: open it).
-- `course1/sprints/sprint-16/stakeholder-conversation-canvas-walkthrough.md`, the conversation notes task only. Cut to one person, what they said it costs them, in their words. "Or who would know" for solo problems.
-- `course1/sprints/sprint-16/problem-frame-is-it-worth-pursuing.md`. Keep the verdict with reasons and "switch to the backup" as a full answer. Keep the updated frame pasted whole with Part 3c filled.
-- `course1/sprints/sprint-9/integrated-problem-document-canvas-walkthrough.md`, Section 4a only: two to four requirements, each saying what any solution must do or must not break, none naming a tool or a fix, each marked confirmed or inferred.
-- Baseline: new, one paragraph. One count or a short log of how things stand today, dated. It is the first entry of the build log that regular 502 Sprint 1 starts.
+Pass or no pass, no points. The 501 Problem Frame Self-check lines stay on the page as the self-check, trimmed to the four below. Pass when all four hold. Read for meaning, as in 501: if the idea is there in the student's own words, it holds.
 
-One running example through both modules: Sam and the household budget, from the build brief section 4, which already has the week 1 frames (budget, garage, long meeting) and the week 2 checks.
+1. Step 1 answers which problem, why, and what the runner-up is. (501 line 1)
+2. The frame is pasted whole, all seven parts in the student's own words, with Part 3c blank. (501 line 3)
+3. Part 2 says what is going wrong and for whom: someone who does not know, cannot do, or has to redo something. Not a task, a wish, a solution, or a bare complaint. (First frames line 2, the 501 common miss)
+4. Step 3 says what changed because of the Dojo and what convinced the student, or why nothing changed. (501 line 5)
 
-## The graded item: Problem Frame, tested, 50 points
+Not in the pass standard: whether every Step 3 change shows in the frame (501 line 4), the turned-down suggestion (line 6), and course fit (line 2). Those go in the comment, not the gate.
 
-From the build brief section 2 (proposed, for Leslie and Melisa's read). Gate: no frame, or no requirements, is not a pass.
+No pass: the student gets the comment, fixes the frame, and resubmits. Sprint 1 stays closed until it passes. A student who cannot get a frame to pass after two tries books a check-in; that is the signal to switch to the backup or to 501.
 
-| # | On the page | Pts | 3 rung (pts) | 1 rung (pts) | Rank | Tag |
-|---|---|---|---|---|---|---|
-| 1 | Your Problem Frame is pasted whole and brought up to date after the week's four checks, with Part 2 saying what is going wrong and for whom. | 10 | The frame is there but unchanged by anything you found, or Part 2 names a condition or a cost without what someone cannot do or has to redo. What did this week change in it? (7) | Several parts missing, or Part 2 is a task, a wish, or a solution. (2) | 4 | completeness |
-| 2 | You talked to one person who feels the problem, or who would know, and wrote down what they said it costs them, in their words. | 10 | A person is named and talked to, but what they said is summarized in your words or carries no cost. Their words are the evidence. (7) | No one asked, or "I will ask later." (2) | 2 | honesty |
-| 3 | You looked at one thing that already exists for this problem, outside the chat, and said what it does and where it falls short for the people in your frame. | 8 | Something named without what you saw, or seen without where it falls short. Say where you looked and what it told you. (6) | Nothing looked at, or only what AI said about it. (2) | 5 | honesty |
-| 4 | You named what has to be true for this to be a problem worth solving, picked the one most likely to be false, went and looked, and said what you found. | 12 | The list is there and one is picked, but it is picked for how bad it would be rather than how likely, or nothing was done to find out. Riskiest means most likely to be false. Go and look at that one. (8) | Assumptions about details inside the problem only, or none that could end it, or no pick. (3) | 1 | judgment |
-| 5 | You wrote two to four requirements, each saying what any solution must do or must not break, drawn from what the person said and where what exists falls short, with none naming a tool or a fix. | 10 | Requirements are there but one names a solution, or none traces to the person or the gap. Say what any solution must do, and leave how open. (7) | Requirements are solutions, or fewer than two. (2) | 3 | judgment |
+Who reads them: the on-ramp frames arrive in the first two weeks from up to 29 students. They are short. One reader per frame, an AI first pass against the four lines, and a human read of every no-pass and every borderline.
 
-Total 50. Passing 35. Partial on every line gives 35. The verdict and the baseline are on the page and not scored (the verdict is the check-in's subject; the baseline is scored in regular Sprint 1 as "where the metric stands today"). Rungs only, read for meaning, as in 501.
+## What Jeremy builds from this
 
-## The check-in
+1. The module, after Sprint 0, Assign To newcomers only, with items 1 to 4 above in that order. Item 4 is a prerequisite for the Sprint 1 module.
+2. Items 2, 3, and 4 by compressing the named 501 pages, keeping their moves (direct opening, what you need, per-card checks, sample, standing instruction).
+3. Item 1 by lifting the 501 Sprint 5 concepts paragraphs and adding the problem definition and the risk line.
+4. In the main course: the paste-your-frame task on "Problem frame, tested"; the five moves listed on the week 1 page for both groups; retire the restart brief.
 
-Required, 15 minutes, booked from the week 2 page into standing office hours: is this a problem worth solving? The frame, what the person said, the riskiest assumption. A switch to the backup is a fine outcome and cheap here. This is the one place a human sees the problem before the student starts building on it; 501 showed viability gets decided here.
+## Open
 
-## Open for the team
-
-1. Does week 1 fit in one week for someone who has never framed a problem? 501 gave it two. If not, the on-ramp is three weeks and the student's 502 is that much longer.
-2. The load: these students do the full 502 plus this. The on-ramp page says so plainly, and Tacey's message to students should too, before they choose this path.
-3. Who grades the on-ramp item, and does it count toward the 502 grade or sit beside it? It is 50 points in the arc; if 502's five graded items are already the course grade, this is either a sixth or a required pass-fail.
-4. Whether the 501 completer and any 502 students who skip the on-ramp need a one-page "what the on-ramp produced" so regular Sprint 1 pages can point at it for everyone.
+1. One week or two. If most students arrive without a problem in mind, two. The shape does not change either way.
+2. Whether 29 frames in the first fortnight get a human read each, or an AI first pass with humans on the no-passes. The team's grading capacity decides.
+3. Whether the Sprint 1 week 1 check-in is where a weak-but-passed frame gets caught, or whether the on-ramp needs its own. The spec assumes Sprint 1's.
