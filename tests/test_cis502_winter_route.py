@@ -20,8 +20,10 @@ MANIFEST = COURSE / "manifests/production.json"
 PRACTICE = COURSE / "review/catch-up"
 SPRINT0 = ("welcome-to-cis-502", "your-path-through-cis-502", "set-up-your-502-dojo",
            "prepare-for-your-kickoff", "schedule-a-15-minute-check-in", "personalize-your-ai-coach")
-WEEK1 = ("501-bridge-find-a-problem", "501-bridge-listen-to-stakeholders", "501-bridge-revise-your-frame")
-WEEK2 = ("501-bridge-test-baseline", "501-bridge-define-requirements", "501-bridge-readiness-review")
+WEEK1 = ("501-bridge-find-a-problem", "501-bridge-listen-to-stakeholders", "501-bridge-revise-your-frame",
+         "501-bridge-draft-problem-frame")
+WEEK2 = ("501-bridge-test-baseline", "501-bridge-define-requirements", "501-bridge-readiness-review",
+         "501-bridge-tested-problem-frame")
 WEEK_TITLES = ("If you didn’t take 501, start here · Week 1: Frame a real problem",
                "If you didn’t take 501, start here · Week 2: Test your frame")
 RETIRED = ("frame-the-problem", "check-what-you-know")
@@ -60,7 +62,7 @@ class WinterRoute(TestCase):
             fm, body = parse_frontmatter(path)
             cls.items[fm["slug"]] = (path, fm, body)
 
-    def test_two_modules_enter_before_sprint_one_without_a_new_lock_or_grade(self):
+    def test_only_two_newcomer_modules_have_order_and_no_new_counting_grade(self):
         self.assertEqual(json.loads(MANIFEST.read_text())["instance"]["course_id"], 286)
         home = yaml.safe_load((COURSE / "homepage.yaml").read_text())
         order = [m["sprint"] for m in sorted(home["modules"], key=lambda m: m.get("order", m["sprint"]))]
@@ -73,18 +75,40 @@ class WinterRoute(TestCase):
                            if fm["sprint"] == number and fm["type"] != "module_header")
             self.assertEqual([fm["slug"] for _, fm in pages], list(expected))
             self.assertEqual([pos for pos, _ in pages], list(range(2, len(expected)+2)))
-            for _, fm in pages:
-                self.assertEqual(fm["type"], "page")
-                self.assertEqual(fm.get("submission_type", "none"), "none")
-                self.assertIn(fm["completion_requirement"], ("none", "must_view") if number == 0 else ("none",))
-                self.assertFalse({"due", "due_at", "unlock_at", "lock_at", "points"} & fm.keys())
+            for pos, fm in pages:
+                self.assertFalse({"due", "due_at", "unlock_at", "lock_at"} & fm.keys())
+                if number in (6, 7) and pos == 5:
+                    self.assertEqual(fm["type"], "assignment")
+                    self.assertEqual(fm["submission_type"], "file_upload")
+                    self.assertEqual(fm["allowed_extensions"], ["docx"])
+                    self.assertEqual(fm["completion_requirement"], "must_submit")
+                    self.assertEqual(fm["points"], 0)
+                    self.assertEqual(fm["grading_type"], "pass_fail")
+                    self.assertTrue(fm["omit_from_final_grade"])
+                    guide = fm["guided_assignment"]
+                    self.assertTrue(guide["standalone"])
+                    self.assertEqual(guide["presentation"], "walkthrough")
+                    self.assertEqual(guide["export_filename"], "cis502-restart-brief.docx")
+                    self.assertTrue(all(t["feedback_enabled"] is False for t in guide["tasks"]))
+                else:
+                    self.assertEqual(fm["type"], "page")
+                    self.assertEqual(fm.get("submission_type", "none"), "none")
+                    self.assertIn(fm["completion_requirement"], ("none", "must_view") if number == 0 else ("must_view",))
+                    self.assertNotIn("points", fm)
         for _, fm, _ in self.items.values():
-            self.assertFalse({"prerequisite_modules", "module_unlock_at", "require_sequential_progress"} & fm.keys())
+            if fm["slug"] not in {"501-bridge-week-1", "501-bridge-week-2"}:
+                self.assertFalse({"prerequisite_modules", "module_unlock_at", "require_sequential_progress"} & fm.keys())
         for n, title in enumerate(WEEK_TITLES, 1):
             header = self.items[f"501-bridge-week-{n}"][1]
             self.assertEqual(header["title"], title)
             self.assertEqual(header["module"], title)
             self.assertEqual(header["type"], "module_header")
+            self.assertTrue(header["require_sequential_progress"])
+            self.assertEqual(header.get("prerequisite_modules", []), [] if n == 1 else ["cis502-501-bridge-week-1"])
+            self.assertNotIn("module_unlock_at", header)
+        counting = [fm for _, fm, _ in self.items.values() if fm["type"] == "assignment"
+                    and fm.get("publish", True) and fm.get("points", 0) and not fm.get("omit_from_final_grade")]
+        self.assertEqual(len(counting), 5)
 
     def test_returning_and_newcomer_reviews_remain_distinct(self):
         route = self.items["your-path-through-cis-502"][2]
@@ -103,14 +127,19 @@ class WinterRoute(TestCase):
         self.assertIn("kickoff is optional", kickoff)
         self.assertIn("nothing to upload", kickoff)
         self.assertIn("written feedback", kickoff)
-        review = self.items[WEEK2[-1]][2]
-        for phrase in ("Canvas **Inbox**", "only the person", "Don’t send it to a group",
-                       "or attach a redacted copy", "Revise", "Ready for Sprint 1", "same thread",
-                       "before the reviewer clears you", "backup reviewer"):
+        review = self.items[WEEK2[2]][2]
+        for phrase in ("**submission comments**", "Don’t send a second copy in Inbox",
+                       "Revise", "Ready for Sprint 1", "not a decision", "backup reviewer"):
             self.assertIn(phrase, review)
-        wait, ready = review.split("## Once you're cleared")
-        self.assertNotIn("artifact:cis502-return-to-your-problem", wait)
-        self.assertIn("artifact:cis502-return-to-your-problem", ready)
+        draft = self.items[WEEK1[-1]][2]
+        self.assertIn("this same document", draft)
+        self.assertIn("as soon as you submit", draft)
+        tested = self.items[WEEK2[-1]][2]
+        self.assertIn("one updated Word document", tested)
+        self.assertIn("it doesn’t clear your frame", tested)
+        self.assertIn("update the same file and resubmit here", tested)
+        self.assertIn("before you use it in the shared project", tested)
+        self.assertIn("don’t use the frame in your Sprint 1 project until", self.items["return-to-your-problem"][2])
 
     def test_bridge_teaches_both_candidate_frames_and_a_real_current_practice(self):
         lesson = self.items[WEEK1[0]][2]
@@ -138,13 +167,14 @@ class WinterRoute(TestCase):
         slugs = (*SPRINT0, *WEEK1, *WEEK2, "return-to-your-problem")
         fake_ids = {slug: 80000+i for i, slug in enumerate(slugs)}
         st = {"artifacts": {self.items[slug][1]["artifact_id"]: {
-            "canvas_type": "page", "canvas_module_item_id": fake_ids[slug], "canvas_page_url": slug
+            "canvas_type": self.items[slug][1]["type"], "canvas_module_item_id": fake_ids[slug], "canvas_page_url": slug
         } for slug in slugs}}
         with TemporaryDirectory() as tmp:
             out = Path(tmp)
             render_hosted_files(MANIFEST, out, [self.items[s][0] for s in slugs], state=st)
             folder = out / "deanza/course2"
-            page = {s: Page(folder / "activities" / (s + ".html")) for s in slugs}
+            section = lambda s: "assignments" if self.items[s][1]["type"] == "assignment" else "activities"
+            page = {s: Page(folder / section(s) / (s + ".html")) for s in slugs}
             home = Page(folder / "home.html")
 
             def assert_native(source, dest):
@@ -155,26 +185,37 @@ class WinterRoute(TestCase):
             assert_native(home, SPRINT0[0])
             assert_native(page[SPRINT0[1]], "return-to-your-problem")
             assert_native(page[SPRINT0[1]], WEEK1[0])
-            assert_native(page[WEEK2[-1]], "return-to-your-problem")
+            assert_native(page[WEEK1[2]], WEEK1[-1])
+            assert_native(page[WEEK2[2]], WEEK2[-1])
+            assert_native(page[WEEK2[2]], "return-to-your-problem")
+            assert_native(page["return-to-your-problem"], WEEK2[-1])
+            assert_native(home, WEEK1[-1])
+            assert_native(home, WEEK2[-1])
 
             html = (folder / "home.html").read_text()
             self.assertLess(html.index(WEEK_TITLES[0]), html.index(WEEK_TITLES[1]))
             self.assertLess(html.index(WEEK_TITLES[1]), html.index("Sprint 1 · Choose a direction"))
             for a,b in ((SPRINT0[0], SPRINT0[1]), (SPRINT0[1], SPRINT0[2]),
-                        (WEEK1[0], WEEK1[1]), (WEEK1[1], WEEK1[2]), (WEEK1[2], WEEK2[0]),
+                        (WEEK1[0], WEEK1[1]), (WEEK1[1], WEEK1[2]),
                         (WEEK2[0], WEEK2[1]), (WEEK2[1], WEEK2[2])):
                 self.assertIn("data-native-canvas-navigation", (folder / "activities" / (a+".html")).read_text())
                 self.assertTrue(any(l.get("href")==b+".html" and "back-link" in l.get("class","")
                                     for l in page[a].links))
-            self.assertIn("restart-brief-template", page[WEEK2[-1]].ids)
-            self.assertIn("review-checklist", page[WEEK2[-1]].ids)
-            for slug in (*WEEK1, *WEEK2):
+            self.assertIn("restart-brief-template", page[WEEK2[2]].ids)
+            self.assertIn("review-checklist", page[WEEK2[2]].ids)
+            for slug in (*WEEK1[:3], *WEEK2[:3]):
                 body = (folder / "activities" / (slug + ".html")).read_text()
                 self.assertNotIn("<textarea", body)
                 self.assertNotIn("walkthrough-feedback", body)
                 self.assertNotIn("<form", body)
                 for asset in page[slug].media:
                     self.assertTrue((folder / "activities" / asset["src"]).is_file(), asset)
+            for slug in (WEEK1[-1], WEEK2[-1]):
+                body = (folder / "assignments" / (slug + ".html")).read_text()
+                self.assertIn("Download as Word document", body)
+                self.assertIn("cis502-restart-brief.docx", body)
+                self.assertIn("Start Assignment", body)
+                self.assertIn("Submit Assignment", body)
 
     def test_videos_preserve_cis501_captions_and_add_a_clearance_example(self):
         for new, old, name in MEDIA:

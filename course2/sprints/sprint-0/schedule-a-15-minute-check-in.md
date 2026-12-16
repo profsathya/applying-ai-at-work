@@ -19,7 +19,7 @@ Open **Inbox** in Canvas and compose a message. Choose **CIS 502**, then select 
 
 ## Readiness review for the 501 catch-up route only
 
-After the two catch-up modules, follow [Get your readiness review](artifact:cis502-501-bridge-readiness-review). Send one private, redacted brief and wait for **Ready for Sprint 1**. Written review is enough. If the reviewer asks for changes, reply in the same thread with the evidence they need. The optional kickoff doesn’t count for this review.
+Follow [Get your readiness review](artifact:cis502-501-bridge-readiness-review) and upload your revised brief to the final Week 2 assignment. Wait for **Ready for Sprint 1** in its submission comments. If the reviewer asks for changes, update the same Word file and resubmit there. You don’t need an appointment or a separate Inbox copy.
 
 ## Two required reviews in the shared course
 

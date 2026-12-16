@@ -9,7 +9,7 @@ position: 3
 publish: true
 learner_labels: true
 page_presentation: reading
-completion_requirement: none
+completion_requirement: must_view
 ---
 
 # Listen where the problem happens
@@ -24,9 +24,18 @@ Find a person who has dealt with the problem you framed. Ask about one real occa
 
 ## Write section 2: People and constraints
 
-List the roles of the person who feels the cost, whoever does the current workaround, and whoever sets limits or can give permission. These may overlap. For each, note one need or constraint and whether you’ve confirmed it. Choose someone directly affected to contact first and note a backup. If the problem mainly affects you, ask someone who knows the routine to check what you’re missing. Mark your own experience separately from what they know. Ask the person who sets the limits if an observation or use of a record needs permission. A colleague’s willingness to talk doesn’t authorize access to other people’s records.
+Who sees a part of the problem you don’t? List roles, not names. One person can fit more than one row.
 
-> **Repair desk example.** The incoming volunteer needs to know which repairs to pick up. The outgoing volunteer has very little time to write when the desk is busy. The coordinator sets the rules for who can see customer details. The first two claims are guesses until checked. The coordinator can confirm the access rule, but can’t tell you exactly what an incoming volunteer experienced last Thursday.
+| Ask yourself | At the repair desk |
+|---|---|
+| Who feels the cost? | The incoming volunteer stops to find the next owner. |
+| Who could change the routine? | The outgoing lead decides what to cover at handoff. |
+| Who sets a limit? | The coordinator decides which parts of a slip volunteers may see. |
+| Who might disagree with my frame? | A regular volunteer may know where else to find the owner. |
+
+For each role, note one need or limit. Mark what’s confirmed and what you’re guessing. Who can answer the question that would most change your frame?
+
+Start with someone directly affected and pick a backup. If you’re the one affected, ask someone who knows the routine what you might be missing. Ask whoever sets the limits before observing or checking a record. A yes to a conversation is not permission to see private records.
 
 ## Ask about the last time
 
@@ -36,13 +45,21 @@ Tell the person you’re learning how the routine works. Ask for a short convers
 2. “What did you do next, and what did it cost you?” Listen for concrete effort rather than guesses about what other people did.
 3. “What do I need to understand before I check this again?” Listen for limits, the roles you missed and who can authorize a change.
 
-**Check your question:** “Would a shared app solve the missing slips?” steers the answer. “How did you find out whose turn it was?” gives them room to tell you the slip wasn’t missing at all.
+**Try it.** “Would a tracker help?” suggests an answer. How could you find out whether a blank slip even matters?
+
+> “Walk me through how you found out whose turn it was.” They might point to another record you didn’t know about.
 
 ## Capture the evidence, not the whole conversation
 
-Write the date, role and how you heard from them. Paraphrase what they reported, then write your interpretation on a separate line. Update the map: what changed, what stayed the same and what still needs a check? Leave names, private messages and employer files out of the brief and out of AI chats.
+Note the date, role and how you heard from the person. Separate what they reported from your interpretation. Which of these lines can you support?
 
-If you don’t hear back, follow up once or ask your backup. Use authorized observation time while waiting. If you still have no safe way to hear from someone affected, note the blocker and consider the backup problem. Don’t replace the conversation with an imagined person, an AI answer or a request that hasn’t been answered.
+> **Jan 21, incoming volunteer, in person (paraphrased).** I had to ask twice about one repair before I could get started.
+>
+> **My guess.** The outgoing volunteer was too rushed to fill in the slip.
+
+The first line tells you what the incoming volunteer reported about their own experience. To check the second, you need another source. Update the relevant roles in your note. Leave names, private messages and work files out of your brief and AI chats.
+
+No reply? Follow up once or ask your backup. Use permitted observation time while waiting. If you can’t safely reach someone, note the blocker and consider your backup problem. An unanswered request or an AI response can’t stand in for a real exchange.
 
 In Canvas, select **Next** to open **Use evidence to revise your frame**. No **Next**? Find it in the Week 1 **If you didn’t take 501, start here** module.
 

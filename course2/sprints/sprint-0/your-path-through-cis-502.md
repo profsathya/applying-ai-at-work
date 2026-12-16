@@ -28,12 +28,12 @@ Bring your **Readiness Report** (Parts 4 and 5), **Integrated Problem Document**
 
 ### I haven’t passed CIS 501 and I’m staying in 502
 
-Open **If you didn’t take 501, start here** in **Modules**. Set aside about two weeks (about **6–8 hours of active work** plus time to reach someone and get a reply). Keep one Restart brief in your private log.
+Open **If you didn’t take 501, start here** in **Modules**. Set aside about two weeks (about **6–8 hours of active work** plus time to reach someone and get a reply). Keep one **Restart brief** in your private log. You’ll build it a section at a time.
 
-1. **Week 1 · Frame a real problem.** [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem), choose a backup and ask someone who deals with it.
-2. **Week 2 · Test your frame.** Check an assumption outside the chat, record a starting measure and say what any solution needs to do. Start with [Test an assumption and measure your starting point](artifact:cis502-501-bridge-test-baseline). The last page shows how to send the brief for private review.
+1. **Week 1 · Frame a real problem.** [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem), keep a backup and ask someone affected by your first choice about the last time it happened. Finish by submitting your draft brief as a Word file.
+2. **Week 2 · Test your frame.** Check an assumption outside the chat, record a starting measure and say what any solution needs to do. Start with [Test an assumption and measure your starting point](artifact:cis502-501-bridge-test-baseline). Update the same Word file and submit it at the end of Week 2 for instructor review.
 
-Wait for **Ready for Sprint 1** from a human reviewer. If they ask you to revise, fix the evidence and reply in the same thread. After clearance, reuse the dated work in the shared walkthroughs. The optional kickoff is not the readiness review.
+**Pause your project work after Week 2.** Wait for **Ready for Sprint 1** from your reviewer before using the brief, even if Canvas shows **Next**. Check your Week 2 assignment comments for the decision. If you get **Revise**, update the same brief and resubmit there. The optional kickoff is not the readiness review.
 
 ## How do I fit it in?
 
@@ -48,7 +48,7 @@ This section runs **January 18 through March 26, 2027**. It’s self-paced. The 
 | 4 · Revise it | Mar 1–14 | Mar 1–14 |
 | 5 · Tell the story | Mar 15–26 | Mar 15–26 |
 
-**Catching up?** Request your readiness review as soon as the brief is ready. Allow time for a reply or revision. After clearance, book or request the two [shared sprint reviews](artifact:cis502-schedule-a-15-minute-check-in) as you reach them. You’ll reuse your evidence rather than starting over.
+**Catching up?** Submit your Week 2 brief for review as soon as it’s ready. Allow time for a reply or revision. Once cleared, [request your Sprint 1 review](artifact:cis502-schedule-a-15-minute-check-in) early and plan ahead for the Sprint 2 review. Reuse the evidence you’ve gathered.
 
 **Joining late?** Start when you have access. You can write down a problem you’re allowed to observe before you can open Canvas. If you can’t access 502 or you’re waiting for review, use the course contact you were given to ask for access or help adjusting your pace. Keep your evidence private; don’t send it to an unverified address. Plan for the same March 26 finish and leave time for a real trial.
 

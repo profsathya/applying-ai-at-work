@@ -8,7 +8,7 @@ module: 'If you didn’t take 501, start here · Week 2: Test your frame'
 position: 3
 publish: true
 submission_type: none
-completion_requirement: none
+completion_requirement: must_view
 learner_labels: true
 page_presentation: reading
 learning_goal: 'Use evidence to define what a solution must do and pick one gap to investigate next.'
@@ -20,17 +20,24 @@ Open **Requirements and tradeoff** and **Readiness and next check** in your Rest
 
 ## Write requirements without picking a fix
 
-A **requirement** says what any workable solution must achieve or protect. “Use a shared tracker” names a tool. “The incoming lead can name the next owner of each open order before taking new work” tells you how to judge a tracker or any other option.
+A **requirement** says what any solution must do. “Use a tracker” names a tool. “The incoming volunteer can name the next owner before taking new work” tells you how to judge a tracker or any other option.
 
-1. Write two to four requirements. For each, name the observation, permitted record or stakeholder role behind it. Mark **confirmed** or **inferred**. If the desired timing or limit hasn't been checked, flag it instead of inventing a threshold.
-2. Describe one tradeoff. Who benefits, who would carry extra work, and what would you need to protect? Add a line under **Who and cost** in your frame about what fixing the gap would ask of people. You can point to that line here. If it’s only a likely tradeoff, say what you’ll ask to verify it.
-3. Compare the current routine and, if available, one other real practice or earlier attempt against your requirements. State one thing each already does and one gap it leaves. If you couldn't verify another real attempt, say what you checked and where you would look next. Don't pick a solution yet.
+Write two to four requirements. For each, ask: How could I tell if it’s met? What did I see or hear that makes it matter? Mark the need **confirmed** or **inferred**. Don’t invent a time limit nobody has checked.
 
-> **Example · Community repair desk**
->
-> A written slip travels with each order, but it didn't show the next owner on two of eight open orders. A verbal reminder sometimes fills that gap; the incoming lead said they can't count on overlapping shifts. A solution needs to identify the next owner by the handoff. It also shouldn't make the outgoing lead record the same detail twice. The second need is inferred: ask the shift lead what would feel like duplicate work. More information could save the incoming lead time while adding work for the outgoing lead.
+**Try it.** If you handed someone the current slip, could they tell who should act next? Could you tell whether the outgoing lead had to write the same thing twice?
 
-**Check your reasoning:** Could two different approaches meet your requirements? If not, you may have written an option instead of a requirement. Replace the tool name with what a person would need to see or do.
+| What the repair desk needs | Written slip | Verbal reminder |
+|---|---|---|
+| The incoming volunteer can identify the next owner at handoff. | Not always. Two of eight slips had no name. | Misses shifts that don’t overlap. |
+| The outgoing lead writes each detail only once. | Unknown. Where else do they write it? | No extra writing, but both people have to be there. |
+
+The incoming volunteer described having to stop and ask. That supports the first need. The second is a guess until we ask the outgoing lead. **Unknown** tells you where to look next.
+
+Check each need against the current routine and, if available, another practice you verified. If you couldn’t verify a second practice, say where you looked and what you’d check next.
+
+## Who would take on more work?
+
+A second record might save the incoming volunteer time but make the outgoing lead write the same name twice. Add what fixing the gap would ask of people to **Who and cost**. In **Requirements and tradeoff**, point to that line. If the tradeoff is a guess, say how you’ll check it.
 
 ```video
 {"src":"assets/sprint-4-welcome-v2.mp4","title":"From CIS 501: Close the learning gap (44 seconds)","captions":"assets/sprint-4-welcome-v2.vtt"}
@@ -40,11 +47,13 @@ This CIS 501 clip introduces a learning gap: something you need to find out befo
 
 ## Decide what you know enough to carry forward
 
-Choose **ready**, **ready with a condition**, or **not ready yet** for your own verdict. Say which evidence moved your decision. This is your recommendation, not clearance to start Sprint 1. A condition can describe a limit to work within; a missing stakeholder perspective, usable baseline or permission may mean you need to revise first.
+In **Readiness and next check**, choose **ready**, **ready with a condition**, or **not ready yet**. What evidence tipped your decision? Your verdict isn’t clearance to start Sprint 1.
 
-Pick one gap that matters next. Explain which part of the frame or requirement depends on it. Choose a direction: read up, investigate what's already out there, talk to someone, watch and measure, or try something small with permission. Write whom or what you’ll check, a realistic next occasion, and what would confirm or challenge your answer. Use another person, occasion or source to check it rather than asking AI to validate its own output.
+Pick the gap most likely to change your decision. What depends on it? You could read up, investigate an existing practice, talk to someone, watch and measure, or try something small with permission. Name a source and occasion, then say what would change your mind. An AI answer can’t verify itself.
 
-In the repair example: “Ready with a condition: the first Sprint 1 check needs to include a busy shift. I don't know whether writing the owner adds work people can't spare. On the next Saturday handoff, I'll ask the outgoing lead where they already write ownership, then compare their answer with where the lead actually records ownership during the handoff, with permission. I'll revise the constraint if there is already a place to record it and time to use it.”
+> **Ready with a condition.** Two of eight slips didn’t name an owner, but both handoffs were quiet. I need to see whether that’s a problem on busy shifts.
+>
+> **Watch and measure.** With permission, I’ll repeat the count on Saturday and ask the outgoing lead where they write the name. If every slip names someone but people still ask, I’ll check whether they can find that name.
 
 In Canvas, select **Next** to open **Get your readiness review**. If you don't see **Next**, find it under **Modules** in catch-up Week 2.
 
