@@ -307,16 +307,16 @@
       "canvas_payload_hash": "a6ee6db85756770fffa29c91a8221175ac9bffa7bc036e09d4911499a96c54c6",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "14d1d59a03e2cb416798b28305d8d5c9bc9ee3113f36a02f3c42aef75ac6b38e",
-      "hosted_hash": "baccde08b0755fc66073810ab595ff22e5732f2a3d6b22e7956db8f04a555282",
-      "hosted_last_rendered": "2026-12-16T03:36:49+00:00",
+      "content_hash": "22d219af6fb3e4d262d5f7c774df0a041f24f05f8cd3d1484db33b0d05a91f69",
+      "hosted_hash": "359b5727f999af574de6b2dd863242bbf9a907274b2e073938a75d4b95c0b300",
+      "hosted_last_rendered": "2026-12-16T22:52:11+00:00",
       "hosted_path": "course2/activities/compare-ways-to-close-the-gap.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/compare-ways-to-close-the-gap.html",
-      "last_pushed": "2026-12-16T03:36:49+00:00",
+      "last_pushed": "2026-12-16T22:52:11+00:00",
       "local_path": "course2/sprints/sprint-2/compare-ways-to-close-the-gap.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-draft-solution-design": {
       "artifact_id": "cis502-draft-solution-design",
@@ -328,17 +328,17 @@
       "canvas_payload_hash": "7d8090e0bda55bd88b2bb5d24b14b1b5c2da33e0bed9111c58c6dbd724815b72",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "23ba89f77f20acef6ed5616755e991c62edabd453f6aee0e843422a509b3395f",
+      "content_hash": "5926e210be22c2fcd35c791d1db7df81cd72fe64411ffc42ce3a7510dee6f6c8",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "8f12e9c2593ae9fbe5c6eb93f84935737e26eb1059a071cde829852d58555ee5",
-      "hosted_last_rendered": "2026-12-15T22:03:40+00:00",
+      "hosted_hash": "10696d678cdba4dd02f7f1ee78f1025ceea85a6f471724d9b272e62f6a87bdec",
+      "hosted_last_rendered": "2026-12-16T22:52:12+00:00",
       "hosted_path": "course2/assignments/draft-solution-design.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/draft-solution-design.html",
-      "last_pushed": "2026-12-15T22:03:40+00:00",
+      "last_pushed": "2026-12-16T22:52:12+00:00",
       "local_path": "course2/sprints/sprint-2/draft-solution-design.md",
       "position": 6,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "977b35f9847436ce6324bca5d0a45f3975f81a13"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-first-draft-of-the-plan": {
       "artifact_id": "cis502-first-draft-of-the-plan",
@@ -429,17 +429,17 @@
       "canvas_payload_hash": "6b3bc5ac538d70fd5c32d3d03ab8aaed104765a4aec646f76d74963717f65bb9",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "76f278714c5eca3aac5cc0ac666ec64d689929619ed26f5a81d2b7031bd8dc70",
+      "content_hash": "0a9c86ea46de1ceab87acf6e23284f12015239479df6f456a4b5cb8b5fab50e8",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "672f7b9e2087d5a1d07e1cb1186b0964591958cc72e2f5540e1f5e3815e42528",
-      "hosted_last_rendered": "2026-12-15T22:03:44+00:00",
+      "hosted_hash": "add2b1da064e66d97f0af1a21f51d19d30077f7ac04361193954d03036645991",
+      "hosted_last_rendered": "2026-12-16T22:52:13+00:00",
       "hosted_path": "course2/assignments/heres-my-first-version.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/heres-my-first-version.html",
-      "last_pushed": "2026-12-15T22:03:44+00:00",
+      "last_pushed": "2026-12-16T22:52:13+00:00",
       "local_path": "course2/sprints/sprint-3/heres-my-first-version.md",
       "position": 5,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "977b35f9847436ce6324bca5d0a45f3975f81a13"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-options-and-direction": {
       "artifact_id": "cis502-options-and-direction",
@@ -451,17 +451,17 @@
       "canvas_payload_hash": "747bd618ce96b938fa4bce919a863a00e614deeb72f6e354708348eebf8e396f",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "8c4f14d582c8b20207ac60baca313de29aecdac3535bad7a81cfaed288fb83d9",
+      "content_hash": "330671c9ff3e0e8bdab4c5de363d2952167dff6b9a5e0ec8a29b3849c939d817",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "3505f3b4509f3030c0d08ffd6a9b68eb8162a1e5c29832dbef5f68a27d320a54",
-      "hosted_last_rendered": "2026-12-15T23:35:25+00:00",
+      "hosted_hash": "a28b5621626be4db05ae1814cdda03f308e219de663e46c27046b18584f03a7e",
+      "hosted_last_rendered": "2026-12-16T22:52:12+00:00",
       "hosted_path": "course2/assignments/options-and-direction.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/options-and-direction.html",
-      "last_pushed": "2026-12-15T23:35:25+00:00",
+      "last_pushed": "2026-12-16T22:52:12+00:00",
       "local_path": "course2/sprints/sprint-2/options-and-direction.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-own-your-progress-first-trial-update": {
       "artifact_id": "cis502-own-your-progress-first-trial-update",
@@ -594,17 +594,17 @@
       "canvas_payload_hash": "ca6923c4fc94cef6740935d63ae84b706a029b1f249293404b7b5bfc3d886855",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "fa94392c5fefff39e4cca863ddc3e0129ea69002f60eb176b51ee2066ebb35cc",
+      "content_hash": "a9123d4156707751cc7b337f1a578c95b0a963133e4c007cb8ad08ab58e2597b",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "c849b77378c3c9681a57ae350ffcbe6d83ea2f0b2ecdd4bbc96abc23daa6c704",
-      "hosted_last_rendered": "2026-12-16T03:36:47+00:00",
+      "hosted_hash": "00ca3d33a4c39afbb36109d5e588384ed1adb1a9a7015b86770d10bc5bf13143",
+      "hosted_last_rendered": "2026-12-16T22:52:10+00:00",
       "hosted_path": "course2/assignments/problem-frame-tested.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/problem-frame-tested.html",
-      "last_pushed": "2026-12-16T03:36:47+00:00",
+      "last_pushed": "2026-12-16T22:52:10+00:00",
       "local_path": "course2/sprints/sprint-1/problem-frame-tested.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-return-to-your-problem": {
       "artifact_id": "cis502-return-to-your-problem",
@@ -658,16 +658,16 @@
       "canvas_page_url": "schedule-a-15-minute-check-in",
       "canvas_payload_hash": "0a7d78ea6742b0b8e0b41ac698ce3fc7692cccc1f6a67e1c6c4ce6626ae9a9d1",
       "canvas_type": "page",
-      "content_hash": "f15a4f55356d11b6102fb0be7c8e46585cddc50d92bfe29a2e7c3232fdd840bc",
-      "hosted_hash": "569221e77d06209e757ff9ed18d22d630e6b04367c5d24f490599016b15855ba",
-      "hosted_last_rendered": "2026-12-16T17:12:24+00:00",
+      "content_hash": "481e893f1c3e0cd483ca9f2ce07d25f4359e576ee5cf9ed7a0878e6f3030dfac",
+      "hosted_hash": "cca063483f06ebbfe3d1d1b9179bd722838fb7201e71831cf48269a5959ddaef",
+      "hosted_last_rendered": "2026-12-16T22:52:10+00:00",
       "hosted_path": "course2/activities/schedule-a-15-minute-check-in.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/schedule-a-15-minute-check-in.html",
-      "last_pushed": "2026-12-16T17:12:24+00:00",
+      "last_pushed": "2026-12-16T22:52:10+00:00",
       "local_path": "course2/sprints/sprint-0/schedule-a-15-minute-check-in.md",
       "position": 6,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "1fbcf2a61ecf97e508929bb4ab266a5b5227d6c1"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-set-up-your-502-dojo": {
       "artifact_id": "cis502-set-up-your-502-dojo",
@@ -825,17 +825,17 @@
       "canvas_payload_hash": "f2c136541d3295644496f97931f157f1d313c2b9ad76082f7935d762907f95ac",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "c259e0744c080dd39b395886e2934e2b7a5349099d287183d4c06f2421f33d41",
+      "content_hash": "ffeeb4b730990235be33aa2dcaddade09e03eb3ddd8c2d1fcb79b45c814a9abf",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "72f93daca4aaa6958a4daede21cc3de660f502cc4f008e612590d4d57d30f334",
-      "hosted_last_rendered": "2026-12-15T22:03:49+00:00",
+      "hosted_hash": "7127d586f0ded39f6c3729c50bed45dc25aef3a87101850905fb165e590deac6",
+      "hosted_last_rendered": "2026-12-16T22:52:14+00:00",
       "hosted_path": "course2/assignments/the-story-and-the-reflection.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/the-story-and-the-reflection.html",
-      "last_pushed": "2026-12-15T22:03:49+00:00",
+      "last_pushed": "2026-12-16T22:52:14+00:00",
       "local_path": "course2/sprints/sprint-5/the-story-and-the-reflection.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "977b35f9847436ce6324bca5d0a45f3975f81a13"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-try-the-first-version": {
       "artifact_id": "cis502-try-the-first-version",
@@ -884,17 +884,17 @@
       "canvas_payload_hash": "cda3bbb45860c39867a72cee96a7768ce43d2c0776001e43ee0d4e5ef8a84910",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "82b7fb439adce96a18b99360e567fa96fd6ff545f9845ff6c50ce1d22dbc5007",
+      "content_hash": "50b97373f9d2bacc6bff402e14abac25b33e0f1901f6e4d8fb9759280302465e",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "a39ea61d682cef10a6b858196e203008fe71faeb1a666fd6cc6a80ee7812d1c4",
-      "hosted_last_rendered": "2026-12-15T22:03:48+00:00",
+      "hosted_hash": "6e0cbc5292878d45aebbceb23f587fe54a4de9796a8a70beb97a5861b22edb15",
+      "hosted_last_rendered": "2026-12-16T22:52:14+00:00",
       "hosted_path": "course2/assignments/what-i-changed-and-why.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/what-i-changed-and-why.html",
-      "last_pushed": "2026-12-15T22:03:48+00:00",
+      "last_pushed": "2026-12-16T22:52:14+00:00",
       "local_path": "course2/sprints/sprint-4/what-i-changed-and-why.md",
       "position": 5,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "977b35f9847436ce6324bca5d0a45f3975f81a13"
+      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
     },
     "cis502-where-im-starting": {
       "artifact_id": "cis502-where-im-starting",
@@ -946,5 +946,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-16T17:12:43+00:00"
+  "last_sync": "2026-12-16T22:52:14+00:00"
 }
