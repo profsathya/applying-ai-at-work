@@ -38,18 +38,19 @@ Running example: whichever the main course uses (currently a shop worker packing
 
 ## Pass standard for the Problem Frame
 
-Pass or no pass, no points. The 501 Problem Frame Self-check lines stay on the page as the self-check, trimmed to the four below. Pass when all four hold. Read for meaning, as in 501: if the idea is there in the student's own words, it holds.
+Pass or no pass, no points. The 501 Problem Frame Self-check lines stay on the page as the self-check, trimmed to the five below. Pass when all five hold. The gate is a threshold the course can use: a frame that is whole and well written but about a problem the student cannot work on does not pass. Read for meaning, as in 501: if the idea is there in the student's own words, it holds.
 
 1. Step 1 answers which problem, why, and what the runner-up is. (501 line 1)
 2. The frame is pasted whole, all seven parts in the student's own words, with Part 3c blank. (501 line 3)
 3. Part 2 says what is going wrong and for whom: someone who does not know, cannot do, or has to redo something. Not a task, a wish, a solution, or a bare complaint. (First frames line 2, the 501 common miss)
 4. Step 3 says what changed because of the Dojo and what convinced the student, or why nothing changed. (501 line 5)
+5. The problem is one the student can work on in this course: someone pays a cost the student has seen or heard about, the student can reach that person, and there is a routine the student could safely try changing by week 8. Not a wish, not a complaint about something they cannot touch, not something only other people could change. (501 line 2, course fit, made specific to 502; Leslie, 16 December: in 501 viability was not scored because a thin problem cost only a thin frame; here it costs ten weeks of building, and the on-ramp is the last cheap place to say no.)
 
-Not in the pass standard: whether every Step 3 change shows in the frame (501 line 4), the turned-down suggestion (line 6), and course fit (line 2). Those go in the comment, not the gate.
+Not in the pass standard: whether every Step 3 change shows in the frame (501 line 4) and the turned-down suggestion (line 6). Those go in the comment, not the gate.
 
 No pass: the student gets the comment, fixes the frame, and resubmits. Sprint 1 stays closed until it passes. A student who cannot get a frame to pass after two tries books a check-in; that is the signal to switch to the backup or to 501.
 
-Who reads them: the on-ramp frames arrive in the first two weeks from up to 29 students. They are short. One reader per frame, an AI first pass against the four lines, and a human read of every no-pass and every borderline.
+Who reads them (Leslie, 16 December): a person reads every frame as it comes in; there is no choice about that. Five lines on a two-page frame is a ten-minute read. The team sets a rota so that frames arriving in the same fortnight do not all land on one reader. An AI first pass against the five lines can draft the comment but does not decide the pass.
 
 ## What Jeremy builds from this
 
@@ -61,5 +62,4 @@ Who reads them: the on-ramp frames arrive in the first two weeks from up to 29 s
 ## Open
 
 1. (Settled, Leslie, 16 December.) The on-ramp takes as long as it takes; there is no set week count. The start-here page says the ten-week clock does not wait: every week spent here is a week off the build, which is one more reason to take 501 instead. The team expects, and hopes, few students choose this path.
-2. Whether 29 frames in the first fortnight get a human read each, or an AI first pass with humans on the no-passes. The team's grading capacity decides.
-3. Whether the Sprint 1 week 1 check-in is where a weak-but-passed frame gets caught, or whether the on-ramp needs its own. The spec assumes Sprint 1's.
+2. The reading rota: who takes the next frame as they arrive.
