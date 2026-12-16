@@ -1,6 +1,6 @@
 ---
 purpose: Spec for the CIS 502 on-ramp, the one Canvas module shown only to students who enter 502 without 501; what it produces, its four items, where each is cut from in 501, the pass standard that gates Sprint 1, and what Jeremy builds from it
-status: v0.2, 16 December 2026 (Leslie with Claude; shape agreed with Leslie 16 December after the 15 December team meeting; replaces the two-module v0.1 of 15 December)
+status: v0.2, 16 December 2026 (Leslie with Claude; shape agreed with Leslie 16 December after the 15 December team meeting; no set length, the module takes as long as it takes; replaces the two-module v0.1 of 15 December)
 depends_on: course1/sprints/sprint-14 (First frames walkthrough, Dojo Lab test widen choose, Problem Frame); course1/dojo/dojo-labs.txt; course1/design/sprint-1-self-checks.md (v0.4.1); course2/design/502-build-brief.md (PR #320), sections 3, 6, 7; team meeting 15 December (on-ramp after Sprint 0, pass or no pass, gates Sprint 1)
 ---
 
@@ -60,6 +60,6 @@ Who reads them: the on-ramp frames arrive in the first two weeks from up to 29 s
 
 ## Open
 
-1. One week or two. If most students arrive without a problem in mind, two. The shape does not change either way.
+1. (Settled, Leslie, 16 December.) The on-ramp takes as long as it takes; there is no set week count. The start-here page says the ten-week clock does not wait: every week spent here is a week off the build, which is one more reason to take 501 instead. The team expects, and hopes, few students choose this path.
 2. Whether 29 frames in the first fortnight get a human read each, or an AI first pass with humans on the no-passes. The team's grading capacity decides.
 3. Whether the Sprint 1 week 1 check-in is where a weak-but-passed frame gets caught, or whether the on-ramp needs its own. The spec assumes Sprint 1's.
