@@ -9,16 +9,16 @@
       "canvas_page_url": "decide-what-needs-to-change",
       "canvas_payload_hash": "7fbc64a6dac609d4731c8504dc447f448b1992a747fba550f79cc86b506e02f6",
       "canvas_type": "page",
-      "content_hash": "4927b7d42710d395548e08cafd9a2aff84ec128867e8ce21ce613648bb7c23a1",
-      "hosted_hash": "60a480269db6b9e39aa8ca0744d8f8515099a2d8fd80881a11b1c80423517ed9",
-      "hosted_last_rendered": "2026-12-15T23:35:33+00:00",
+      "content_hash": "04fb73f8ca06b90e0646a5bbca89575c6e10cd925392267ae4f99154b593238e",
+      "hosted_hash": "beb4f677b2adca9b663b785169eb8bb879da413082cd0cb26f48340cb77296b1",
+      "hosted_last_rendered": "2026-12-16T03:36:51+00:00",
       "hosted_path": "course2/activities/501-bridge-define-requirements.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-define-requirements.html",
-      "last_pushed": "2026-12-15T23:35:33+00:00",
+      "last_pushed": "2026-12-16T03:36:51+00:00",
       "local_path": "course2/sprints/sprint-7/501-bridge-define-requirements.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-501-bridge-find-a-problem": {
       "artifact_id": "cis502-501-bridge-find-a-problem",
@@ -29,16 +29,16 @@
       "canvas_page_url": "find-a-problem-worth-solving",
       "canvas_payload_hash": "708b953d63b09d050f0becf3d0d25b3c66ef10a1a6c2976f31e90c272c85f36b",
       "canvas_type": "page",
-      "content_hash": "a6f78896ed827caf0223d98da3d8923eea2e474d40473171333d03971e4cdd0a",
-      "hosted_hash": "06b4362a14b81c74f6bc695307203b80040ea0f871e2ab102f139bfd4aa008d3",
-      "hosted_last_rendered": "2026-12-15T23:35:28+00:00",
+      "content_hash": "6e84d1db6a3f6d7176ec319e686ac609d06612c86abf8a51b7c7bbf11cafd6b1",
+      "hosted_hash": "f03b38a18758a79608c77d53e89a72a0cd33a49659d507041eb653943094919f",
+      "hosted_last_rendered": "2026-12-16T03:36:49+00:00",
       "hosted_path": "course2/activities/501-bridge-find-a-problem.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-find-a-problem.html",
-      "last_pushed": "2026-12-15T23:35:28+00:00",
+      "last_pushed": "2026-12-16T03:36:49+00:00",
       "local_path": "course2/sprints/sprint-6/501-bridge-find-a-problem.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-501-bridge-listen-to-stakeholders": {
       "artifact_id": "cis502-501-bridge-listen-to-stakeholders",
@@ -49,16 +49,16 @@
       "canvas_page_url": "listen-where-the-problem-happens",
       "canvas_payload_hash": "f424bdf4c395764483e963cbf90c3ee34fdd1aa4dd7bfa7afa2cec9a7065fa77",
       "canvas_type": "page",
-      "content_hash": "699bcac63f2a5a0ac5201c40e33dc91cb31b3ad4d911218b70e134c2addead62",
-      "hosted_hash": "19325417a5e6f4f7a4fb6470db125e5c148323b39fae6d7140520e755b2b9751",
-      "hosted_last_rendered": "2026-12-15T23:35:29+00:00",
+      "content_hash": "f07109c3b777230dbf12cdae58e2f439d93d1f5152b461a04c9bc70a3036ba72",
+      "hosted_hash": "c874e3bb7d863cab7f3d6a2cb221aa2c68fa92c5b989bb0fcd171a504e71d0de",
+      "hosted_last_rendered": "2026-12-16T03:36:50+00:00",
       "hosted_path": "course2/activities/501-bridge-listen-to-stakeholders.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-listen-to-stakeholders.html",
-      "last_pushed": "2026-12-15T23:35:29+00:00",
+      "last_pushed": "2026-12-16T03:36:50+00:00",
       "local_path": "course2/sprints/sprint-6/501-bridge-listen-to-stakeholders.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-501-bridge-readiness-review": {
       "artifact_id": "cis502-501-bridge-readiness-review",
@@ -69,16 +69,16 @@
       "canvas_page_url": "get-your-readiness-review",
       "canvas_payload_hash": "ac4a7c851a2e418888eda732cea54d23d571e16be15f623d873f329c1f5c0ecd",
       "canvas_type": "page",
-      "content_hash": "58f8cb1742ca744e16b1cc97a19411e38897f2fa2c516991a3947d332a88a8ed",
-      "hosted_hash": "edc132610905e0a4201d02ca36a1028cdf0aa8857d47022fcb5efb063f6ecce7",
-      "hosted_last_rendered": "2026-12-15T23:35:35+00:00",
+      "content_hash": "e991ac5ba8083e3166c20ce0755a3dc3896876db7fc70806fc30f29534dbb04f",
+      "hosted_hash": "ebb4f964be850316b19c9a505eaa89fdd9ad57bd1eb4eebd1c17ec415dbe8bbc",
+      "hosted_last_rendered": "2026-12-16T03:36:51+00:00",
       "hosted_path": "course2/activities/501-bridge-readiness-review.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-readiness-review.html",
-      "last_pushed": "2026-12-15T23:35:35+00:00",
+      "last_pushed": "2026-12-16T03:36:51+00:00",
       "local_path": "course2/sprints/sprint-7/501-bridge-readiness-review.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-501-bridge-revise-your-frame": {
       "artifact_id": "cis502-501-bridge-revise-your-frame",
@@ -89,16 +89,16 @@
       "canvas_page_url": "use-evidence-to-revise-your-frame",
       "canvas_payload_hash": "1e9180d357aadebe082a9b95ed38125860af5f7f2c12793b434339712547a5d2",
       "canvas_type": "page",
-      "content_hash": "ca8769aad7d2337356a864a652bf461402ad47a4c3c47406b4b7dfdd0001f528",
-      "hosted_hash": "fccb35091a7a495cdd3810168a9d1228d77f2ca8609544e74f1cde78f3a77417",
-      "hosted_last_rendered": "2026-12-15T23:35:31+00:00",
+      "content_hash": "6993d41e1c3df089f2a5764a98286ac119888967b4a929dc0a14f637c674805f",
+      "hosted_hash": "cde96fc77adc3b68b15720403d6cc1c79374bc993199ed8501dfeae8ebf739dd",
+      "hosted_last_rendered": "2026-12-16T03:36:50+00:00",
       "hosted_path": "course2/activities/501-bridge-revise-your-frame.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-revise-your-frame.html",
-      "last_pushed": "2026-12-15T23:35:31+00:00",
+      "last_pushed": "2026-12-16T03:36:50+00:00",
       "local_path": "course2/sprints/sprint-6/501-bridge-revise-your-frame.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-501-bridge-test-baseline": {
       "artifact_id": "cis502-501-bridge-test-baseline",
@@ -109,16 +109,16 @@
       "canvas_page_url": "test-an-assumption-and-measure-your-starting-point",
       "canvas_payload_hash": "b68bbe99de2db6351ecd4afbae2cd8f2f864d2db353d47c1e6f149cd1a938631",
       "canvas_type": "page",
-      "content_hash": "98dda5e27fec5cc65d3720323bf6707699ca5fcc6cf89cafb1bd08a122f0b0fc",
-      "hosted_hash": "724c1dbcd791dee3f337ce5c200b8acb579b15dc887ed845615002abad6dec02",
-      "hosted_last_rendered": "2026-12-15T23:35:36+00:00",
+      "content_hash": "d2ae3a65ed785ee092cce9c71408c6d6cba6e20071b82c76463a1b26667c7e75",
+      "hosted_hash": "fa4cf781dbdb3b219fd3fc65782eb6673e5f2ee3b8f85bcf9b525b22575d9797",
+      "hosted_last_rendered": "2026-12-16T03:36:52+00:00",
       "hosted_path": "course2/activities/501-bridge-test-baseline.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-test-baseline.html",
-      "last_pushed": "2026-12-15T23:35:36+00:00",
+      "last_pushed": "2026-12-16T03:36:52+00:00",
       "local_path": "course2/sprints/sprint-7/501-bridge-test-baseline.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-501-bridge-week-1": {
       "artifact_id": "cis502-501-bridge-week-1",
@@ -257,16 +257,16 @@
       "canvas_payload_hash": "a6ee6db85756770fffa29c91a8221175ac9bffa7bc036e09d4911499a96c54c6",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "39237013044e4457fe058966c1d9965930dbbef8bc11fdfe86f9c622e0eb8fce",
-      "hosted_hash": "2c705cd54ec5bf6500fa04e884b8ee74627e7a06407643886035bf2034dc198d",
-      "hosted_last_rendered": "2026-12-15T23:35:24+00:00",
+      "content_hash": "14d1d59a03e2cb416798b28305d8d5c9bc9ee3113f36a02f3c42aef75ac6b38e",
+      "hosted_hash": "baccde08b0755fc66073810ab595ff22e5732f2a3d6b22e7956db8f04a555282",
+      "hosted_last_rendered": "2026-12-16T03:36:49+00:00",
       "hosted_path": "course2/activities/compare-ways-to-close-the-gap.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/compare-ways-to-close-the-gap.html",
-      "last_pushed": "2026-12-15T23:35:24+00:00",
+      "last_pushed": "2026-12-16T03:36:49+00:00",
       "local_path": "course2/sprints/sprint-2/compare-ways-to-close-the-gap.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-draft-solution-design": {
       "artifact_id": "cis502-draft-solution-design",
@@ -544,17 +544,17 @@
       "canvas_payload_hash": "ca6923c4fc94cef6740935d63ae84b706a029b1f249293404b7b5bfc3d886855",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "fba483d4336d5e974a16df5c81901b412273aa730d782b54ecd4eabdd29e2211",
+      "content_hash": "fa94392c5fefff39e4cca863ddc3e0129ea69002f60eb176b51ee2066ebb35cc",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "e0f7e28977f88c832f95d5bb1a793b04ea6d0b83a161a35502a28f41dd42c07f",
-      "hosted_last_rendered": "2026-12-15T23:35:22+00:00",
+      "hosted_hash": "c849b77378c3c9681a57ae350ffcbe6d83ea2f0b2ecdd4bbc96abc23daa6c704",
+      "hosted_last_rendered": "2026-12-16T03:36:47+00:00",
       "hosted_path": "course2/assignments/problem-frame-tested.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/problem-frame-tested.html",
-      "last_pushed": "2026-12-15T23:35:22+00:00",
+      "last_pushed": "2026-12-16T03:36:47+00:00",
       "local_path": "course2/sprints/sprint-1/problem-frame-tested.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-return-to-your-problem": {
       "artifact_id": "cis502-return-to-your-problem",
@@ -566,16 +566,16 @@
       "canvas_payload_hash": "f1d3914bd02c0dc2bb4e809c4149d4628f193a2c95e35c8f36ee0e98e25e8791",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "d50f2e3f4ccf46fefbee85e03ddbf9dddf537c9d4d0b375aa9c097a036fe6d7d",
-      "hosted_hash": "93ae0702845e325f9d5d5800195ba2029149bbf6b417e99551d621a0a3919a70",
-      "hosted_last_rendered": "2026-12-15T23:35:23+00:00",
+      "content_hash": "661d64759cc100837d8620c0f8d719c11f3e3a98fb96c4175c4809f344638e67",
+      "hosted_hash": "0dc61be7b9ea2b9ebad9e0c11a669fb3311ef5e938fb0e574cc9b2bc4ce8acde",
+      "hosted_last_rendered": "2026-12-16T03:36:48+00:00",
       "hosted_path": "course2/activities/return-to-your-problem.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/return-to-your-problem.html",
-      "last_pushed": "2026-12-15T23:35:23+00:00",
+      "last_pushed": "2026-12-16T03:36:48+00:00",
       "local_path": "course2/sprints/sprint-1/return-to-your-problem.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-revision-update": {
       "artifact_id": "cis502-revision-update",
@@ -856,17 +856,17 @@
       "canvas_payload_hash": "9df2959fb21485b520244cf7aab3e49404960471e89005851649d5ef899fd5e4",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "f4d6aaa643f2fdd7bfdb57634223ae2cc701b70fa007862c5da326828e7758ac",
+      "content_hash": "4006d7ca326fad743888a1cf2e7bfcf9cae4ca184e020decb9e68e4411c2906c",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "f055f1096d16fb945ba5d86dba799e6cfaf54ebc56572c4799c6a55dc694bbbc",
-      "hosted_last_rendered": "2026-12-15T23:35:23+00:00",
+      "hosted_hash": "e17275f57b0a046451d7c1888d158d540b26f9286d00163ab6c30e9d39ee302a",
+      "hosted_last_rendered": "2026-12-16T03:36:48+00:00",
       "hosted_path": "course2/assignments/where-im-starting.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/where-im-starting.html",
-      "last_pushed": "2026-12-15T23:35:23+00:00",
+      "last_pushed": "2026-12-16T03:36:48+00:00",
       "local_path": "course2/sprints/sprint-1/where-im-starting.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     },
     "cis502-your-path-through-cis-502": {
       "artifact_id": "cis502-your-path-through-cis-502",
@@ -878,16 +878,16 @@
       "canvas_payload_hash": "fc3c7cba2f6028e68372dfc8ca8e36871db69d58ea1472139cc54375c4b57188",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "4aa56e28c3ddb02943ed6b77ddd3f0a0470b7520c5cb43259e946fc9a975e6c9",
-      "hosted_hash": "344be114898bc5f9861375089651254d6d060b2621e15a92f1b9320904ae0c28",
-      "hosted_last_rendered": "2026-12-15T23:35:21+00:00",
+      "content_hash": "b50dd93e4dbebbbb0c0196b0f3f721a61edfe7c982b037e32d3b22655ca79749",
+      "hosted_hash": "1a4fa7523e3cbd7f09a330d920367fe9a896804c97e582fe744e696f17b50309",
+      "hosted_last_rendered": "2026-12-16T03:36:47+00:00",
       "hosted_path": "course2/activities/your-path-through-cis-502.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/your-path-through-cis-502.html",
-      "last_pushed": "2026-12-15T23:35:21+00:00",
+      "last_pushed": "2026-12-16T03:36:47+00:00",
       "local_path": "course2/sprints/sprint-0/your-path-through-cis-502.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "c1ddc8bd3b085ad4dc56bc69903fe6a2328acee9"
     }
   },
   "instance": {
@@ -896,5 +896,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-15T23:35:37+00:00"
+  "last_sync": "2026-12-16T03:36:52+00:00"
 }
