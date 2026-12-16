@@ -190,18 +190,20 @@ guided_assignment:
     - The result names what it supports and what remains unknown. Two distinct signals, a baseline and a prediction
       are recorded before the first real use.
   final_check:
-  - Show one feasible version, who it asks for effort and the requirement it serves.
-  - Show what AI and your instructor challenged and what you decided.
-  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals and your
-    prediction into Sprint 3.
-  - Leave out names, including your own.
+  - I can walk someone through one use, show which requirement it meets and say who takes on extra work.
+  - I explained what the Dojo and my reviewer each questioned and why I kept or changed one decision.
+  - I paired three to five assumptions with checks marked planned or tried. I named the riskiest one, what the rough test showed and what’s still open.
+  - I recorded two different signals. One tracks what someone does. The other compares the outcome with my baseline and dated prediction.
+  - I removed names, including my own.
 allowed_extensions:
 - docx
 ---
 
 # Draft solution design
 
-Have your private plan, notes from both reviews and rough test results handy. Submit one Word file in week 4 before real use. This progress check is required but doesn’t count toward your grade. In week 6, use this plan to explain one design decision in **Here’s my first version**. You won’t need to upload the plan again.
+Bring your private plan, review notes and rough test results. Submit one Word file before the first real use. This week 4 check-in is required but doesn’t count toward your grade.
+
+Plan that first use now. When could you safely try this in someone’s usual routine? Leave yourself time to learn from it and make a change.
 
 ## One version in use
 
@@ -223,4 +225,11 @@ Suppose the lead understood the card **after you pointed to it**. You still don�
 
 Haven’t tried a rough test yet? Leave those rows open, run a small, safe check and come back to finish.
 
-For the last row, look back at your private draft. Use the baseline from **Problem frame, tested**. Record your prediction in the same unit and over a comparable period. If your rough check changed the prediction, say why. Date it before the first real use and keep this Word file unchanged. In weeks 6 and 8, compare what happened with this entry.
+Use the last row for two signals. What will you watch someone do to check your riskiest assumption? What outcome will you compare with the baseline from **Problem frame, tested**? Date your prediction before the first real use. Use the same unit and a comparable period. If your rough test changed your prediction, explain why.
+
+**Quick check.** Can you answer both questions from your last row?
+
+- How will you tell whether the lead read the card?
+- How many follow-up messages do you expect per shift, compared with before?
+
+Use your own two signals. Save this file for **Here’s my first version** and **Here’s what I changed and why**. You won’t upload the plan again.

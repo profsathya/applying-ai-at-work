@@ -112,7 +112,9 @@ guided_assignment:
     kind: response
     reports_on_people: true
     self_check:
-    - 'Write it yourself. Say what changed, what is still open and what your stakeholder said, or what you noticed as the only user.'
+    - 'Write it yourself. Tell what changed and what the person said or you noticed.'
+    - 'Explain your decision, the tradeoff and where your ideas came from. Include a moment you disagreed with AI or changed course.'
+    - 'Say what’s still open and what you’d take on next.'
     prompt: Part 2 · What did you decide, and why?
     instruction_section: Reflect in your own words
     criteria:
@@ -120,12 +122,11 @@ guided_assignment:
     - Explain a decision that was yours, a tradeoff and where your ideas came from, including a moment you and AI
       differed or you changed course, and what you would take on next.
   final_check:
-  - My DOCX contains both my story (or an accessible recording link) and the reflection I wrote myself.
-  - Two or three items show what was tried and what the evidence supports, each inserted after export, linked or
-    written in its row.
-  - My reflection explains a decision that was mine, a tradeoff, where my ideas came from, a moment AI and I differed
-    or I changed course, and what I would take on next.
-  - I checked access to any linked files, paraphrased other people’s words and removed private details, including my own name.
+  - My story follows one real use from the original need to the result. If I recorded it, I said what to watch for.
+  - I connected two or three pieces of evidence to specific claims. I included each item in the Word file or checked that my instructor can open its link.
+  - I wrote my own reflection. I explained what changed, what someone said or I noticed, and what is still open.
+  - I traced one decision to my sources, explained a tradeoff and a moment I disagreed with AI or changed course, and said what I’d take on next.
+  - I labeled paraphrases and removed identifying details, including my own name.
 allowed_extensions:
 - docx
 learning_goal: Tell an evidence-backed story of the solution in use and explain the judgments that were yours.
@@ -157,17 +158,17 @@ If you have two pieces, leave the third row empty.
 
 ## Reflect in your own words
 
-Read your Sprint 1–4 reflections. Find one decision you can trace to a dated note. You don’t need to upload those notes again. **Write this part yourself, without AI.** Use a few short paragraphs to answer these questions:
+Read your Sprint 1–4 reflections. Find a decision you can trace to a dated note. You don’t need to upload those notes again. **Write this part yourself, without AI.**
 
-1. What changed? What’s still open?
-2. What did your stakeholder tell you? Paraphrase their response. If you worked alone, what did you notice?
-3. When did you disagree with AI or change course? What did you notice and decide?
-4. Which needs were hard to meet at the same time? What tradeoff did you make?
-5. Where did your ideas come from? How did you combine what you learned from people, AI and your own experience?
-6. What would you take on next?
+In the volunteer project, follow-up messages dropped. The tally doesn’t tell you why the volunteer moved the card. One lead had missed it inside the binder. That detail explains why the volunteer moved the card to the cover instead of adding the instructions the Dojo suggested.
 
-In the volunteer project, one lead missed the card inside the binder. That’s why the volunteer moved it to the cover. The message count alone wouldn’t explain that choice. The Dojo had suggested adding instructions, but the volunteer wanted to keep the card quick to fill in at the end of a shift. Which decision in your project needs that kind of explanation?
+Try these headings in the box below. A few lines under each are enough.
 
-Use the checklist under the box to review your reflection.
+- **What I noticed.** What changed? Paraphrase what your stakeholder told you. If you were the only user, what did you notice?
+- **What I decided.** Which needs were hard to meet at the same time? What did you choose, and what did you give up?
+- **Where the idea came from.** How did you combine ideas from people, AI and your own experience? Describe a time you disagreed with AI or changed course.
+- **What’s next.** What’s still open? What would you take on next?
 
-Open the downloaded Word file. Check for your story, evidence index and reflection. Add any missing images and save before you upload. Keep a copy for your portfolio.
+For **Complete**, tell the story of one real use, connect two or three pieces of evidence to your claims and explain a decision in your own reflection.
+
+Open the downloaded Word file. Check that the story or recording link, evidence index and reflection are in the same file. Add any missing images and save before you upload. Keep a copy for your portfolio.

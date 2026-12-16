@@ -16,9 +16,9 @@ learner_labels: true
 
 # Find two or three ways to close the gap
 
-Open **Problem frame, tested** and your Sprint 1 review notes. Which need did you keep or change, and why? If that review is pending, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait.
+Open **Problem frame, tested** and your Sprint 1 review notes. Which requirement did you keep or change after the review, and why? If that review is pending, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait.
 
-- **Requirements and tradeoff** in your Restart brief, or **Integrated Problem Document 4a and 4b**: What must any solution do? Which needs compete?
+- **Requirements and tradeoff** in your Restart brief, or **Integrated Problem Document 4a and 4b**: What must any solution do? Which requirements compete?
 - **Evidence and baseline** in your brief, or **Integrated Problem Document 4c** and your Sprint 1 check: What already helps, where does it fail and what did you count before trying a change?
 - **People and constraints** in your brief, or your **501 Stakeholder Map**: Who benefits, who takes on work and whose permission would you need?
 
@@ -26,11 +26,11 @@ If you switched problems, use your updated week 2 work. Carry forward any questi
 
 ## What does the current routine already do?
 
-Before sketching an option, try this: “We already print every item on the order. Why change anything?” Which need does the printed order meet? Which does it miss?
+Before sketching an option, try this: “We already print every item on the order. Why change anything?” Which requirement does the printed order meet? Which does it miss?
 
 > One packer can use it alone. But the list doesn’t tell the packer whether every item made it into the bag. On Tuesday they had to reopen two of five bags.
 
-Check your own routine against each need. Mark what it meets, misses or leaves uncertain. Start with a gap that matters.
+Check your own routine against each requirement. Mark what it meets, misses or leaves uncertain. Start with a gap that matters.
 
 ## Look in three places
 
@@ -40,20 +40,20 @@ Printing the same slip or reading it on a phone changes only where you read it. 
 
 ### How the packer compared two options
 
-For **Requirement fit**, use the same needs for both options. Can one packer catch missed items before sealing? What might slow pickup down?
+For **Requirement fit**, use the same requirements for both options. Can one packer catch missed items before sealing? What might slow pickup down?
 
 #### Option 1. Group the slip by shelf
 
 - **How it works.** I pack one shelf group at a time. I mark each line before I seal the bag.
 - **Source.** I checked our stock-count sheet. It groups items by shelf so I can finish one shelf before moving on.
-- **Need it meets or strains.** I can catch a missed line on my own, but I might miss an item when copying the order.
+- **Requirement fit.** I can catch a missed line on my own, but I might miss an item when copying the order.
 - **Cost.** I spend time grouping each order on paper before I pack it.
 
 #### Option 2. Check the bag at pickup
 
 - **How it works.** I pack as usual. Before handing over the bag, I check its contents against the order and fetch anything missing.
 - **Source.** At a lunch counter, I watched the person handing over an order compare the items with the receipt.
-- **Need it meets or strains.** I can check the original order alone, but I catch mistakes after sealing, while the customer waits.
+- **Requirement fit.** I can check the original order alone, but I catch mistakes after sealing, while the customer waits.
 - **Cost.** I spend time on every handoff. Even customers with complete bags wait.
 
 ## Check what AI adds
@@ -73,4 +73,4 @@ Compare the time, materials and help each idea takes. The packer doesn’t know 
 - **What you have to try it:** I have the printed orders, paper, a pencil and my usual pickup shift.
 - **Your baseline:** I reopened 2 of the last 5 pickup orders to add a missing item. I packed all five the usual way.
 
-Open [Options and direction Canvas Walkthrough](artifact:cis502-options-and-direction) and compare your options. Explain which need mattered most, who takes on extra work and what you have on hand to try your idea. Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for your week 4 plan.
+Open [Options and direction Canvas Walkthrough](artifact:cis502-options-and-direction) and compare your options. Explain which requirement mattered most, who takes on extra work and what you have on hand to try your idea. Submit the exported Word file, **cis502-s2-options-and-direction.docx**, in Canvas and keep a copy for your week 4 plan.
