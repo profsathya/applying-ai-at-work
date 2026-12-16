@@ -22,22 +22,30 @@ Open **Problem frame, tested** and your Sprint 1 review notes. Which need did yo
 - **Evidence and baseline** in your brief, or **Integrated Problem Document 4c** and your Sprint 1 check: What already helps, where does it fail and what did you count before trying a change?
 - **People and constraints** in your brief, or your **501 Stakeholder Map**: Who benefits, who takes on work and whose permission would you need?
 
-Carry any open question that affects your choice. Don’t plan another problem check unless your evidence no longer fits. You’re comparing ways to meet the needs, not reframing the problem.
+If you switched problems, use your updated week 2 work. Carry forward any question that affects your choice. Don’t repeat a check that still fits.
+
+## What does the current routine already do?
+
+Before sketching an option, try this: “We already print every item on the order. Why change anything?” Which need does the printed order meet? Which does it miss?
+
+> One packer can use it alone. But the list doesn’t tell the packer whether every item made it into the bag. On Tuesday they had to reopen two of five bags.
+
+Check your own routine against each need. Mark what it meets, misses or leaves uncertain. Start with a gap that matters.
 
 ## Look in three places
 
-Sketch two ideas of your own. Start with what people do in **your setting**. Then ask how someone else in **your field** handles the same task. Finally, look for a similar problem in **another field**. For each option, name a source or observation and how you checked it. You can reuse research you checked in 501.
+Sketch two ideas of your own. Look at **your setting**, other people in **your field** and a similar task in **another field**. For each option, name a source and how you checked it. Reuse research you verified in 501 or during catch-up.
 
-The packer from week 2 had to reopen two bags. They could change **how they pack** or **when they check the order**. Those are different approaches. Printing a slip or showing the same slip on a phone changes only where they read it.
+Printing the same slip or reading it on a phone changes only where you read it. Changing **how you pack** or **when you check** gives you two approaches to compare.
 
 ### How the packer compared two options
 
-The packer compared how each option would meet the same need: catch a missed item without adding too much work or delay. Use your own tested needs in **Requirement fit**.
+For **Requirement fit**, use the same needs for both options. Can one packer catch missed items before sealing? What might slow pickup down?
 
 #### Option 1. Group the slip by shelf
 
 - **How it works.** I pack one shelf group at a time. I mark each line before I seal the bag.
-- **Source.** Our stock-count sheet groups items by shelf so I can finish one shelf before moving on.
+- **Source.** I checked our stock-count sheet. It groups items by shelf so I can finish one shelf before moving on.
 - **Need it meets or strains.** I can catch a missed line on my own, but I might miss an item when copying the order.
 - **Cost.** I spend time grouping each order on paper before I pack it.
 
@@ -45,18 +53,20 @@ The packer compared how each option would meet the same need: catch a missed ite
 
 - **How it works.** I pack as usual. Before handing over the bag, I check its contents against the order and fetch anything missing.
 - **Source.** At a lunch counter, I watched the person handing over an order compare the items with the receipt.
-- **Need it meets or strains.** I can check against the original order on my own, but the customer waits.
+- **Need it meets or strains.** I can check the original order alone, but I catch mistakes after sealing, while the customer waits.
 - **Cost.** I spend time on every handoff. Even customers with complete bags wait.
 
 ## Check what AI adds
 
-Once you have your own ideas, tell your 502 Dojo what the solution needs to do, what might get in the way and what you have to work with. Keep it short and anonymous. Ask, “Whose perspective might I have missed? Where else do people need to catch a missing item before it changes hands?” Use an actual source, observation or conversation to check a suggestion before relying on it. If AI suggests the lunch-counter practice and you haven't seen it, label it a possibility until someone who does the work can confirm it.
+Give your Dojo an anonymous summary of the needs and limits. Ask, “Whose perspective did I miss? Where else do people check for a missing item before it changes hands?”
+
+**What have you verified?** An AI suggestion about lunch counters is a lead. Watching someone check a receipt confirms the practice exists. It doesn’t prove the check will work at your pickup desk. Keep that question for your trial.
 
 In your project log, save the date, your question or a short exchange, what AI suggested and what you decided. Leave names, client details and unrelated messages out of both the entry and the Dojo.
 
 ## Choose what you can actually try
 
-Compare the time, materials and help each idea takes. The packer still doesn’t know why the items were missed, but can decide what to try first. Here’s what they could put in the second table:
+Compare the time, materials and help each idea takes. The packer doesn’t know why items went missing yet. They can still decide what to try first. Here’s what they could put in the second table:
 
 - **Your choice:** I'll try the shelf-ordered slip. Catching a missed line while I pack matters most because I'm also the only person at pickup.
 - **What you give up:** At pickup I'd have one last chance to compare the bag with the original order. With the shelf slip, I could miss something I forgot to copy.
