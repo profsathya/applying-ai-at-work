@@ -22,6 +22,7 @@ guided_assignment:
   standalone: true
   presentation: walkthrough
   independent_reflection: true
+  after_submit_section: Watch how to submit
   criteria_open: true
   stacked_tables: true
   feedback_omission_reason: Reflect on your own work without AI.
@@ -82,8 +83,14 @@ guided_assignment:
 
 This reflection is required but doesn’t count toward your grade. Keep it for Sprint 5.
 
-Need help uploading your file? [Watch the 36-second example on the Welcome page](artifact:cis502-welcome-to-cis-502).
-
 ## Five questions about how you worked
 
 When you checked your problem, did anything surprise you or change your mind? Think back to that moment as you answer. A sentence or two per question is enough.
+
+## Watch how to submit
+
+Need help uploading your file? Watch this 36-second video.
+
+```video
+{"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
+```

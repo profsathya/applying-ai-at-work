@@ -24,6 +24,7 @@ guided_assignment:
   purpose: Distinguish what the current trial shows from what you still need to learn, and ask for useful help.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   export_filename: cis502-s3-first-trial-update.docx
   guidance_labels:
     avoid: Trap to avoid
@@ -125,7 +126,7 @@ learning_goal: Distinguish what the current trial shows from what you still need
 
 # Own your progress · First trial update
 
-Use your latest log entry to tell your instructor how the week 5 trial is going. What got in the way? Flag any safety concerns. This written check-in is required but doesn’t count toward your grade. You don’t need a separate meeting.
+Use your latest log entry to tell your instructor how the week 5 trial is going. What got in the way? Flag any safety concerns. This written check-in is required because the next steps in the course build on it. It doesn’t count toward your grade. You don’t need a separate meeting.
 
 ## Give your instructor a dated update
 

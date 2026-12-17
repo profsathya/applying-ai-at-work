@@ -21,6 +21,7 @@ guided_assignment:
   purpose: Use evidence from a real trial to judge the assumption and explain a change or a decision to keep the
     version.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   feedback_protocol: walkthrough-v1
   export_filename: cis502-s4-what-i-changed-and-why.docx
   guidance_labels:

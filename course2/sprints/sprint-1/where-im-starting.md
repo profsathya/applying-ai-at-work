@@ -21,16 +21,18 @@ guided_assignment:
   purpose: Decide whether to keep, update or switch your problem after your first check.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
+  after_submit_section: Watch how to submit
   export_filename: cis502-s1-where-im-starting.docx
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
   - 'CIS 502 · Sprint 1, week 1. This required check-in doesn’t count toward your grade. Use Readiness Report Parts 4 and 5, Readiness and next check in your cleared Restart brief or notes on your new problem. Keep a dated check that still fits. Label any next step you haven’t tried yet.'
-  - The date of the check is in the first row.
+  - Your problem is in the first row. The date of the check is in the second row.
   tasks:
   - id: starting-point
     kind: table
-    prompt: What did your first check tell you?
+    prompt: What did checking your direction tell you?
     instruction_section: Record your starting point
     feedback_enabled: true
     bold_field_names: true
@@ -44,6 +46,17 @@ guided_assignment:
       label: Your answer
       width: 6
     rows:
+    - id: problem
+      label: My problem
+      cells:
+      - text: 'My problem
+
+          What problem are you working on? Restate it in a sentence or two from your latest frame in CIS 501 or your Restart brief. If you switched problems, state the new one.'
+      - text: ''
+        response: true
+      guidance:
+        example: At the volunteer desk, open requests get lost at shift change, so the incoming lead has to chase who is handling each one.
+        avoid: Stating a fix as the problem. "We need a handoff app" is a solution. "Open requests get lost at shift change" is the problem.
     - id: date
       label: Date
       feedback_enabled: false
@@ -56,12 +69,12 @@ guided_assignment:
     - id: occasion
       label: What you did this week
       display_label: What you actually checked
-      display_question: Which direction did you choose? What did you try? If the check still fits, use its original date.
+      display_question: Which direction did you choose, and why? What did you try? If the check still fits, use its original date.
       cells:
       - text: 'What you did this week
 
           Which direction did you choose in your Readiness Report, Part 5: My direction (or Readiness and next check in your Restart brief),
-          and what did you actually do?'
+          and why? What did you actually do?'
       - text: ''
         response: true
       guidance:
@@ -86,7 +99,7 @@ guided_assignment:
       cells:
       - text: 'Keep, update or switch the problem
 
-          Will you keep, update or switch the problem, and what from your check supports that?'
+          Look at what your check showed about who the problem costs and how, what people need, and the assumption you were testing. Will you keep, update or switch the problem? What from your check supports that?'
       - text: ''
         response: true
       guidance:
@@ -106,8 +119,9 @@ guided_assignment:
         example: Six follow-up messages across two shifts, or three per shift. I’ll keep counting messages per shift and note unusually busy times.
         avoid: A number with no unit or period. "Lots of messages" or "six messages" cannot be compared later; "three per shift" can.
     criteria:
-    - Name your direction and what you actually tried. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
+    - Restate your problem. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
   final_check:
+  - I restated my problem.
   - I named my direction and dated what I actually tried.
   - I said what I found or what blocked me, separate from my explanation.
   - I said whether I will keep, update or switch the problem, and why.
@@ -123,18 +137,26 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-Find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your cleared Restart brief. Starting over? Use your project log. Bring a dated check that still fits, even if you made it during catch-up. Label a reviewer’s open question as a next step until you’ve checked it.
+Find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your cleared Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
 
-[See the pickup example](artifact:cis502-return-to-your-problem) if you’re unsure. This check-in is required but doesn’t count toward your grade.
-
-Need help turning this in? [Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502).
+[See the pickup example](artifact:cis502-return-to-your-problem) if you’re unsure. This check-in is required because **Problem frame, tested** and the rest of the course build on it. It doesn’t count toward your grade.
 
 ## Record your starting point
 
+At the end of CIS 501, you chose a direction in Readiness Report Part 5 (or in Readiness and next check in your Restart brief). Now record what checking that direction showed you.
+
 “The lead skipped the checklist” is an observation. “The checklist was too long” is a guess until you check it.
 
-Use a sentence or two per row. If you switched problems, label the new starting point. If you got stuck, say what you tried, what got in the way and what you can check next.
+Use a sentence or two per row. If you switched problems, state the new problem in the My problem row and label the new starting point. If you got stuck, say what you tried, what got in the way and what you can check next.
 
 When you report what someone said, label it as a paraphrase and leave out names. Use the checklist under the table for “What you found or what blocked you.” AI feedback is off for that row.
 
 Save the file for [Problem frame, tested](artifact:cis502-problem-frame-tested) in week 2.
+
+## Watch how to submit
+
+Need the upload steps? Watch this 36-second video.
+
+```video
+{"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
+```
