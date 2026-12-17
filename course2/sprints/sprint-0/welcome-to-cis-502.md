@@ -14,60 +14,57 @@ completion_requirement: must_view
 
 # Welcome to CIS 502
 
-Bring the problem you framed in CIS 501, or start with the [restart brief](artifact:cis502-prepare-for-your-kickoff) if you don’t have that work. By week 10 you will have tried a version in a real situation, yourself or with the people it is for, and can show what happened. If it fell short, you can show where it broke down and what you learned.
+Think of a time you had to redo something, like reopening a bag you’d just sealed because you missed an item. Over the next ten weeks, you’ll look into a problem like that, try a small change and show what happened, even if it didn’t work.
+
+**We strongly recommend taking CIS 501 first.** The certificate requires a recorded Pass in both courses. This course’s catch-up work doesn’t count as a 501 Pass.
+
+- **Passed CIS 501?** Set up your 502 Dojo and bring your existing work straight to Sprint 1. Skip both catch-up modules and their review.
+- **Haven’t passed 501 and you’re staying in 502?** After Dojo setup, open **If you didn’t take 501, start here** in **Modules**. Use two weeks of guided lessons to build a private Restart brief. Get a human review and wait for **Ready for Sprint 1** before moving on. The course still ends March 26.
+
+Select **Next** for **Your path through CIS 502** and the suggested pace for both routes.
 
 ```video
 {"src":"assets/welcome.mp4","title":"Welcome to CIS 502: From a problem to a trial (44 seconds)","captions":"assets/welcome.vtt"}
 ```
 
-## Video transcript
-
-Welcome to CIS 502.
-
-Pick one problem, try a small fix in your real work, and see what happens.
-
-Bring your work from 501 if you have it. If not, start with the restart brief.
-
-Say the incoming shift lead keeps asking who owns an unfinished request.
-
-Try putting the owner's name on a card in the handoff binder. See if the next lead finds it before they ask.
-
-Even if the card doesn't help, you've got something to work with. What got in the way, and what will you change next?
-
-By the end, you'll show what you tried and what changed.
-
-For now, set up your Dojo and get ready for your kickoff. There's nothing to submit in Sprint 0.
-
 ## What you'll do
 
-Start with something small enough to try on a normal day: a checklist, a message template or a change to a routine.
+Keep the change small enough to try on a normal day. A checklist, a message template or a different order for a few steps may be enough. These week numbers label the shared work, not separate deadlines. Use **Your path through CIS 502** to see how the catch-up work fits.
 
 | When | What you'll do |
 |---|---|
-| Weeks 1–2 | Check your starting point and choose an option. Ask your instructor for a week-1 kickoff. |
-| Weeks 3–4 | Ask your Dojo to challenge the plan, then get a human review in late week 3 or early week 4. |
-| Weeks 5–8 | Try a small version in real use around week 5, and change it based on what you learn. Check in with your instructor in weeks 5 and 7. |
-| Weeks 9–10 | Show what you did and write your own reflection. The week-9 review is optional. |
+| Weeks 1–2 | Check what happens now. In week 2, submit **Problem frame, tested** and review it with a member of the teaching team. |
+| Week 3 | Compare options and submit **Options and direction**. |
+| Week 4 | Sketch a plan in your log. Ask your Dojo what might go wrong, then ask your instructor. Try a small test and submit **Draft solution design**. |
+| Weeks 5–6 | Post your first trial update. In **Here’s my first version**, compare your plan with what you tried. |
+| Weeks 7–8 | Post your revision update. In **Here’s what I changed and why**, show at least one time you or someone else used your solution for a real task. |
+| Weeks 9–10 | Draft your story, then submit **The story and the reflection** in one file. |
 
-Request check-ins through **Canvas Inbox**. If you can't meet live, ask for written feedback.
+[Arrange the two shared reviews](artifact:cis502-schedule-a-15-minute-check-in) for weeks 2 and 4. Meet for 15 minutes or ask for written feedback. These are separate from the newcomer readiness review. A kickoff, extra help during the trial and a week 9 story review are optional.
 
-The **Own your progress** check-ins are required but don't count toward your grade. Each sprint from 1 to 5 ends with one graded assignment. Both use **Complete/Incomplete**. Your instructor will tell you what to revise if evidence is missing. To pass, meet the requirements for all five sprint deliverables.
+To pass CIS 502, earn **Complete** on all five graded files (weeks **2, 3, 6, 8 and 10**). Canvas shows **Incomplete** if you need to revise one. You’ll also turn in progress updates in weeks 1, 4, 5 and 7 and a reflection at the end of each of the first four sprints. These are required but don’t count toward your grade.
 
 ## How to turn in a Canvas Walkthrough
 
-See the download and upload buttons in Canvas Student View. This is a fictional example. You won’t submit anything in Sprint 0.
+Watch this 36-second example. Use the same steps for your sprint reflections. There’s nothing to turn in here.
 
 ```video
 {"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
 ```
 
-1. At the bottom of the walkthrough, select **Download as Word document** and check the file.
+**Canvas already knows who submitted your work.** Leave your name out of the document and the filename. Refer to other people by role.
+
+1. At the bottom of the page, select **Download as Word document** and check the file.
 2. Scroll back to the top of the Canvas assignment and select **Start Assignment** (or **New Attempt**).
 3. Under **File Upload**, choose the .docx you just downloaded. Select **Submit Assignment**.
 4. Wait for Canvas to confirm the submission, then look for your filename in **Submission Details**. Keep a copy.
 
-**Working later or on another device?** Your draft stays in this browser when storage is available. Download a Word copy before switching. AI feedback is optional and doesn't grade or submit your work.
+**Switching devices?** Download a Word copy first. If your browser can save drafts, they stay in that browser on this device.
 
-**No Next button?** Open **Modules** and choose the next item in your sprint.
+If a row offers AI feedback, you can choose whether to use it. Write your reflections yourself, without AI.
 
-For now, [set up your 502 Dojo](artifact:cis502-set-up-your-502-dojo) and arrange your kickoff. **There is no Sprint 0 assignment.**
+Follow your instructor’s separate instructions for attendance.
+
+In Canvas, select **Next** to open **Your path through CIS 502**. No **Next** button? Find it under **Modules → Sprint 0**.
+
+[Continue to Your path through CIS 502](your-path-through-cis-502.html){.back-link}

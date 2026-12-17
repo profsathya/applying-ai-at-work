@@ -19,12 +19,12 @@ learning_goal: Read a first trial for evidence about both the intended outcome a
 
 Try the version where the work normally happens. Invite the people who would usually do it, or try it yourself if you're the only user.
 
-- With permission, watch for the action you named in **Draft solution design**. If you can't watch, use a record the work already leaves, with permission.
+- With permission, watch for the action you named in **Draft solution design**. If you can’t watch, ask to see a record the work already leaves.
 - Ask, “Where did you pause?” In your project log, name the evidence source and paraphrase responses without names. If you worked alone, record what you did.
 
 ## A solo trial that missed its target
 
-In this fictional shop, the person packing pickup orders is also the person testing the slip. Running an old order through a slip organized by shelf was a **rehearsal**: it let the packer practice marking each line, with no customer order at stake. Packing five actual pickups on Friday was **real use**: those bags had to go to customers.
+The packer at the fictional shop tests their own slip. Packing an old order for practice was a **rehearsal**. Packing five actual pickups on Friday was **real use**. Those bags had to go to customers.
 
 > **Project log · Friday, week 5 · packer’s own tally**
 >
@@ -32,17 +32,19 @@ In this fictional shop, the person packing pickup orders is also the person test
 >
 > **What the packer did:** Used the slip for all five orders, but marked each item as it went into the bag on only three orders. After an interruption, the packer could not tell which item a bottom-row check belonged to.
 >
-> **What happened to the orders:** Two of the five sealed bags had to be reopened to add a missing item. The previous five had also needed two reopened. The target was zero of the next five.
+> **What happened to the orders:** The packer reopened two of the five sealed bags to add a missing item. That’s the same as before: two out of five. The target was zero out of five.
 
-Five slips on the counter show what the routine produced. They do not tell you *when* the checks happened or whether a bag had to be reopened. The packer’s note answers those questions without copying a single customer order. In your own log, what would let you distinguish using the version from getting the result you wanted?
+Looking at five marked slips, could you tell *when* the packer checked each line? Could you tell how many bags they reopened? The packer’s note answers both questions without copying a customer order. What would you write in your log so you can tell the two results apart?
 
 ## Choose the next move
 
-- **If the version is too big to try**, cut it down to one interaction and define what using it once will look like.
-- **If no one has used it**, schedule the next safe opportunity, or try your own genuine use if you are an intended user. A rehearsal or instructor’s opinion can inform the design. Label it accurately and keep seeking a real trial.
+- **If the version is too big to try**, pick one step. What would you see if someone tried it once?
+- **If no one has used it**, find the next safe chance to try it. If you’re one of the people it’s for, you can try it in your own work. Label rehearsals and instructor advice separately in your log.
 - **If the result surprises you**, check how you counted. Ask the person what happened, change one thing you can explain and try again when possible.
-- **If the design seems to work**, keep the current version long enough to see whether the observation repeats. Record why you kept it.
+- **If the design seems to work**, keep it as is for now. Write down why and see whether you get the same result next time.
 
-At least once across Sprints 3 and 4, show your version in real use. Record it in the Sprint 3 walkthrough or in Sprint 4 at the end of week 8. A use that goes badly still counts. A demo or rehearsal is useful preparation, but it is not real use. Include the version, a user reaction or your own observation, evidence about the riskiest assumption, and a comparison with your Sprint 2 baseline and prediction. If time is tight, try a smaller version once and label any fix you haven't tried.
+At least once across Sprints 3 and 4, show your version in real use. Report it in the Sprint 3 walkthrough or in Sprint 4 at the end of week 8. A use that goes badly still counts. A demo or rehearsal does not.
 
-Next, open [Here’s my first version Canvas Walkthrough](artifact:cis502-heres-my-first-version). Use the dated entries in your project log and your **Own your progress · First trial update**, and show the version in the walkthrough’s DOCX. You can reproduce the steps, insert a redacted image after export or include an instructor-accessible link. In Sprint 4 you will use that same record to decide what deserves another try.
+Show the version and what someone said or did, even if you’re the only user. What did you learn about your riskiest assumption? How did the result compare with your Sprint 2 baseline and prediction? If time is tight, try a smaller version once and label any fix you haven’t tried.
+
+Use your dated log entries and **Own your progress · First trial update** to fill out [Here’s my first version Canvas Walkthrough](artifact:cis502-heres-my-first-version). Show your version in the Word file. You can describe the steps, add a redacted image after you download it or link to a copy your instructor can open. Keep this file for Sprint 4.

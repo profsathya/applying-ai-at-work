@@ -11,4 +11,4 @@ publish: true
 
 # Sprint 0 · Get set up
 
-Get your course workspace ready and arrange your kickoff. Nothing is collected before week 1.
+Start with Welcome and Your path through CIS 502. Set up your private Dojo chat and a project log. Passed CIS 501? Bring your work straight to Sprint 1 after setup. Otherwise, complete the two modules labeled **If you didn’t take 501, start here**, then get your readiness decision before starting Sprint 1. There’s nothing to submit in Sprint 0. Follow your instructor’s attendance directions separately.

@@ -15,37 +15,26 @@ completion_requirement: must_view
 
 # Share a written or recorded story
 
-Choose the format that makes your work easiest to see. A short written account with a photo or a small table can do the same job as a recording.
+Draft your story privately in week 9. Keep it for your week 10 Word file. There’s no separate upload this week. Choose whichever format makes it easiest to show what happened.
 
 ## If you write
 
-Build the story around one occasion when your solution was actually used. Show where it fits into the routine and what the user did. Put your two or three pieces of evidence next to the claim they support. For a photo, describe the detail you want the reader to notice. If you report what someone said, paraphrase it and remove names.
+Walk your reader through one time someone used your solution. Where did it fit into their routine? What did they do? Put your two or three pieces of evidence next to the claims they support. If you use a photo, point out what to notice. Paraphrase what anyone said and leave out names.
 
 ## If you record
 
-1. Set out the solution or a redacted image. Close private tabs and notifications. Put your own outline in front of you.
-2. Use a phone camera or a recorder already on your computer. Show the solution in use, tell the viewer what to look at, and speak the key numbers or observations. You can point the camera at the work and keep your face off screen.
-3. Play the file back. Make sure the work is visible and the sound is understandable. Upload it to a drive you already use (for example your college Google Drive or OneDrive), give your instructor access and keep the link restricted. Check that the sharing panel lists your instructor as a viewer. Put the link in your DOCX. A written account is always an option if recording or uploading is difficult.
+1. Have your outline and the solution or a redacted image ready. Close private tabs and turn off notifications.
+2. Record on your phone or computer. Show the solution in use and tell the viewer what to notice. Say the key numbers or observations aloud. You can keep your face off camera.
+3. Play it back. Can you see the work and hear what you’re saying?
+4. Upload the recording to a drive you already use, such as your college Google Drive or OneDrive. Keep the link restricted. Check that your instructor is listed as a viewer, then put the link in your DOCX.
 
-**One change since the video:** AI feedback is off for the story and reflection. Use the checklist under each field. The video shows a different tally for the binder example; use evidence from your own work.
+If recording or sharing the file is difficult, you can write the story instead.
+
+**At 0:33, skip the instruction to request feedback on your reflection.** Use the checklists for your story and reflection. Optional AI feedback is available only on the evidence rows. Use your own evidence in place of the sample tally.
 
 ```video
 {"src":"assets/record-story.mp4","title":"Record and submit a short evidence story","captions":"assets/record-story.vtt"}
 ```
-
-## Video transcript
-
-Open the story and reflection assignment. You can write the story, or record a short demonstration. For a recording, show one change in action. Here, the shift lead finds the open request and writes down the next owner.
-
-Put the recording’s instructor-accessible link in your story and check its sharing permissions. Caption the evidence. Two of three shifts recorded an owner. One still needed a follow-up. That tells us more than saying the card worked.
-
-Write your own reflection first. Request feedback on your response. Look for a question you can answer from what you observed. You decide what to change.
-
-I’d add why I moved the card to the front of the binder. One lead had missed it behind the sign-in sheet. That was my decision, and this observation explains it.
-
-Check both parts, then download the Word document. Open it and make sure your story, reflection, captions, and evidence link are all there.
-
-In Canvas, start the assignment and choose the exported DOCX file. Select Submit Assignment and check for confirmation. Your video or screenshots belong inside the document, either embedded or linked.
 
 ## Submit one DOCX
 
@@ -54,4 +43,4 @@ Open [The story and the reflection Canvas Walkthrough](artifact:cis502-the-story
 1. Add your written story or the restricted recording link. Tell your instructor where to look.
 2. Add two or three evidence items. Say what each shows and what claim it supports. Include the data or a link, or write “inserted after export” and add the redacted file to the DOCX.
 3. Write the reflection yourself in its own field. Use the checklists to review both parts.
-4. Export and check **cis502-s5-story-and-reflection.docx**. Upload only that file in Canvas and confirm its filename in **Submission Details**. See the [submission video on the Welcome page](artifact:cis502-welcome-to-cis-502) if you need the upload steps.
+4. Download and check **cis502-s5-story-and-reflection.docx**. Upload only that file in Canvas and look for its name in **Submission Details**. The [submission video on the Welcome page](artifact:cis502-welcome-to-cis-502) shows each step.

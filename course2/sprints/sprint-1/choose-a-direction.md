@@ -13,4 +13,4 @@ submission_type: none
 
 # Sprint 1 · Choose a direction
 
-Check what changed since CIS 501, compare a few ways to close the gap, and choose one you can try with the people and materials you have.
+Bring your current 501 work or your cleared Restart brief. In week 1, review your latest check. In week 2, decide which problem to keep working on. Show who pays the cost, what you’ve checked and what any solution needs to do. Save the choice of solution for week 3.

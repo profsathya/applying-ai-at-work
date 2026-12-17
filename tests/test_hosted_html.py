@@ -24,16 +24,20 @@ from canvas_sync.state import state_path_for_manifest
 
 
 class CourseTwoOrientationTest(unittest.TestCase):
-    def test_orientation_and_checkin_use_deployment_links_only_on_the_course_two_home(self):
+    def test_orientation_and_copy_safe_checkin_link_only_on_the_course_two_home(self):
         from canvas_sync.hosted_html import _career_homepage_document
         cfg = {"course_key": "course2", "title": "CIS 502", "lead": "Try your idea.", "footer": "CTI"}
         targets = ("activities/welcome.html?context=web", "https://example.edu/courses/286/modules/items/1")
-        support = ("activities/kickoff.html?context=web", "https://example.edu/courses/286/modules/items/2")
-        links = {"orientation_link": targets, "checkin_help_link": support}
+        support = ("activities/schedule-a-15-minute-check-in.html?context=web", "https://example.edu/courses/286/modules/items/2")
+        brief = "activities/prepare-for-your-kickoff.html?context=web#restart-brief-template"
+        links = {"orientation_link": targets, "checkin_help_link": support, "restart_brief_link": brief}
         home = _career_homepage_document(cfg, "", **links)
         self.assertIn(f'href="{targets[0]}" data-canvas-href="{targets[1]}" data-canvas-target="_top"', home)
-        self.assertIn(f'href="{support[0]}" data-canvas-href="{support[1]}" data-canvas-target="_top"', home)
+        self.assertIn(f'href="{support[0]}" target="_blank" rel="noopener"', home)
+        self.assertNotIn(support[1], home)
         self.assertIn('How to arrange a check-in or request written feedback', home)
+        self.assertIn(f'href="{brief}" target="_blank" rel="noopener"', home)
+        self.assertIn("No CIS 501 files? Open the restart brief template", home)
         self.assertIn('class="orientation-title"', home)
         for other in (
             _career_homepage_document(dict(cfg, course_key="course1"), "", **links),
@@ -41,6 +45,7 @@ class CourseTwoOrientationTest(unittest.TestCase):
         ):
             self.assertNotIn('class="orientation-title"', other)
             self.assertNotIn('How to arrange a check-in or request written feedback', other)
+            self.assertNotIn(brief, other)
 
 
 @contextmanager

@@ -6,12 +6,13 @@ artifact_id: cis502-draft-solution-design
 sprint: 2
 week: 4
 module: Sprint 2 · Plan and challenge the first version
-position: 5
+position: 6
 publish: true
 learner_labels: true
 delivery_mode: guided_assignment
 completion_requirement: must_submit
-points: 50
+points: 0
+omit_from_final_grade: true
 grading_type: pass_fail
 submission_type: file_upload
 guided_assignment:
@@ -27,8 +28,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502 Sprint 2, Draft solution design: the first version the learner will put into real use in Sprint 3,
-    one decision shaped by a Dojo and an instructor challenge, and the rough test behind it.'
+  - 'CIS 502 · Sprint 2, week 4. This required check-in doesn’t count toward your grade. Describe what you’ll try in Sprint 3 and how the Dojo, your instructor and the rough test shaped one decision.'
   tasks:
   - id: version
     kind: table
@@ -79,7 +79,7 @@ guided_assignment:
       guidance:
         example: The incoming lead saves time chasing answers. The outgoing lead does a little extra writing while
           still busy.
-        avoid: Listing only who benefits. Every version costs someone something.
+        avoid: Overlooking the extra minute someone spends writing at the end of a shift.
     - id: requirement
       label: The requirement that matters most
       cells:
@@ -168,9 +168,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: The wording seems clear. Whether a lead finds the card without a prompt is still unknown, so I am
-          keeping the card and will watch for that on the first real shift.
-        avoid: Treating a prompted find as proof that leads will find the card on their own.
+        example: The lead understood the card once I pointed to it. I’ll keep the wording and watch whether the next lead finds it without help.
+        avoid: Assuming leads can find the card on their own because one found it after you pointed to the binder.
     - id: signals
       label: The two signals for the first real use
       cells:
@@ -191,32 +190,46 @@ guided_assignment:
     - The result names what it supports and what remains unknown. Two distinct signals, a baseline and a prediction
       are recorded before the first real use.
   final_check:
-  - Show one feasible version, who it asks for effort and the requirement it serves.
-  - Show what AI and your instructor challenged and what you decided.
-  - Pair three to five assumptions with checks, report the rough test and carry two distinct signals and your
-    prediction into Sprint 3.
+  - I can walk someone through one use, show which requirement it meets and say who takes on extra work.
+  - I explained what the Dojo and my reviewer each questioned and why I kept or changed one decision.
+  - I paired three to five assumptions with checks marked planned or tried. I named the riskiest one, what the rough test showed and what’s still open.
+  - I recorded two different signals. One tracks what someone does. The other compares the outcome with my baseline and dated prediction.
+  - I removed names, including my own.
 allowed_extensions:
 - docx
 ---
 
 # Draft solution design
 
-Open your **Own your progress · First draft of the plan**, the Dojo and instructor notes in your project log, and the result of your rough test. You are choosing what to put into real use in Sprint 3. Include a disappointing result if that is what you observed. This assignment is Complete when each essential task has the required evidence; otherwise Incomplete with the needed revision named in a written comment.
+Bring your private plan, review notes and rough test results. Submit one Word file before the first real use. This week 4 check-in is required but doesn’t count toward your grade.
+
+Plan that first use now. When could you safely try this in someone’s usual routine? Leave yourself time to learn from it and make a change.
 
 ## One version in use
 
-Walk through one ordinary use of the version you can make in hours, one field at a time. Keep each answer to a sentence or two. The version might be a message, a routine, a meeting format, an agreement, a checklist, a form or a tool.
+Choose a version you can make in a few hours. It might be a message, a checklist or a change to a routine. Describe what happens from start to finish. A sentence or two per field is enough.
 
 ## One design decision
 
-Name one question the Dojo raised and one that your instructor raised, live or in writing. Say which decision was yours and why. Paraphrase what your instructor said and remove any names. AI feedback is off for this step because it reports what other people said; use the checklist under the box. If your instructor challenge hasn't happened yet, request written comments in Canvas Inbox and note the date you asked.
+What did the Dojo question? What did your instructor question, live or in writing? Explain what you decided and why. Paraphrase your instructor’s comments and leave out names. AI feedback is off here. Use the checklist under the box.
 
-**Worked example.** The Dojo suggested adding an instructions field. The instructor asked where the incoming lead looks first. The designer kept the card to two fields because outgoing leads have little time, and tested whether anyone could find it. A question about visibility changed the test, even though the card stayed the same.
+Still waiting? Date the request in your log and [ask for a backup reviewer](artifact:cis502-schedule-a-15-minute-check-in). Keep drafting and add the reviewer’s question when you hear back.
+
+**Worked example.** The Dojo suggested adding an instructions field. The instructor asked where the incoming lead looks first. The volunteer kept the card to two fields because the outgoing lead had little time to write. The instructor’s question changed the test: could the next lead find the card without help?
 
 ## The rough test
 
-Pair each of your top three to five assumptions with a quick way to check it, and explain why one poses the greatest risk. Describe the rough version you tried and what someone actually did. If you could not watch, use the record the task already leaves, such as a message thread, a ticket log, a sign-in sheet or meeting notes, with permission. Then say how that evidence affects the version you will take into real use.
+List three to five assumptions and a quick check for each. Which one worries you most, and why? Describe the rough version you tried and what someone did. If you couldn’t watch, use an existing record, such as a sign-in sheet or ticket log, with permission. How did that affect what you plan to try next?
 
-For example, a lead who finds a card **after a prompt** shows that its words may be clear, while discovery remains uncertain. On the next shift, record whether the lead finds it unprompted. Count follow-up questions separately. If a rough test has yet to happen, leave those rows open, run a small safe check, then return to finish this task.
+Suppose the lead understood the card **after you pointed to it**. You still don’t know if they’d find it on their own. Watch for that on the next shift and count follow-up questions separately.
 
-For the last row, open **Own your progress · First draft of the plan** at Step 2, **Choose two signals, predict the outcome and name your uncertainty**, row “Your prediction.” Keep both signals as they were or revise them after the test. Copy your prediction, or revise it and say why, before the first real use. Keep this file handy in Sprint 3. In Sprint 4 you'll copy this prediction beside what actually happened, so leave it as written once real use begins.
+Haven’t tried a rough test yet? Leave those rows open, run a small, safe check and come back to finish.
+
+Use the last row for two signals. What will you watch someone do to check your riskiest assumption? What outcome will you compare with the baseline from **Problem frame, tested**? Date your prediction before the first real use. Use the same unit and a comparable period. If your rough test changed your prediction, explain why.
+
+**Quick check.** Can you answer both questions from your last row?
+
+- How will you tell whether the lead read the card?
+- How many follow-up messages do you expect per shift, compared with before?
+
+Use your own two signals. Save this file for **Here’s my first version** and **Here’s what I changed and why**. You won’t upload the plan again.

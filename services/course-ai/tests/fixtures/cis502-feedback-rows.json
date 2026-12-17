@@ -17,7 +17,7 @@
     "activity": "cis502-options-and-direction",
     "checkpoint": "options",
     "row": "requirement",
-    "request": "Question: Which 501 requirement it serves\nWhich requirement from Section 4a does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
+    "request": "Question: Which 501 requirement it serves\nWhich requirement from your tested Problem Frame does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
     "withheld": false
   },
   {
@@ -66,7 +66,7 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "occasion",
-    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or item 6 of your restart brief), and what did you actually do?\nYour answer: (not entered)",
+    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or Readiness and next check in your Restart brief), and what did you actually do?\nYour answer: (not entered)",
     "withheld": false
   },
   {

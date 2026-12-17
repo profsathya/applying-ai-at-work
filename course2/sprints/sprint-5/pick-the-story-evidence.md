@@ -15,28 +15,34 @@ completion_requirement: must_view
 
 # Pick the evidence that tells your story
 
-Imagine handing a colleague two or three things that show what you tried. Choose them from work you already have and give each a caption explaining what the reader can learn from it.
+What could you show a colleague to explain what happened? Pick two or three things you already have. Give each a caption that points out what to notice.
 
 | Where to look | What it can show |
 |---|---|
-| Your 501 **Integrated Problem Document** or [Sprint 0 restart brief](artifact:cis502-prepare-for-your-kickoff), plus Sprint 1 **Options and direction** | The original gap, the people affected and why you chose this direction. Use these to set the scene. |
-| **Draft solution design** and **Here’s my first version** | What you intended, what you actually made, and how someone could use it. A photo, excerpt or short demonstration can show the working version. |
-| Your check-in updates and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx) | A dated trial, a stakeholder reaction or your own observation as the only user, and the evidence behind your revision. A small tally can show a change as well as its limits. |
-| The AI excerpts and decisions in your project log | A moment when you redirected AI or chose a different path. Save that moment for your reflection. |
+| **Problem frame, tested** (week 2) and **Options and direction** (week 3) | Who had the problem, what you saw before the change and why you chose that approach. Match each need to your 501 work or the Restart brief you brought into Sprint 1. |
+| **Draft solution design** and **Here’s my first version** | What you predicted in week 4 and what happened when someone tried it. Use the same unit you started with. A photo or demo can show the design. Look for a note or a count that shows who used it. |
+| Your check-in updates and **Here’s what I changed and why** (cis502-s4-what-i-changed-and-why.docx) | When you tried it, how someone reacted and why you made a change. If you were the only user, include what you noticed. |
+| Your Sprint 1–4 reflections and project log | Find a moment you disagreed with AI or changed course. Pair that decision with a dated note for Part 2. Don’t upload those files again. |
 
 ## Optional written example: the pickup slip
 
-**Part 1 · Story.** In a fictional shop, the packer had reopened two of the last five sealed bags to add a missing item. Rather than wait for a final check at pickup, the packer put a slip organized by shelf into use on Friday of week 5. Two of the next five bags still needed reopening. After losing their place in the bottom row of checkboxes, the packer drew a version with one box beside each item. The target was zero reopened bags. The new slip has not been tried. On the next interrupted order, the packer would watch whether the new boxes help them find the first unpacked item.
+**Part 1 · Story.** The packer at our fictional shop had to reopen two of five bags to add a missing item. The goal was to get that down to zero. On Friday of week 5, the packer tried a slip organized by shelf. Two of the next five bags still needed reopening.
+
+What went wrong? After an interruption, the packer couldn’t match the checkboxes at the bottom of the slip to the items in the bag. They drew a new slip with a box beside each item. They haven’t tried it yet. Next time someone interrupts them, can they see at a glance which item to pack next?
 
 **Part 1 · Evidence index.** Both items fit in the DOCX as text:
 
-1. **Friday, week 5 · original trial tally.** On real pickups, the packer used the slip on 5/5 orders but marked each item as it went into the bag on only 3/5. Bags reopened for missing items: 2/5 before, 2/5 with the slip, against a target of 0/5. This shows what the packer did and that the count did not improve on this occasion.
-2. **Tuesday, week 7 · revised blank slip.** “[Shelf] · [Item] · □ Packed” This shows *where the checkbox moved*, not that it prevented a mistake. No order numbers, names or customer records are needed.
+1. **Friday, week 5 · original trial tally.** The packer used the slip on all five pickups but marked each item as it went in on only three. Bags reopened: 2/5 before, 2/5 with the slip. The count didn’t improve that day.
+2. **Tuesday, week 7 · revised blank slip.** “[Shelf] · [Item] · □ Packed” shows *where the checkbox moved*. It can’t tell us yet whether the change prevented a mistake. Leave out order numbers, names and customer records.
 
-**Part 2 · Personal reflection.** Use your own notes: what did you notice in the moment that the tally misses? Which alternative did you set aside, and why? If a person or the Dojo suggested a different direction, what did you take from it or reject? End with the decision your next observation would help you make. Write this part yourself.
+**Part 2 · Personal reflection.** Look back at your notes. What did you notice that the tally missed? Which option did you set aside, and why? If someone or your Dojo suggested another approach, what did you take from it? What would your next observation help you decide? Write this part yourself.
 
 ## Write the outline yourself
 
-Before you open your Dojo, jot down **the problem**, **what you made or changed**, **where the evidence shows real use**, and **what the evidence supports**. Write the story from that outline or use it as speaking notes. The Dojo may ask what is unclear in the story. Check every factual claim against your notes and decide what to keep. Remove identifying details from anything you share; a blank layout and a dated count can stand in for a private photo or form. Keep the captions and any instructor-accessible links beside your outline. You will enter them in the final walkthrough’s evidence table and submit them in the same DOCX as the story.
+In week 9, outline **the problem**, **what you tried**, **what the person did or said** and **the result you can support**. If you were the only user, draw on your own observation. Use the outline to write or record the story yourself.
 
-If you would like an [optional week-9 review](artifact:cis502-schedule-a-15-minute-check-in) before you submit, send your outline and one evidence caption to your instructor through Canvas Inbox. Ask to talk it through or request written comments so you have time to revise.
+If you want a second look, give your Dojo only anonymous claims and captions. Ask, “Which claim goes beyond the evidence? Don’t rewrite it.” Check the reply against your log. For the packer, “I moved the boxes” is supported. “Moving them prevented mistakes” isn’t.
+
+Keep your captions and restricted links with the outline for the final walkthrough. A blank layout and a dated count can replace a private photo.
+
+Want an [optional week-9 review](schedule-a-15-minute-check-in.html)? Send your outline and one caption to your instructor in Canvas Inbox. Ask to talk it through or get written comments while you still have time to revise.

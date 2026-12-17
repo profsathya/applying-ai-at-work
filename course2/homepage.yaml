@@ -1,122 +1,166 @@
+hide_unpublished_items: true
 course:
   title: CIS 502 · Designing Solutions with AI
-  lead: Start with the problem you framed in CIS 501, or with the Sprint 0 restart brief if you are new or missing a 501 file. By week 10, show what happened when you tried your solution,
-    including what fell short and why. Open a sprint below to return to your work.
+  lead: Open Welcome and set up your Dojo. Passed CIS 501? Go straight to Sprint 1.
+    No CIS 501 Pass and staying in 502? Work through both “If you didn’t take 501, start here” modules and wait for “Ready for Sprint 1” in your Week 2 assignment comments.
+    Allow about two weeks within the same self-paced term. The catch-up work does not replace a recorded Pass in 501 for the certificate.
   footer: Computing Talent Initiative · De Anza College · Designing Solutions with AI
 modules:
 - sprint: 0
   title: Sprint 0 · Get set up
-  tag: Before week 1
+  tag: Getting started
   open: true
-  goal: Set up your private 502 Dojo, gather your 501 work or restart brief, and arrange your week-1 kickoff.
-  prereq: Before week 1. Nothing to submit.
+  goal: Set up your private 502 Dojo and project log, then choose your route to Sprint 1.
+  prereq: Start as soon as you have access. Nothing to submit in Sprint 0.
   groups:
   - label: Work through these in order
     items:
     - slug: welcome-to-cis-502
       meta: Teaching page
+    - slug: your-path-through-cis-502
+      meta: Choose your route · Suggested pace for both paths
     - slug: set-up-your-502-dojo
       meta: Teaching page
     - slug: prepare-for-your-kickoff
-      meta: Week 1 kickoff · Meet or request written feedback
+      meta: Gather your notes · Optional kickoff, not a readiness review
     - slug: schedule-a-15-minute-check-in
-      meta: Book 15 minutes or request written feedback
+      meta: Shared Sprint 1 and 2 reviews · Meet for 15 minutes or request written feedback
     - slug: personalize-your-ai-coach
-      meta: Optional practice · Test one coaching preference
+      meta: Optional practice · Try one change to how your Dojo replies
+- sprint: 6
+  order: 1
+  title: 'If you didn’t take 501, start here · Week 1: Frame a real problem'
+  tag: 501 catch-up · Week 1 of 2
+  open: false
+  goal: Choose a problem you can investigate, talk to someone affected and revise your frame using evidence.
+  prereq: Set up your project log in Sprint 0. If you passed 501, skip both catch-up modules.
+  groups:
+  - label: Build one private Restart brief
+    items:
+    - slug: 501-bridge-find-a-problem
+      meta: Compare two real problems and choose a backup
+    - slug: 501-bridge-listen-to-stakeholders
+      meta: Talk to someone affected and find out who sets limits
+    - slug: 501-bridge-revise-your-frame
+      meta: Record what you checked and decide what to check next
+    - slug: 501-bridge-draft-problem-frame
+      meta: Submit your draft · Word · Not counted in your grade
+- sprint: 7
+  order: 2
+  title: 'If you didn’t take 501, start here · Week 2: Test your frame'
+  tag: 501 catch-up · Week 2 of 2
+  open: false
+  goal: Check an assumption, measure what happens now and use the evidence to decide what any solution must do.
+  prereq: Complete Week 1 and bring the same Restart brief. Wait for “Ready for Sprint 1” before using it in your project.
+  groups:
+  - label: Finish and review your Restart brief
+    items:
+    - slug: 501-bridge-test-baseline
+      meta: Run a real check and record a repeatable baseline
+    - slug: 501-bridge-define-requirements
+      meta: Identify two to four testable needs and one tradeoff
+    - slug: 501-bridge-readiness-review
+      meta: See what your instructor checks and where to find their decision
+    - slug: 501-bridge-tested-problem-frame
+      meta: Submit your revision · Word · Wait for Ready for Sprint 1
 - sprint: 1
+  order: 3
   title: Sprint 1 · Choose a direction
   tag: Weeks 1–2
-  support_milestone: Week 1 kickoff
+  support_milestone: Week 2 problem review
   open: false
-  goal: Check your 501 direction against current evidence and choose a solution you have the resources to try.
-  prereq: Bring your Integrated Problem Document, Stakeholder Map and Readiness Report, or the Sprint 0 restart brief
-    if you are new to this sequence or missing a file.
+  goal: In week 1, find out how often the problem happens or who it affects. In week 2, review what you learned with your instructor.
+  prereq: Bring your latest dated CIS 501 check or the Restart brief your instructor cleared. Reuse evidence that still fits your problem.
   groups:
   - label: Work through these in order
     items:
     - slug: return-to-your-problem
-      meta: Week 1 · Prepare one question for your kickoff
+      meta: Week 1 · Reuse a dated check that still fits, or make a new one
     - slug: where-im-starting
       meta: Required check-in · Not counted in your grade
-    - slug: compare-ways-to-close-the-gap
-      meta: Teaching page
-    - slug: options-and-direction
-      meta: Graded submission · Complete/Incomplete
+    - slug: problem-frame-tested
+      meta: Week 2 · Graded submission · Complete/Incomplete
     - slug: sprint-1-reflection
       meta: Required reflection · Not counted in your grade
 - sprint: 2
+  order: 4
   title: Sprint 2 · Plan and challenge the first version
   tag: Weeks 3–4
-  support_milestone: Plan challenge with your instructor
+  support_milestone: Week 4 plan challenge
   open: false
-  goal: Turn the chosen direction into a first design and test its riskiest assumption before you invest.
-  prereq: Bring the option you chose, the requirement it should meet and your project log.
+  goal: Choose an approach in week 3. In week 4, ask your Dojo and then your instructor to question your plan. Try a small test.
+  prereq: Bring your week 2 file (Problem frame, tested), review notes and project log.
   groups:
   - label: Work through these in order
     items:
+    - slug: compare-ways-to-close-the-gap
+      meta: Week 3 · Compare two or three ways to solve the problem
+    - slug: options-and-direction
+      meta: Week 3 · Graded submission · Complete/Incomplete
     - slug: plan-a-version-you-can-try
-      meta: Teaching page
-    - slug: first-draft-of-the-plan
-      meta: Required check-in · Not counted in your grade
+      meta: Week 4 · Draft privately in your project log
     - slug: challenge-the-plan
-      meta: Week 3 or 4 · Ask your instructor to challenge your plan
+      meta: Week 4 · Ask your Dojo first, then your instructor
     - slug: draft-solution-design
-      meta: Graded submission · Complete/Incomplete
+      meta: Week 4 · Required check-in · Not counted in your grade
     - slug: sprint-2-reflection
       meta: Required reflection · Not counted in your grade
 - sprint: 3
+  order: 5
   title: Sprint 3 · Try the first version
   tag: Weeks 5–6
-  support_milestone: First trial check-in
+  support_milestone: Week 5 written update
   open: false
-  goal: Put a first version into real use and show what you observed.
-  prereq: Bring your Draft solution design, with its rough test and two signals, and your project log.
+  goal: Try your first version during a real task. Show what you or someone else did and what happened.
+  prereq: Bring your project log and Draft solution design. Find your rough test and two signals in Step 3.
   groups:
   - label: Work through these in order
     items:
     - slug: get-ready-for-the-first-trial
-      meta: Week 5 · Request a trial check-in or written feedback
+      meta: Week 5 · Prepare for real use and flag obstacles
     - slug: own-your-progress-first-trial-update
       meta: Required check-in · Not counted in your grade
     - slug: follow-the-first-real-use
       meta: Teaching page
     - slug: heres-my-first-version
-      meta: Graded submission · Complete/Incomplete
+      meta: Week 6 · Graded submission · Complete/Incomplete
     - slug: sprint-3-reflection
       meta: Required reflection · Not counted in your grade
 - sprint: 4
+  order: 6
   title: Sprint 4 · Change the solution using evidence
   tag: Weeks 7–8
-  support_milestone: Revision check-in
+  support_milestone: Week 7 written update
   open: false
-  goal: Use the same outcome and assumption measures to decide what to change or keep.
-  prereq: Keep using the version from Here’s my first version and record each new use in your project log.
+  goal: Did the problem improve? Did anyone use your solution as planned? Use both answers to decide what to keep or change.
+  prereq: Start with your most recent trial, even if it’s the one in Here’s my first version. Record any new use in your project log.
   groups:
   - label: Work through these in order
     items:
     - slug: compare-the-trial-with-your-plan
-      meta: Week 7 · Review evidence before your instructor check-in
+      meta: Week 7 · Review the evidence for your update
     - slug: revision-update
       meta: Required check-in · Not counted in your grade
     - slug: choose-the-next-change
       meta: Teaching page
     - slug: what-i-changed-and-why
-      meta: Graded submission · Complete/Incomplete
+      meta: Week 8 · Graded submission · Complete/Incomplete
     - slug: sprint-4-reflection
       meta: Required reflection · Not counted in your grade
 - sprint: 5
+  order: 7
   title: Sprint 5 · Tell the story and reflect
   tag: Weeks 9–10
   support_milestone: Optional story review
   open: false
-  goal: Show your actual solution, the evidence from use and the judgment you contributed.
-  prereq: Bring your project log and Here’s what I changed and why from Sprint 4.
+  goal: Show your solution and what happened when you tried it. Explain one decision you made and why.
+  prereq: Bring your project log, your Sprint 1–4 reflections and Here’s what I changed and why from Sprint 4.
   groups:
   - label: Work through these in order
     items:
     - slug: pick-the-story-evidence
       meta: Week 9 · Optional story review, live or in writing
     - slug: share-your-story
-      meta: Teaching page
+      meta: Week 9 · Draft privately, no separate submission
     - slug: the-story-and-the-reflection
-      meta: Graded submission · Complete/Incomplete
+      meta: Week 10 · Graded submission · Complete/Incomplete

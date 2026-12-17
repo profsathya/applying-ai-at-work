@@ -3,10 +3,10 @@ type: assignment
 title: Options and direction Canvas Walkthrough
 slug: options-and-direction
 artifact_id: cis502-options-and-direction
-sprint: 1
-week: 2
-module: Sprint 1 · Choose a direction
-position: 5
+sprint: 2
+week: 3
+module: Sprint 2 · Plan and challenge the first version
+position: 3
 publish: true
 delivery_mode: guided_assignment
 submission_type: file_upload
@@ -21,11 +21,11 @@ guided_assignment:
   purpose: Choose a direction you can try and explain why it fits your evidence and constraints.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
   feedback_protocol: walkthrough-v1
-  export_filename: cis502-s1-options-and-direction.docx
+  export_filename: cis502-s2-options-and-direction.docx
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 1 graded assignment: Options and direction. Two or three options compared against the learner''s 501 requirements, the direction chosen, and the baseline Sprint 2 builds on.'
+  - 'CIS 502, Sprint 2, week 3: Options and direction. Use the requirements and baseline from Problem frame, tested. Keep this file for your week 4 plan.'
   tasks:
   - id: options
     kind: table
@@ -62,7 +62,7 @@ guided_assignment:
         response: true
       guidance:
         example: 'Binder card: the outgoing lead fills in two fields, next owner and next action, on a card in the handoff binder. Spoken handoff: at shift change both leads stand at the desk for two minutes while the outgoing lead names each open request and its next owner.'
-        avoid: Same fields in a different tool is one option, not two. A chat message with the card's two fields is the card in another medium, not a different response to the gap.
+        avoid: Counting the same idea twice. Moving the two fields from a card to a chat message doesn’t change how the handoff works.
     - id: source
       label: Where the idea came from
       cells:
@@ -80,10 +80,12 @@ guided_assignment:
         avoid: Treating an AI suggestion as checked. Until a source, observation or conversation confirms it, label it a possibility.
     - id: requirement
       label: Which 501 requirement it serves
+      display_label: Requirement fit
+      display_question: Which need from Problem frame, tested does each option meet, and which does it strain?
       cells:
       - text: 'Which 501 requirement it serves
 
-          Which requirement from Section 4a does it meet, and which does it strain?'
+          Which requirement from your tested Problem Frame does it meet, and which does it strain?'
       - text: ''
         response: true
       - text: ''
@@ -92,7 +94,7 @@ guided_assignment:
         response: true
       guidance:
         example: Both meet "the incoming lead can tell who owns each open request." The card keeps writing to two fields during a busy shift. The spoken handoff needs no writing but fails when the two leads are not at the desk at the same time.
-        avoid: Marking every requirement as met. Name the one it serves best and the one it strains.
+        avoid: Don’t mark every need as met. Name the one each option serves best and the one it strains.
     - id: cost
       label: What it costs and who pays
       cells:
@@ -148,7 +150,7 @@ guided_assignment:
         response: true
       guidance:
         example: The spoken handoff lets the incoming lead ask a question on the spot. With the card, she has to work from what the outgoing lead wrote.
-        avoid: Saying nothing is lost. Every choice gives something up; name it so a reader can see the trade.
+        avoid: Skipping what the other option does better. With a spoken handoff, for example, the next lead can ask a question right away.
     - id: resources
       label: What you have to try it
       cells:
@@ -175,9 +177,11 @@ guided_assignment:
     - Explain a feasible choice over a named alternative using the requirement that mattered most, what you give up, the
       resources you have and a starting count with its unit, a dated observation or when you will get one.
   final_check:
-  - I compared at least two genuinely different options and said where each came from and how I checked it.
-  - I named the requirement that decided my choice, what I give up and the resources I have.
-  - I recorded my baseline with its unit, or when and how I will get one.
+  - I compared two or three different ways to close the same gap. I said how each works, where I found it and how I checked it.
+  - I named a requirement each option meets, one it strains and who pays the cost.
+  - I explained which requirement decided my choice, what I give up and what I have to try it.
+  - I included my starting count with its unit and time period, a dated observation or a plan for when and how to get one.
+  - I labeled paraphrases and removed names, including my own.
 points: 50
 grading_type: pass_fail
 allowed_extensions:
@@ -187,16 +191,26 @@ learning_goal: Choose a direction you can try and explain why it fits your evide
 
 # Options and direction
 
-Open your **Integrated Problem Document** at sections 4a–4c, your **Stakeholder Map** and your check-in, **Own your progress · Where I’m starting**. Your Sprint 0 restart brief can stand in for the 501 documents. By the end of week 2, use a requirement, a conflict and the gap left by an existing approach to make one choice. A routine, a message template or an agreement can be a candidate.
+Open **Problem frame, tested** and your review notes. Use the feedback to decide which requirements to keep or change. Still waiting? Mark the review pending, [ask for a backup reviewer](artifact:cis502-schedule-a-15-minute-check-in) and keep drafting. Your week 3 goal is to choose one way to close the gap. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
 
 ## Compare two or three options
 
-Answer each row for each option, starting with a short name for it. Include one source or observation you checked in your setting, your field or another field. Label anything suggested by AI that you have not checked. If a row repeats what someone told you, write a labeled paraphrase and leave out names before you request feedback. Two options are enough. Leave the third column empty unless you have a third direction to compare.
+Give each option a short name. If you have two, leave the third column blank.
 
-Each option should be a different response to the same gap. In the fictional handoff, an incoming lead needs to see who owns the next action, while the outgoing lead has little time to write. A paper order slip described by a café worker suggested a two-field binder card. A neighboring volunteer group suggested a second option: a standing two-minute spoken handoff at shift change. A chat message with the card's two fields would not be a third option. It is the card in another tool.
+For each, name a source or observation you checked in your setting, your field or another field. Label unchecked AI suggestions. If you describe what someone said, label it as a paraphrase and leave out names before requesting feedback.
+
+In the volunteer handoff example, the incoming lead needs to know who’s handling each request. The outgoing lead has little time to write. A café worker’s order slip gave the volunteer one idea: a binder card with two fields. A nearby volunteer group gave them another: spend two minutes talking through open requests at shift change. Sending the same two fields in a chat message would still be the first idea.
+
+Use the same two to four requirements from **Problem frame, tested** for every option. In **Requirement fit**, name a need each option meets and one it strains. For example, a spoken handoff takes no writing, but the next lead may miss the update if shifts don’t overlap.
 
 ## Choose a direction
 
-Which requirement mattered most? Explain why one option is worth trying and what you give up by choosing it. Name the time, tools and people available. Bring forward your baseline from the row “What you'll count or watch next” in your check-in, or from your project log: a starting count with its unit, or a dated observation. If you have neither, say when and how you will capture one. Sprint 2 builds on it.
+Which requirement tipped the decision? Explain what you give up by choosing this option. Check what you can actually use this week: time, materials, permission and help.
 
-The volunteer chose the card because the binder and two willing leads were already there, and it kept writing to two fields. Choosing it gives up the chance to ask the outgoing lead a question on the spot. Three follow-up messages per shift gives the pair a starting measure. Whether the next lead will actually read the card is the question they take into Sprint 2. Submit the exported Word file, cis502-s1-options-and-direction.docx, in Canvas and keep a copy for your Sprint 2 design.
+If both leads said yes, their agreement is **confirmed**. If you think they’ll agree but haven’t asked, it’s still **inferred**.
+
+Copy your week 2 baseline with its unit and time period, or your dated observation. If you switched problems, explain why and use the new starting point. Still missing evidence? Say when and how you’ll get it. Don’t invent a count.
+
+The volunteer chose the card. They already had a binder and two leads willing to try it. Filling in two fields would be quick, but the incoming lead would lose the chance to ask a question on the spot. Right now, the lead sends three follow-up messages per shift. In week 4, the volunteer needs to check whether the next lead will even see the card.
+
+For **Complete**, show how you checked two or three different options against the same requirements. Explain which requirement decided your choice, what you have to try it, what you give up and where you’re starting. Keep **cis502-s2-options-and-direction.docx** for your plan.

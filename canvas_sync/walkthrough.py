@@ -163,8 +163,11 @@ def _source_table(task: dict, *, has_feedback: bool,
     total = sum(weights)
     colgroup = '<colgroup>' + ''.join(
         f'<col style="width:{weight / total * 100:.4f}%">' for weight in weights) + '</colgroup>'
-    headings = ''.join(f'<th scope="col">{html.escape(column["label"])}</th>' for column in columns)
-    header = f'<thead><tr>{headings}</tr></thead>' if task.get('header_rows', 1) else ''
+    # Explicit roles retain native table semantics when stacked CSS sets display:block.
+    def role(kind):
+        return f' role="{kind}"' if stacked else ''
+    headings = ''.join(f'<th scope="col"{role("columnheader")}>{html.escape(column["label"])}</th>' for column in columns)
+    header = f'<thead{role("rowgroup")}><tr{role("row")}>{headings}</tr></thead>' if task.get('header_rows', 1) else ''
     rows = []
     controls = []
     people_rows = []
@@ -174,19 +177,23 @@ def _source_table(task: dict, *, has_feedback: bool,
         response_row = any(cell.get('response') for cell in row['cells'])
         if response_row:
             response_number += 1
-        row_label = row.get('label') or f'Row {response_number}'
+        row_label = row.get('display_label') or row.get('label') or f'Row {response_number}'
         withheld = bool(response_row and has_feedback and row.get('reports_on_people'))
         if withheld:
             people_rows.append(row)
         feedback_key = (html.escape(f'{ident}.{row["id"]}', quote=True)
-                        if response_row and has_feedback and not withheld else '')
+                        if response_row and has_feedback and not withheld
+                        and row.get('feedback_enabled', True) else '')
         feedback_result_id = f'walk-feedback-{ident}-{row["id"]}' if feedback_key else ''
         for column_index, (column, cell) in enumerate(zip(columns, row['cells'])):
             if column_index == 0 and field_names_only and cell['text']:
                 source_text = f'<strong>{html.escape(cell["text"].split(chr(10), 1)[0])}</strong>'
             else:
-                source_text = (_field_cell_text(task, cell['text'], labels) if column_index == 0
-                               else html.escape(cell['text']).replace('\n', '<br>'))
+                visible_text = cell['text']
+                if column_index == 0 and row.get('display_question'):
+                    visible_text = f'{row_label}\n\n{row["display_question"]}'
+                source_text = (_field_cell_text(task, visible_text, labels) if column_index == 0
+                               else html.escape(visible_text).replace('\n', '<br>'))
             content = f'<div class="walk-source-cell-text">{source_text}</div>' if source_text else ''
             if column_index == 0 and not field_names_only:
                 content += _guidance(row, labels)
@@ -205,6 +212,8 @@ def _source_table(task: dict, *, has_feedback: bool,
                 classes.append('walk-source-input-cell')
                 if stacked:
                     label_attr = f' data-label="{html.escape(column["label"], quote=True)}"'
+                    if column_index == 0 and not source_text:
+                        content = f'<span class="walk-stacked-row-name">{html.escape(row_label)}</span>' + content
             if feedback_key and column_index == len(columns) - 1:
                 classes.append('walk-feedback-anchor')
                 content += (f'<div class="walk-row-feedback-control"><button type="button" '
@@ -218,9 +227,9 @@ def _source_table(task: dict, *, has_feedback: bool,
                 content += ('<div class="walk-row-feedback-control walk-row-feedback-off">'
                             f'<span>No AI feedback</span><small>{html.escape(row_label)}: checklist below</small></div>')
             cell_class = f' class="{" ".join(classes)}"' if classes else ''
-            cells.append(f'<td{cell_class}{label_attr}>{content}</td>')
+            cells.append(f'<td{role("cell")}{cell_class}{label_attr}>{content}</td>')
         row_class = 'walk-source-response-row' if response_row else 'walk-source-static-row'
-        rows.append(f'<tr class="{row_class}">' + ''.join(cells) + '</tr>')
+        rows.append(f'<tr{role("row")} class="{row_class}">' + ''.join(cells) + '</tr>')
         if feedback_key:
             controls.append(
                 f'<div class="walk-row-feedback-result"><strong>{html.escape(row_label)}</strong>'
@@ -234,12 +243,14 @@ def _source_table(task: dict, *, has_feedback: bool,
     help_text = ('Use this table as a reference.' if task.get('read_only') else
                  f'Write in the open cells. {row_control} after you write in it.'
                  if controls else 'Write in the open cells. Each row grows as you type.')
+    if controls and any(row.get('feedback_enabled') is False for row in task['rows']):
+        help_text = 'Write in the open cells. Use AI feedback where it’s available.'
     table = (f'<p class="walk-table-help">{help_text}</p>'
              '<p class="walk-table-scroll-hint">Scroll sideways to see all columns.</p>'
              f'<div class="{scroll_class}" role="region" aria-label="{html.escape(task["prompt"], quote=True)} table" '
-             f'style="--walk-table-min-width:{minimum_width}px" tabindex="0"><table class="walk-source-table"><caption class="walk-sr-only">'
+             f'style="--walk-table-min-width:{minimum_width}px" tabindex="0"><table class="walk-source-table"{role("table")}><caption class="walk-sr-only">'
              f'{html.escape(task["prompt"])}</caption>{colgroup}{header}'
-             f'<tbody>{"".join(rows)}</tbody></table></div>')
+             f'<tbody{role("rowgroup")}>{"".join(rows)}</tbody></table></div>')
     feedback = (f'<section class="walk-row-feedback-results" aria-label="AI feedback results">'
                 f'{"".join(controls)}</section>' if controls else '')
     people = ''
@@ -357,9 +368,20 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                            'Select Download as Word document below. In Canvas, select Start Assignment, attach '
                            'the Word document and any other files named in the instructions above, then select '
                            'Submit Assignment. Saving or downloading here does not submit your work.')
-        if word_upload and frontmatter.get('allowed_extensions') == ['docx']:
+        if config.get('independent_reflection'):
+            intro = ('Write this reflection yourself, without AI. '
+                     'Your draft saves in this browser on this device when storage is available.')
+            final_direction = ('Select Download as Word document and check your answers in the file. '
+                               'In Canvas, select Start Assignment, choose File Upload and attach the Word document (.docx). '
+                               'Select Submit Assignment and check for the submission confirmation. '
+                               'Downloading alone does not submit your work.')
+        elif word_upload and frontmatter.get('allowed_extensions') == ['docx']:
             intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
-                     'Write your own answer first. Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.')
+                     'Write your own answer first. ' + (config.get('feedback_availability') or
+                     'Then, if you want, select Get AI feedback on one response and decide what to revise in your own words.'))
+            if not config.get('feedback_endpoint'):
+                intro = ('Write in the spaces below. Your draft saves in this browser on this device when storage is available. '
+                         'AI feedback is off for this walkthrough. Use the checks under each question.')
             final_direction = ('Select Download as Word document. Open the DOCX to check your answers. Put any required '
                                'evidence, including images or instructor-accessible links, inside this document. In Canvas, '
                                'select Start Assignment, choose File Upload, attach the one .docx file, then select Submit Assignment '
@@ -395,6 +417,8 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
     records = ('Keep the downloaded Word document as your durable copy after submitting it.' if word_upload else
                'Keep your own copy in your workbook or another document you can return to. '
                'Use the copy or download controls below before leaving this page.')
+    if config.get('independent_reflection'):
+        records = 'Submit just the Word file. Keep a copy so you can look back at what you wrote.'
     if destination and not word_upload:
         records = (f'Keep your own copy in <a href="{html.escape(destination["url"], quote=True)}" '
                    f'target="_blank" rel="noopener">{html.escape(destination["label"])}</a>. '
@@ -416,6 +440,11 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
         payload['askLabel'] = dict(label_pairs)['ask']
     serialized = json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     docx_script = (ASSETS / 'walkthrough-docx.js').read_text() if config.get('export_filename') else ''
+    # Use learner-facing aliases in Word only. Keep the raw field labels and
+    # cells for the feedback service, and unrelated walkthroughs byte-stable.
+    if docx_script and any(row.get('display_question') for task in config['tasks']
+                           for row in task.get('rows', [])):
+        docx_script += (ASSETS / 'walkthrough-docx-labels.js').read_text()
     table_script = (ASSETS / 'walkthrough-tables.js').read_text() if has_table else ''
     step_style = f"<style>{(ASSETS / 'walkthrough-steps.css').read_text()}</style>" if group_ids else ''
     if config.get('stacked_tables'):
@@ -433,7 +462,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                       '<button type="button" id="walk-clear-no">Keep draft</button></div>' if has_writable else '')
     return f'''<style>{(ASSETS / 'guided-walkthrough.css').read_text()}</style>{step_style}
 <div class="guided-workspace guided-walkthrough" id="guided-workspace">
-<aside class="walk-intro"><h2>How this Canvas Walkthrough works</h2><p>{html.escape(intro)}</p>
+<aside class="walk-intro"><h2>{'How to complete this reflection' if config.get('independent_reflection') else 'How this Canvas Walkthrough works'}</h2><p>{html.escape(intro)}</p>
 <p>{records}</p>
 {feedback_intro}
 <p id="walk-save-status" role="status" aria-live="polite">{html.escape(save_message)}</p></aside>
