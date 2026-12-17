@@ -22,6 +22,8 @@ guided_assignment:
   standalone: true
   presentation: walkthrough
   criteria_open: false
+  stacked_tables: true
+  after_submit_section: "After you submit: your week 2 review"
   purpose: Use a real check to decide whether a problem is worth pursuing and what a solution must do.
   feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
     and your instructor, not the AI feedback service.
@@ -34,7 +36,7 @@ guided_assignment:
     prompt: What did the problem cost someone?
     instruction_section: What did the problem cost someone?
     criteria:
-    - A specific occasion, the affected person or role and a concrete cost.
+    - A specific occasion and a concrete cost for each affected role, including your own if relevant.
     feedback_enabled: false
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
@@ -44,7 +46,7 @@ guided_assignment:
     prompt: What already helps, and where does it fall short?
     instruction_section: What already helps, and where does it fall short?
     criteria:
-    - A real source or routine, what it already does and one remaining gap.
+    - A real source or routine, one remaining gap and why the better state from your frame still fits or has changed.
     feedback_enabled: false
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
@@ -70,15 +72,77 @@ guided_assignment:
       and your instructor, not the AI feedback service.
   - id: requirements
     kind: response
-    prompt: What will you work on, and what must any solution do?
-    instruction_section: What will you work on, and what must any solution do?
+    prompt: Decide which problem to work on
+    instruction_section: Decide which problem to work on
     criteria:
-    - An evidence-based choice and two to four testable needs with a source for each.
+    - A decision to keep, revise or switch problems, tied to a finding.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+  - id: requirement-table
+    kind: table
+    prompt: List what any solution must do
+    instruction_section: List what any solution must do
+    criteria:
+    - Two to four requirements without naming a fix, with evidence and a test for each.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
+    columns:
+    - id: requirement
+      label: Requirement
+    - id: evidence
+      label: How I know it matters
+    - id: test
+      label: How I’ll test it
+    rows:
+    - id: requirement-1
+      label: Requirement 1
+      cells:
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+    - id: requirement-2
+      label: Requirement 2
+      cells:
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+    - id: requirement-3
+      label: Requirement 3 (optional)
+      cells:
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+    - id: requirement-4
+      label: Requirement 4 (optional)
+      cells:
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+      - text: ''
+        response: true
+  - id: next-check
+    kind: response
+    prompt: Plan your next check
+    instruction_section: Plan your next check
+    criteria:
+    - A place where requirements might compete and a specific check to investigate it.
     feedback_enabled: false
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
   final_check:
-  - I named who paid the cost, what already helps and where it falls short.
+  - I named the cost for each affected role, where the current approach falls short, and what better would look like now.
   - I dated my check outside the chat and separated what I confirmed from what I inferred.
   - I gave a starting count with its unit and time period or a dated observation I can repeat. I flagged any missing evidence.
   - I explained why I’ll keep, revise or switch problems. For each of my two to four requirements, I named the source and how I’ll test it.
@@ -88,7 +152,7 @@ guided_assignment:
 
 # Problem frame, tested
 
-Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Your last answer can be a short list.
+Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Then make a decision, list your requirements and plan what to check next.
 
 - **Bringing 501 work?** Use the relevant parts of your Integrated Problem Document and Stakeholder Map. Follow up on the gap from Readiness Report Parts 4 and 5.
 - **Using a cleared Restart brief?** Bring your frame, stakeholder evidence, baseline and two to four needs. Update what the reviewer flagged.
@@ -101,15 +165,17 @@ The pickup examples are fictional. Use your own observations.
 
 ## What did the problem cost someone?
 
-Think back to the last time it happened. Who had to wait, redo work, spend money or take a risk? Paraphrase what people told you and identify them by role. If it happened to you, describe your experience.
+Think back to the last time it happened. Start with the people you named in Part 3a of your CIS 501 problem frame or in your cleared Restart brief. For each affected role, describe what that instance cost them: time, money, extra work or stress. Include your own cost if you were affected. Use roles, not names, and label anything you paraphrase.
 
-> **Example.** A customer waited while I reopened a sealed pickup bag to add a missing item. Customer (paraphrased): They were in a hurry and needed to leave.
+> **Pickup example.** The customer had to wait while I reopened a sealed bag to add a missing item. Customer (paraphrased): They were in a hurry and needed to leave. I was packing orders, so fixing this one delayed my next order.
 
 ## What already helps, and where does it fall short?
 
-Look at how people handle the problem now, outside the chat. What does that approach help them do? What do they still need? Say who sets limits or gives permission, what you checked and what’s still unknown.
+Look at how people handle the problem now, outside the chat. What does that approach help them do, and where does it fall short? Say who sets limits or gives permission, what you checked and what’s still unknown.
 
-> **Example.** I checked the printed order. It lists every item but doesn’t show what’s in the bag. The shift lead sets staffing. I work alone at pickup and haven’t asked whether anyone else can help.
+Go back to the **It could** line or Part 5 (**What fixed would look like**) in your CIS 501 frame, or the better state in your Restart brief. Is that still the change you want? Say what you’d keep or revise, and why.
+
+> **Pickup example.** The printed order lists the items but doesn’t show what made it into the bag. The shift lead sets staffing, and I don’t know whether anyone can help. I still want complete bags, but now I’d spell out that one person needs to catch missing items before sealing. On this shift, I was packing alone.
 
 ## What could make you change your mind?
 
@@ -125,22 +191,31 @@ Record a count with its unit and time period or a dated observation you can repe
 
 > **Example.** On Tuesday, before changing anything, I reopened 2 of 5 bags to add a missing item. I counted each order once, even if I reopened it twice.
 
-## What will you work on, and what must any solution do?
+## Decide which problem to work on
 
-A **requirement** says what any solution must do or must not disrupt. Start with Section 4a of your Integrated Problem Document or **Requirements and tradeoff** in your Restart brief. Use your new evidence if you switched problems.
+Will you keep, revise or switch problems? Name the finding that helped you decide. If this box loads an earlier draft with all three answers together, keep the decision here and move the other notes into the table and next check below.
 
-1. **Your decision.** Will you keep, revise or switch problems? Which finding helped you decide?
-2. **Your requirements.** List two to four needs without naming a tool or fix. For each, say how you know it matters and how you’ll test it.
-3. **Your next check.** Where might the requirements compete? How will you find out?
+> **Pickup example.** I’ll keep the problem. I reopened two of five bags during one shift, so it wasn’t just one missed item.
 
-> **Pickup example.** I’ll keep the problem. I reopened two of five bags.
+## List what any solution must do
+
+A **requirement** says what any solution must do or must not disrupt. Start with Section 4a of your Integrated Problem Document or **Requirements and tradeoff** in your Restart brief. If you switched problems, use evidence from the new one.
+
+List two to four requirements, one per row. For each, explain why it matters and how you’d test it. Leave unused rows blank. Instead of naming a fix like “use a checklist,” state what you need the fix to do.
+
+> **Pickup example.** Catch missing items before sealing: a customer had to wait for a correction. I’ll count how many sealed bags I have to reopen.
 >
-> - **Catch missing items before sealing.** A customer had to wait. I’ll count how many bags I reopen to add an item.
-> - **Work with one packer.** I’m usually alone at pickup. I’ll note when I need help.
->
-> Checking every item alone might keep customers waiting. I’ll time my next five pickups to see how much time I have.
+> Work with one packer: I usually work pickup alone. I’ll note each time I need someone else to step in.
 
-For **Complete**, show the cost, gap, dated check and starting point. Use that evidence to explain your decision and two to four testable requirements. A check that changed your mind counts.
+## Plan your next check
+
+Where might your requirements compete? Say what you’ll check next to find out.
+
+> **Pickup example.** Checking every item alone might make customers wait longer. I’ll time the next five pickups to see how much time I have.
+
+For **Complete**, show the cost, gap, dated check and starting point from the first four steps. Use that evidence to explain your decision and two to four testable requirements. A check that changed your mind counts.
+
+## After you submit: your week 2 review
 
 **Submit, then get your review. Use the feedback in Options and direction.**
 

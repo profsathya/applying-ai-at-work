@@ -74,3 +74,17 @@ def partition_instruction_sections(rendered: str, tasks: list[dict]) -> tuple[st
         task['id']: sections[task['instruction_section']][0]
         for task in tasks if 'instruction_section' in task
     }
+
+
+def partition_guided_sections(rendered: str, tasks: list[dict], *,
+                              after_submit_section: str | None = None) -> tuple[str, dict[str, str], str]:
+    """Extract an opt-in after-submit section without creating a response task."""
+    if after_submit_section is None:
+        intro, sections = partition_instruction_sections(rendered, tasks)
+        return intro, sections, ''
+    marker = ''  # Task IDs are nonempty.
+    intro, sections = partition_instruction_sections(
+        rendered, [*tasks, {'id': marker, 'instruction_section': after_submit_section}],
+    )
+    after_submit = sections.pop(marker)
+    return intro, sections, after_submit

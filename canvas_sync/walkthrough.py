@@ -277,7 +277,8 @@ def _repeated_step(task: dict, number: int, teaching: str, response: str, guide:
 <button type="button" class="walk-accordion-done" data-walk-done>Done, go to next</button></div></section>'''
 
 
-def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: dict[str, str]) -> str:
+def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: dict[str, str], *,
+                            after_submit_html: str = '') -> str:
     config = frontmatter['guided_assignment']
     label_pairs = guidance_labels(config)
     group = config.get('repeated_tables') or {}
@@ -460,6 +461,7 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
                       '<div id="walk-clear-confirm" hidden><p>Clear this saved draft? Keep a copy first.</p>'
                       '<button type="button" id="walk-clear-yes">Clear draft</button>'
                       '<button type="button" id="walk-clear-no">Keep draft</button></div>' if has_writable else '')
+    after_submit = f'<section class="walk-step walk-after-submit">{after_submit_html}</section>' if after_submit_html else ''
     return f'''<style>{(ASSETS / 'guided-walkthrough.css').read_text()}</style>{step_style}
 <div class="guided-workspace guided-walkthrough" id="guided-workspace">
 <aside class="walk-intro"><h2>{'How to complete this reflection' if config.get('independent_reflection') else 'How this Canvas Walkthrough works'}</h2><p>{html.escape(intro)}</p>
@@ -472,5 +474,5 @@ def render_walkthrough_body(frontmatter: dict, intro_html: str, task_sections: d
 <p id="walk-copy-status" role="status" aria-live="polite"></p>
 {plain_output}{rich_output}
 {clear_controls}
-</section><script type="application/json" id="guided-config">{serialized}</script>
+</section>{after_submit}<script type="application/json" id="guided-config">{serialized}</script>
 <script>{table_script}</script><script>{docx_script}</script><script>{(ASSETS / 'guided-walkthrough.js').read_text()}</script>{step_script}</div>'''
