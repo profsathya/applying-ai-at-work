@@ -16,7 +16,7 @@ The records for the six graded items are in section 2. Each follows `course1/des
 
 Carried in from the 501 first batches: rungs only, no single-point deductions; score each thing once; a held or unchanged result, with why, is a full answer; AI-shaped writing is noted for a check-in, not deducted; read for meaning, and if the idea is there in the learner's own words, give the points; a blank part is a 1 on its line, not a 0 on the item.
 
-Open decision for the header of each record: whether the student sees the points or Complete/Incomplete. The records are written at 50 with 35 passing either way.
+Decision (Leslie, 17 December): the points show on the page. Each line carries its points ("14 points") and the standing instruction says "50 points; 35 passes" with the gate, as in 501. The Canvas grade can stay Complete/Incomplete; the page is where the student sees the weight. If the team later decides to hide the points (Jeremy is checking the research on pass/no-pass with feedback for 501), the change is to drop the point values from the lines and the 50/35 sentence from the standing instruction on each walkthrough; the records and the scoring do not change. That is cheap to do before launch and expensive after students have submitted toward a visible target, so the points show from day one.
 
 ## 2. Self-check records
 
