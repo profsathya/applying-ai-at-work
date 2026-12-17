@@ -114,7 +114,9 @@ class TestedFramePath(unittest.TestCase):
                 self.assertNotIn("Canvas Walkthrough", html)
                 for phrase in ("without AI", "File Upload", "Submit Assignment", "including your own"):
                     self.assertIn(phrase, html)
-                self.assertIn("artifact:cis502-welcome-to-cis-502", body)
+                # Sprint 1 plays the submission video on the page; later reflections link to it.
+                self.assertTrue("submit-a-canvas-walkthrough.mp4" in body
+                                or "artifact:cis502-welcome-to-cis-502" in body)
                 self.assertIn("Sprint 5", body)
         _, _, guide = self.items["pick-the-story-evidence"]
         self.assertIn("Your Sprint 1–4 reflections and project log", guide)
@@ -144,12 +146,12 @@ class TestedFramePath(unittest.TestCase):
     def test_readiness_gap_and_direction_lead_to_the_same_week_one_check(self):
         for slug, phrases in [
             ("prepare-for-your-kickoff", ("Part 4: What I still need to learn", "Part 5: My direction", "Restart brief")),
-            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Missing files")),
+            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Got Ready for Sprint 1?")),
         ]:
             for phrase in phrases:
                 self.assertIn(phrase, self.items[slug][2])
         for slug in ["where-im-starting", "problem-frame-tested"]:
-            self.assertIn("artifact:cis502-welcome-to-cis-502", self.items[slug][2])
+            self.assertIn("submit-a-canvas-walkthrough.mp4", self.items[slug][2])
         welcome = self.items["welcome-to-cis-502"][2]
         self.assertIn("submit-a-canvas-walkthrough.mp4", welcome)
         self.assertIn("Leave your name out", welcome)
