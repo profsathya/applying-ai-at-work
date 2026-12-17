@@ -68,9 +68,12 @@ class TestedFramePath(unittest.TestCase):
         config = fm["guided_assignment"]
         self.assertFalse(config.get("feedback_endpoint"))
         self.assertEqual([task["id"] for task in config["tasks"]],
-                         ["cost", "gap", "assumption", "baseline", "requirements"])
+                         ["cost", "gap", "assumption", "baseline", "requirements", "requirement-table", "next-check"])
+        self.assertEqual(config["tasks"][4]["kind"], "response")  # Preserve the existing saved answer key.
+        self.assertEqual(config["tasks"][5]["kind"], "table")
+        self.assertEqual(len(config["tasks"][5]["rows"]), 4)
         self.assertTrue(all(task["feedback_enabled"] is False for task in config["tasks"]))
-        for text in ("Restart brief", "Readiness Report", "No baseline yet?", "two to four needs"):
+        for text in ("Restart brief", "Readiness Report", "No baseline yet?", "two to four requirements"):
             self.assertIn(text, body)
         _, _, first_version = self.items["heres-my-first-version"]
         self.assertIn("week 4 plan", first_version)

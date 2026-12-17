@@ -412,6 +412,8 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
         errors.append(f'{label}: feedback_availability requires walkthrough presentation and a feedback endpoint')
     if 'stacked_tables' in config and config.get('presentation') != 'walkthrough':
         errors.append(f'{label}: stacked_tables requires walkthrough presentation')
+    if 'after_submit_section' in config and (not walkthrough or payload.get('type') != 'assignment'):
+        errors.append(f'{label}: after_submit_section requires a walkthrough assignment')
     if config.get('presentation') == 'compact':
         if (not isinstance(tasks, list) or len(tasks) != 1 or not isinstance(tasks[0], dict)
                 or tasks[0].get('kind', 'response') != 'response' or not tasks[0].get('instruction_section')):
@@ -420,11 +422,12 @@ def validate_guided_assignment(label: object, payload: dict, body: str | None = 
             errors.append(f'{label}: compact presentation does not support an AI feedback endpoint')
     if (body is not None and isinstance(tasks, list)
             and all(isinstance(task, dict) and isinstance(task.get('id'), str) for task in tasks)
-            and any('instruction_section' in task for task in tasks)):
-        from canvas_sync.instruction_sections import partition_instruction_sections
+            and ('after_submit_section' in config or any('instruction_section' in task for task in tasks))):
+        from canvas_sync.instruction_sections import partition_guided_sections
         from canvas_sync.hosted_html import markdown_body_to_html
         try:
-            partition_instruction_sections(markdown_body_to_html(body), tasks)
+            partition_guided_sections(markdown_body_to_html(body), tasks,
+                                      after_submit_section=config.get('after_submit_section'))
         except ValueError as exc:
             errors.append(f'{label}: {exc}')
     return errors
