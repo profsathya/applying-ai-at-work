@@ -1,58 +1,9 @@
 [
   {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "options",
-    "row": "how",
-    "request": "Question: How it would work\nGive the option a short name. What would actually happen, who does it and when?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "options",
-    "row": "source",
-    "request": "Question: Where the idea came from\nWhere did you find it (your setting, your field or another field), and how did you check it?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "options",
-    "row": "requirement",
-    "request": "Question: Which 501 requirement it serves\nWhich requirement from your tested Problem Frame does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "options",
-    "row": "cost",
-    "request": "Question: What it costs and who pays\nWhat time, materials or help does it take, and who gives it up?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "choice",
-    "row": "choice",
-    "request": "Question: Your choice\nWhich option will you try, and which requirement mattered most in choosing it?\nYour answer: (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "choice",
-    "row": "trade-off",
-    "request": "Question: What you give up\nWhat does the option you did not choose offer that yours does not, and who bears that cost?\nYour answer: (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "choice",
-    "row": "resources",
-    "request": "Question: What you have to try it\nWhich time, tools and people are available now?\nYour answer: (not entered)",
-    "withheld": false
-  },
-  {
-    "activity": "cis502-options-and-direction",
-    "checkpoint": "choice",
-    "row": "baseline",
-    "request": "Question: Your baseline\nWhat is your starting count and its unit, or a dated observation? If you have neither, when and how will you get one?\nYour answer: (not entered)",
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
+    "row": "problem",
+    "request": "Question: My problem\nWhat problem are you working on? Restate it in a sentence or two from your latest frame in CIS 501 or your Restart brief. If you switched problems, state the new one.\nYour answer: (not entered)",
     "withheld": false
   },
   {
@@ -66,7 +17,7 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "occasion",
-    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or Readiness and next check in your Restart brief), and what did you actually do?\nYour answer: (not entered)",
+    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or Readiness and next check in your Restart brief), and why? What did you actually do?\nYour answer: (not entered)",
     "withheld": false
   },
   {
@@ -80,7 +31,7 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "decision",
-    "request": "Question: Keep, update or switch the problem\nWill you keep, update or switch the problem, and what from your check supports that?\nYour answer: (not entered)",
+    "request": "Question: Keep, update or switch the problem\nLook at what your check showed about who the problem costs and how, what people need, and the assumption you were testing. Will you keep, update or switch the problem? What from your check supports that?\nYour answer: (not entered)",
     "withheld": false
   },
   {
@@ -193,6 +144,62 @@
     "checkpoint": "signals",
     "row": "date",
     "request": "Field: Date\nWhen did you complete this draft?\nYour plan: (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "how",
+    "request": "Question: How it would work\nGive the option a short name. What would actually happen, who does it and when?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "source",
+    "request": "Question: Where the idea came from\nWhere did you find it (your setting, your field or another field), and how did you check it?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "requirement",
+    "request": "Question: Which 501 requirement it serves\nWhich requirement from your tested Problem Frame does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "options",
+    "row": "cost",
+    "request": "Question: What it costs and who pays\nWhat time, materials or help does it take, and who gives it up?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "choice",
+    "request": "Question: Your choice\nWhich option will you try, and which requirement mattered most in choosing it?\nYour answer: (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "trade-off",
+    "request": "Question: What you give up\nWhat does the option you did not choose offer that yours does not, and who bears that cost?\nYour answer: (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "resources",
+    "request": "Question: What you have to try it\nWhich time, tools and people are available now?\nYour answer: (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-options-and-direction",
+    "checkpoint": "choice",
+    "row": "baseline",
+    "request": "Question: Your baseline\nWhat is your starting count and its unit, or a dated observation? If you have neither, when and how will you get one?\nYour answer: (not entered)",
     "withheld": false
   },
   {
