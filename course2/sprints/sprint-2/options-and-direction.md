@@ -20,6 +20,7 @@ guided_assignment:
   stacked_tables: true
   purpose: Choose a direction you can try and explain why it fits your evidence and constraints.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   feedback_protocol: walkthrough-v1
   export_filename: cis502-s2-options-and-direction.docx
   guidance_labels:

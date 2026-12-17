@@ -26,6 +26,7 @@ guided_assignment:
     watch next.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   export_filename: cis502-s3-first-version.docx
   guidance_labels:
     avoid: Trap to avoid

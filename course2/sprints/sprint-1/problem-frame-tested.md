@@ -155,13 +155,11 @@ guided_assignment:
 Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Then make a decision, list your requirements and plan what to check next.
 
 - **Bringing 501 work?** Use the relevant parts of your Integrated Problem Document and Stakeholder Map. Follow up on the gap from Readiness Report Parts 4 and 5.
-- **Using a cleared Restart brief?** Bring your frame, stakeholder evidence, baseline and two to four needs. Update what the reviewer flagged.
+- **Using a cleared Restart brief?** Bring all five sections: Problem frame, People and constraints, Evidence and baseline, Requirements and tradeoff, and Readiness and next check. Update what the reviewer flagged.
 
 What still holds? What changed? Keep any check that still fits. If you switch to your backup, use evidence about that problem. Can’t check safely? Say what got in the way and ask for help. Turn in this walkthrough only, not the earlier files.
 
 The pickup examples are fictional. Use your own observations.
-
-[Watch the 36-second submission video on the Welcome page](artifact:cis502-welcome-to-cis-502) if you need the upload steps.
 
 ## What did the problem cost someone?
 
@@ -216,6 +214,12 @@ Where might your requirements compete? Say what you’ll check next to find out.
 For **Complete**, show the cost, gap, dated check and starting point from the first four steps. Use that evidence to explain your decision and two to four testable requirements. A check that changed your mind counts.
 
 ## After you submit: your week 2 review
+
+Need the upload steps? Watch this 36-second video.
+
+```video
+{"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
+```
 
 **Submit, then get your review. Use the feedback in Options and direction.**
 
