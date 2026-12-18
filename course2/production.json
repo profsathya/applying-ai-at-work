@@ -594,17 +594,17 @@
       "canvas_payload_hash": "ca6923c4fc94cef6740935d63ae84b706a029b1f249293404b7b5bfc3d886855",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "16b3912b77777367298b33d75242b1d8ef258e521df63aebd64ad6c8f6670b3a",
+      "content_hash": "d7162da5538f001170bf56bffd8575632f0c109712ad4cba4c143065852cbcdb",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "53106a489e6fc5f34cd994fb849a8b9bf77b3aaed1db5f9fe7fc0df7051192b5",
-      "hosted_last_rendered": "2026-12-17T23:52:57+00:00",
+      "hosted_hash": "a85aadce6a3a26a227cab66425c6a40eea581bd86c3372f58af7dd34df8dee95",
+      "hosted_last_rendered": "2026-12-18T05:42:33+00:00",
       "hosted_path": "course2/assignments/problem-frame-tested.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/problem-frame-tested.html",
-      "last_pushed": "2026-12-17T23:52:57+00:00",
+      "last_pushed": "2026-12-18T05:42:33+00:00",
       "local_path": "course2/sprints/sprint-1/problem-frame-tested.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "bcf60fbae3788dae85df15d502b0929a490524c0"
+      "source_commit": "ee947225a0fc41583eba375aee88d9164225b82f"
     },
     "cis502-return-to-your-problem": {
       "artifact_id": "cis502-return-to-your-problem",
@@ -946,5 +946,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-18T03:14:58+00:00"
+  "last_sync": "2026-12-18T05:42:33+00:00"
 }
