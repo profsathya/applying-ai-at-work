@@ -27,7 +27,7 @@ guided_assignment:
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502 · Sprint 1, week 1. This required check-in doesn’t count toward your grade. Use Readiness Report Parts 4 and 5, Readiness and next check in your cleared Restart brief or notes on your new problem. Keep a dated check that still fits. Label any next step you haven’t tried yet.'
+  - 'CIS 502 · Sprint 1, week 1. This required check-in doesn’t count toward your grade. Use Readiness Report Parts 4 and 5, Readiness and next check in your Restart brief or notes on your new problem. Keep a dated check that still fits. Label any next step you haven’t tried yet.'
   - Your problem is in the first row. The date of the check is in the second row.
   tasks:
   - id: starting-point
@@ -51,7 +51,7 @@ guided_assignment:
       cells:
       - text: 'My problem
 
-          What problem are you working on? Restate it in a sentence or two from your latest frame in CIS 501 or your Restart brief. If you switched problems, state the new one.'
+          What problem are you working on? Restate it in a sentence or two from Integrated Problem Document Section 1a (The problem) or the Problem frame section of your Restart brief. If you switched problems, state the new one.'
       - text: ''
         response: true
       guidance:
@@ -69,11 +69,11 @@ guided_assignment:
     - id: occasion
       label: What you did this week
       display_label: What you actually checked
-      display_question: Which direction did you choose, and why? What did you try? If the check still fits, use its original date.
+      display_question: Which direction did you choose, or which next check did you name in your Restart brief, and why? What did you try? If the check still fits, use its original date.
       cells:
       - text: 'What you did this week
 
-          Which direction did you choose in your Readiness Report, Part 5: My direction (or Readiness and next check in your Restart brief),
+          Which direction did you choose in your Readiness Report, Part 5: My direction (or the next check you named in Readiness and next check in your Restart brief),
           and why? What did you actually do?'
       - text: ''
         response: true
@@ -137,13 +137,13 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-Find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your cleared Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
+Find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
 
 [See the pickup example](artifact:cis502-return-to-your-problem) if you’re unsure. This check-in is required because **Problem frame, tested** and the rest of the course build on it. It doesn’t count toward your grade.
 
 ## Record your starting point
 
-At the end of CIS 501, you chose a direction in Readiness Report Part 5 (or in Readiness and next check in your Restart brief). Now record what checking that direction showed you.
+At the end of CIS 501, you chose a direction in Readiness Report Part 5 (or the next check you named in Readiness and next check in your Restart brief). Now record what checking that direction showed you.
 
 The examples in each row follow the fictional pickup packer from Check your starting point.
 

@@ -16,18 +16,16 @@ learner_labels: true
 
 # Check your starting point
 
-Start with your private project log. What do you still need to know? What have you already checked?
-
 - **Passed CIS 501?** Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you wrote “not ready yet,” that was a judgment about the problem. You still skip catch-up. Check what got in the way or switch to a workable problem.
 - **Got Ready for Sprint 1?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
 
 ## Turn your direction into a check
 
-At the end of CIS 501, you chose a direction for checking your problem. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose one that could show you’re wrong, such as whether the problem happens often enough to matter. It’s easier to change your problem now than after you’ve built a solution.
+At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose one that could show you’re wrong, such as whether the problem happens often enough to matter. It’s easier to change your problem now than after you’ve built a solution.
 
 Not sure what a check looks like? The table uses a fictional example: a pickup packer whose problem is that items get missed when they pack pickup orders, so they have to reopen sealed bags while customers wait. Each row shows what one direction could look like for that problem.
 
-| Direction from 501 | What you could do |
+| Direction | What you could do |
 |---|---|
 | Read up | Read the approved packing guide. When should someone check the order? |
 | Investigate what’s out there | Compare the printed order and pickup receipt. What can each tell you? |
