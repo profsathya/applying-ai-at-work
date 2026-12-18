@@ -1099,17 +1099,17 @@
       "canvas_page_url": null,
       "canvas_payload_hash": "a13cd9c12eefe6f98d81e8ccedd9a07b0e8bac613078d997b731f42bedbced1b",
       "canvas_type": "assignment",
-      "content_hash": "ef5b938a7265b2491af795395ec4a9a474589d07d563d3d5a12ba236033b761c",
+      "content_hash": "ec925862f6892d51c32ffe4e77540516f5506d0b3261164dae41f0fb296ef512",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "592a683d034e0dd568e817d0987a769edfc61ba769fae5478b10ea68eb70b167",
-      "hosted_last_rendered": "2026-11-17T06:21:56+00:00",
+      "hosted_hash": "6710552c3c0cd60fc6b355689f278669a4c80ef31d039d60802740488f4ce263",
+      "hosted_last_rendered": "2026-12-18T15:32:23+00:00",
       "hosted_path": "course1/assignments/readiness-report.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course1/assignments/readiness-report.html",
-      "last_pushed": "2026-11-17T06:21:56+00:00",
+      "last_pushed": "2026-12-18T15:32:23+00:00",
       "local_path": "course1/sprints/sprint-9/readiness-report.md",
       "position": 6,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "b10519bec32d2e9ab9921ecac14f9aa95d0d263d"
+      "source_commit": "81399bbeff96ffe1e6649bb33ca69a9a1ebd9685"
     },
     "course1-sprints-sprint-9-readiness-report-canvas-walkthrough": {
       "artifact_id": "course1-sprints-sprint-9-readiness-report-canvas-walkthrough",
@@ -1469,5 +1469,5 @@
     "name": "production",
     "term": "Fall 2026"
   },
-  "last_sync": "2026-12-18T15:29:26+00:00"
+  "last_sync": "2026-12-18T15:32:23+00:00"
 }
