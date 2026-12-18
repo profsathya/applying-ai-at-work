@@ -56,7 +56,7 @@ guided_assignment:
     prompt: What could make you change your mind?
     instruction_section: What could make you change your mind?
     criteria:
-    - A challengeable assumption about the problem, a dated check outside the chat and what it showed.
+    - An assumption about the problem that could be wrong, a dated check in real life, not in your Dojo, and what it showed.
     feedback_enabled: false
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
@@ -137,13 +137,13 @@ guided_assignment:
     prompt: Plan your next check
     instruction_section: Plan your next check
     criteria:
-    - A place where requirements might compete and a specific check to investigate it.
+    - Two requirements that might work against each other, and the most important thing to check next, with when.
     feedback_enabled: false
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
   final_check:
   - I named the cost for each affected role, where the current approach falls short, and what better would look like now.
-  - I dated my check outside the chat and separated what I confirmed from what I inferred.
+  - I made a dated check in real life, not in my Dojo, and separated what I confirmed from what I inferred.
   - I gave a starting count with its unit and time period or a dated observation I can repeat. I flagged any missing evidence.
   - I explained why I’ll keep, revise or switch problems. For each of my two to four requirements, I named the source and how I’ll test it.
   - I noted where requirements might compete and what I’ll check next.
@@ -163,13 +163,13 @@ The pickup examples are fictional. Use your own observations.
 
 ## What did the problem cost someone?
 
-Think back to the last time it happened. Start with the people you named in Part 3a of your CIS 501 problem frame or in your cleared Restart brief. For each affected role, describe what that instance cost them: time, money, extra work or stress. Include your own cost if you were affected. Use roles, not names, and label anything you paraphrase.
+Think back to the last time it happened. For each person affected, restate what that instance cost them: time, money, extra work or stress. Include your own cost if you were affected. Use roles, not names, and label anything you paraphrase.
 
-> **Pickup example.** The customer had to wait while I reopened a sealed bag to add a missing item. Customer (paraphrased): They were in a hurry and needed to leave. I was packing orders, so fixing this one delayed my next order.
+> **Pickup example.** Cost to the customer: time waiting. They had to wait while I reopened a sealed bag to add a missing item. Customer (paraphrased): They were in a hurry and needed to leave. Cost to me: time. Fixing it delayed my next order.
 
 ## What already helps, and where does it fall short?
 
-Look at how people handle the problem now, outside the chat. What does that approach help them do, and where does it fall short? Say who sets limits or gives permission, what you checked and what’s still unknown.
+Look at how people handle the problem now. What does that approach help them do, and where does it fall short? Say who sets limits or gives permission, what you checked and what’s still unknown.
 
 Go back to the **It could** line or Part 5 (**What fixed would look like**) in your CIS 501 frame, or the better state in your Restart brief. Is that still the change you want? Say what you’d keep or revise, and why.
 
@@ -177,11 +177,11 @@ Go back to the **It could** line or Part 5 (**What fixed would look like**) in y
 
 ## What could make you change your mind?
 
-Pick one assumption that would make you switch problems if it turned out to be wrong. When and how did you check it outside the chat? What did you find?
+Pick one assumption that would make you switch problems if it turned out to be wrong. When and how did you check it in real life, not in your Dojo? What did you find?
 
-A claim is **confirmed** when you checked it against an independent source or observation and it held. A claim you believe but haven’t checked is **inferred**. You can use the same observation for your starting count.
+An assumption is something you believe but haven’t checked yet. It’s **confirmed** when something you saw, read or were told by someone involved backs it up. Until then, it’s **inferred**. The same check can give you your starting count.
 
-> **Example.** If this was a one-time mistake, I’d look at a different problem. On Tuesday, I had to reopen two of five bags. That confirms it happened more than once. I suspect interruptions played a part, but that’s still inferred.
+> **Example.** My assumption: missed items happen often, not just once. If this was a one-time mistake, I’d look at a different problem. On Tuesday, I had to reopen two of five bags. That confirms it happened more than once. I suspect interruptions played a part, but that’s still inferred.
 
 ## Where are you starting?
 
@@ -207,7 +207,7 @@ List two to four requirements, one per row. For each, explain why it matters and
 
 ## Plan your next check
 
-Where might your requirements compete? Say what you’ll check next to find out.
+A solution may meet some of your requirements but make others harder to meet. Which two of your requirements might work against each other? Of everything you still don’t know, what’s most important to check before you compare solutions in Sprint 2? Say what you’ll check and when.
 
 > **Pickup example.** Checking every item alone might make customers wait longer. I’ll time the next five pickups to see how much time I have.
 
