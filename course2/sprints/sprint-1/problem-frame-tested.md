@@ -154,10 +154,14 @@ guided_assignment:
 
 Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Then make a decision, list your requirements and plan what to check next.
 
+Steps 3, 4 and 5 build on Where I’m starting. Copy the answers that fit, then add anything you’ve learned since.
+
 - **Bringing 501 work?** Use the relevant parts of your Integrated Problem Document and Stakeholder Map. Follow up on the gap from Readiness Report Parts 4 and 5.
 - **Using a Restart brief?** Bring all five sections: Problem frame, People and constraints, Evidence and baseline, Requirements and tradeoff, and Readiness and next check. Update what the reviewer flagged.
 
-What still holds? What changed? Keep any check that still fits. If you switch to your backup, use evidence about that problem. Can’t check safely? Say what got in the way and ask for help. Turn in this walkthrough only, not the earlier files.
+What still holds? What changed? Keep any check that still fits. If you switch problems, use evidence about the new one. Can’t check safely? Say what got in the way and ask for help. Turn in this walkthrough only, not the earlier files.
+
+Your written answers are enough. Images and links are optional.
 
 The pickup examples are fictional. Use your own observations.
 
@@ -171,7 +175,7 @@ Think back to the last time it happened. For each person affected, restate what 
 
 Look at how people handle the problem now. What does that approach help them do, and where does it fall short? Say who sets limits or gives permission, what you checked and what’s still unknown.
 
-Go back to the **It could** line or Part 5 (**What fixed would look like**) in Integrated Problem Document Section 1b, or “what would look different if fixed” in the **Problem frame** section of your Restart brief. Is that still the change you want? Say what you’d keep or revise, and why.
+Go back to Part 5 (**What fixed would look like**) in Integrated Problem Document Section 1b. If your frame has an **It could** line instead, use that. Using a Restart brief? Find “what would look different if fixed” in the **Problem frame** section. Describe the result you want, not the tool. Is that still the change you want? Say what you’d keep or revise, and why.
 
 > **Pickup example.** The printed order lists the items but doesn’t show what made it into the bag. The shift lead sets staffing, and I don’t know whether anyone can help. I still want complete bags, but now I’d spell out that one person needs to catch missing items before sealing. On this shift, I was packing alone.
 
@@ -191,7 +195,7 @@ Record a count with its unit and time period or a dated observation you can repe
 
 ## Decide which problem to work on
 
-Will you keep, revise or switch problems? Name the finding that helped you decide. If this box loads an earlier draft with all three answers together, keep the decision here and move the other notes into the table and next check below.
+Will you keep, revise or switch problems? Name the finding that helped you decide.
 
 > **Pickup example.** I’ll keep the problem. I reopened two of five bags during one shift, so it wasn’t just one missed item.
 
@@ -215,12 +219,14 @@ For **Complete**, show the cost, gap, dated check and starting point from the fi
 
 ## After you submit: your week 2 review
 
+**Required: get your week 2 review.** After you submit, [arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in). Message your instructor in Canvas Inbox to ask for written feedback or a 15-minute meeting. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?”
+
+Save the reply in your log. Which requirement will you keep or change, and why? Use the feedback in Options and direction.
+
+You can start Sprint 2 while you wait. Mark the review pending, sketch ideas privately and ask for another reviewer if needed.
+
 Need the upload steps? Watch this 36-second video.
 
 ```video
 {"src":"assets/submit-a-canvas-walkthrough.mp4","title":"How to submit a Canvas Walkthrough (36 seconds)","captions":"assets/submit-a-canvas-walkthrough.vtt"}
 ```
-
-**Submit, then get your review. Use the feedback in Options and direction.**
-
-[Arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in) live or in writing. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?” Save the reply in your log. Which requirement will you keep or change, and why? While you wait, mark the review pending, sketch ideas privately and ask for another reviewer if needed.

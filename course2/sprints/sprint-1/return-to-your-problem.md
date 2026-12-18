@@ -16,12 +16,17 @@ learner_labels: true
 
 # Check your starting point
 
-- **Passed CIS 501?** Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you wrote “not ready yet,” that was a judgment about the problem. You still skip catch-up. Check what got in the way or switch to a workable problem.
-- **Got Ready for Sprint 1?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
+- **Passed CIS 501?** Follow this bullet, whatever verdict you wrote in your Readiness Report. Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you named more than one gap, pick the one that would change your problem most if you’re wrong. If you wrote “not ready yet,” you still skip catch-up. Check what got in the way or switch to a workable problem.
+- **Took the 501 catch-up modules? Got Ready for Sprint 1?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
 
 ## Turn your direction into a check
 
-At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose a check that tests whether your problem frame still holds. If you can, pick the riskiest part: the one that would change your problem most if it turned out to be wrong. It’s easier to catch that now than after you’ve built a solution.
+At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**.
+
+- **Already checked it, even during CIS 501?** Use that check and its original date.
+- **Haven’t checked it yet?** Make one check now.
+
+Choose a check that tests whether your problem frame still holds. If you can, pick the riskiest part: the one that would change your problem most if it turned out to be wrong. It’s easier to catch that now than after you’ve built a solution.
 
 Not sure which check fits? Each row shows when a direction fits and what you could do.
 
