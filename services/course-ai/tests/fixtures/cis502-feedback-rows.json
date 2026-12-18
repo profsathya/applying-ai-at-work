@@ -10,7 +10,7 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "date",
-    "request": "Question: Date\nWhen did you make this check? If you made the check after CIS 501, keep that original date.\nYour answer: (not entered)",
+    "request": "Question: Date\nWhen did you make this check? Use the date you did it, even if that was during CIS 501.\nYour answer: (not entered)",
     "withheld": false
   },
   {
@@ -38,7 +38,7 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "baseline",
-    "request": "Question: Baseline (or when you’ll get one)\nWhat did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.\nYour answer: (not entered)",
+    "request": "Question: Baseline (or when you’ll get one)\nWhat did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. Didn’t count anything? Describe one recent time the problem happened, with the date. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.\nYour answer: (not entered)",
     "withheld": false
   },
   {

@@ -63,7 +63,7 @@ guided_assignment:
       cells:
       - text: 'Date
 
-          When did you make this check? If you made the check after CIS 501, keep that original date.'
+          When did you make this check? Use the date you did it, even if that was during CIS 501.'
       - text: ''
         response: true
     - id: occasion
@@ -108,15 +108,15 @@ guided_assignment:
     - id: baseline
       label: Baseline (or when you’ll get one)
       display_label: Baseline (or when you’ll get one)
-      display_question: What did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.
+      display_question: What did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. Didn’t count anything? Describe one recent time the problem happened, with the date. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.
       cells:
       - text: 'Baseline (or when you’ll get one)
 
-          What did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.'
+          What did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. Didn’t count anything? Describe one recent time the problem happened, with the date. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.'
       - text: ''
         response: true
       guidance:
-        example: 2 of 5 bags reopened on Tuesday, before I changed anything. I’ll keep counting each order once, even if I reopen it twice.
+        example: 2 of 5 bags reopened on Tuesday, before I changed anything. I’ll keep counting each order once, even if I reopen it twice. If I hadn’t counted, I’d write, “On Tuesday, I reopened a sealed bag to add a missing drink while the customer waited.”
         avoid: A number with no unit or period. "A few bags" can’t be compared later. "2 of 5 bags on Tuesday" can.
     criteria:
     - Restate your problem. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
@@ -154,6 +154,8 @@ Use a sentence or two per row. If you switched problems, state the new problem i
 When you report what someone said, label it as a paraphrase and leave out names. Use the checklist under the table for “What you found or what blocked you.” AI feedback is off for that row.
 
 Save the file for [Problem frame, tested](artifact:cis502-problem-frame-tested) in week 2.
+
+Your written answers are enough. Images and links are optional.
 
 ## Watch how to submit
 
