@@ -33,7 +33,7 @@ Not sure which check fits? Each row shows when a direction fits and what you cou
 | Watch and measure | You need to know how often it happens, when, or how big it is. | Track it for a set time that fits your problem, such as an hour, a shift, a day or a week, and count each time it happens. This also gives you your starting count. |
 | Try something small | You know enough, and the only way to learn more is to see what happens. | Change one small, low-risk step. If it affects other people or your workplace, get permission first. Try it and note what happens. The point is to learn, not to fix it yet. |
 
-Don’t repeat a check just to get a newer date. Make your check outside your Dojo, with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
+Don’t repeat a check just to get a newer date. Make your check outside your Dojo. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
 
 > **Pickup example:** In this fictional example, items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait. I chose to watch and measure. On Tuesday, I reopened 2 of 5 bags to add a missing item. My reviewer asked whether it also happens on busy weekend shifts. I haven’t checked a weekend yet, so that’s my next step, not a finding.
 
