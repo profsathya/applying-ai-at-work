@@ -16,8 +16,6 @@ learner_labels: true
 
 # Check your starting point
 
-Start with your private project log. What do you still need to know? What have you already checked?
-
 - **Passed CIS 501?** Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you wrote “not ready yet,” that was a judgment about the problem. You still skip catch-up. Check what got in the way or switch to a workable problem.
 - **Got Ready for Sprint 1?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
 
