@@ -31,7 +31,7 @@ Not sure which check fits? Each row shows when a direction fits and what you cou
 | Investigate what’s out there | You know of only a few things that already exist or have been tried. | Look at how others handle the same problem: other teams, places, routines or tools. |
 | Talk to someone | Key parts of your problem are still inferred. | Ask someone affected, someone who has solved something similar, or someone whose go-ahead you need. Ask about the last time it happened. |
 | Watch and measure | You need to know how often it happens, when, or how big it is. | Track it for a set time that fits your problem, such as an hour, a shift, a day or a week, and count each time it happens. This also gives you your starting count. |
-| Try something small | You know enough, and the only way to learn more is to see what happens. | With permission, change one quick step that’s easy to undo. Try it for a few days and note what happens. The point is to learn, not to fix it yet. |
+| Try something small | You know enough, and the only way to learn more is to see what happens. | Change one small, low-risk step. If it affects other people or your workplace, get permission first. Try it and note what happens. The point is to learn, not to fix it yet. |
 
 Don’t repeat a check just to get a newer date. Make your check outside your Dojo, with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
 
@@ -40,8 +40,6 @@ Don’t repeat a check just to get a newer date. Make your check outside your Do
 Report only what you actually checked. Anything you haven’t checked yet is a next step.
 
 You’ll record your check in the Where I’m starting walkthrough. Each row explains what goes there and shows how the pickup packer answered it.
-
-A **baseline** is what you observed before a change. Keep the same unit or repeat the observation at the same step later. No baseline yet? Say when you’ll start. If you switch problems, start a new baseline.
 
 Use [Where I’m starting Canvas Walkthrough](artifact:cis502-where-im-starting) to record what you tried and whether you'll keep, update or switch the problem. Submit the exported **cis502-s1-where-im-starting.docx** in Canvas and keep a copy.
 
