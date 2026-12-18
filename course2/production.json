@@ -700,16 +700,16 @@
       "canvas_payload_hash": "97815beec09e36f1150a0d6f6ff25aee66a272b258e0418f0a970ba6ff9f0025",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "2f6e72bce274a270206de2e70a4e18e60fdc2a830553b173c0776e10e951e024",
-      "hosted_hash": "99999849e4181011fee7bf350a678981f5e75cf1df653d5d11883ae88349b892",
-      "hosted_last_rendered": "2026-12-15T22:03:49+00:00",
+      "content_hash": "070e697e2aa1b744b157ba3c727b63d2cd79d0fa3bbcdd3d474897e754c36d07",
+      "hosted_hash": "10098345deb1b769318252fd1c03c3bb292adf12818039020c6966118d4d9d7b",
+      "hosted_last_rendered": "2026-12-18T20:27:52+00:00",
       "hosted_path": "course2/activities/share-your-story.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/share-your-story.html",
-      "last_pushed": "2026-12-15T22:03:49+00:00",
+      "last_pushed": "2026-12-18T20:27:52+00:00",
       "local_path": "course2/sprints/sprint-5/share-your-story.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "977b35f9847436ce6324bca5d0a45f3975f81a13"
+      "source_commit": "457fb37348cdf4b34d362f375ba16f41ad178838"
     },
     "cis502-sprint-1-reflection": {
       "artifact_id": "cis502-sprint-1-reflection",
@@ -946,5 +946,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-18T20:17:45+00:00"
+  "last_sync": "2026-12-18T20:27:52+00:00"
 }
