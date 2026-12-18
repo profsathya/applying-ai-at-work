@@ -22,7 +22,7 @@ Set aside about 30–45 minutes to assemble and check your Restart brief, plus t
 
 Bring the five sections of your private note together. Keep the evidence for the problem you chose.
 
-1. **Problem frame.** Your seven parts: goal, gap, people and cost, current routine, what would be different if fixed, assumptions and open questions. Mark what’s confirmed, what’s still a guess and why you chose this problem over your backup.
+1. **Problem frame.** Your seven parts: goal, problem, who and cost, what happens today, what fixed would look like, assumptions and open questions. Mark what’s confirmed, what’s still a guess and why you chose this problem over your backup.
 2. **People and constraints.** Who feels the cost and who sets limits? Include a dated conversation by role, what they told you in your words, what you inferred and what you have permission to do.
 3. **Evidence and baseline.** What assumption did you test? What could have changed your mind? Include the dated check, what changed in your frame, what already helps and where it falls short. Give a before-change count with its unit, period and limits or a dated observation someone could repeat.
 4. **Requirements and tradeoff.** Two to four testable needs, their sources and your confidence in them. Who benefits? Who takes on more work? What have you checked?

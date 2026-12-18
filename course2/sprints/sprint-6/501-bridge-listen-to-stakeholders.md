@@ -37,6 +37,8 @@ For each role, note one need or limit. Mark what’s confirmed and what you’re
 
 Start with someone directly affected and pick a backup. If you’re the one affected, ask someone who knows the routine what you might be missing. Ask whoever sets the limits before observing or checking a record. A yes to a conversation is not permission to see private records.
 
+Is this your own household or group? You don’t need formal approval. Just ask the people involved before you watch or count.
+
 ## Ask about the last time
 
 Tell the person you’re learning how the routine works. Ask for a short conversation or send two or three questions they can answer in writing. Skip anything sensitive and don’t record the exchange. Try:

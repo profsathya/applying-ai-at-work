@@ -63,17 +63,17 @@ guided_assignment:
       cells:
       - text: 'Date
 
-          When did you make this check? Use the date you did it, even if that was during CIS 501.'
+          When did you make this check? Use the date you did it, even if that was during CIS 501 or catch-up.'
       - text: ''
         response: true
     - id: occasion
       label: What you did this week
       display_label: What you actually checked
-      display_question: Which direction did you choose, or which next check did you name in your Restart brief, and why? What did you try? If the check still fits, use its original date.
+      display_question: Which direction did you choose, or which check from your Restart brief are you using, and why? What did you try? If the check still fits, use its original date.
       cells:
       - text: 'What you did this week
 
-          Which direction did you choose in your Readiness Report, Part 5: My direction (or the next check you named in Readiness and next check in your Restart brief),
+          Which direction did you choose in your Readiness Report, Part 5: My direction (or which check from your Restart brief are you using),
           and why? What did you actually do?'
       - text: ''
         response: true
@@ -137,13 +137,13 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-If you need to jog your memory, find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
+If you need to jog your memory, find the gap and direction in **Readiness Report Parts 4 and 5** or **Evidence and baseline** and **Readiness and next check** in your Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
 
 This check-in is required because **Problem frame, tested Canvas Walkthrough** and the rest of the course build on it. It doesn’t count toward your grade.
 
 ## Record your starting point
 
-At the end of CIS 501, you chose a direction in Readiness Report Part 5 (or the next check you named in Readiness and next check in your Restart brief). Now record what checking that direction showed you.
+At the end of CIS 501, you chose a direction in Readiness Report Part 5. Now record what checking that direction showed you. Using a Restart brief? Record your catch-up Week 2 check if it still fits. If your reviewer gave you a condition, check that first.
 
 The examples in each row follow the fictional pickup packer from Check your starting point.
 
