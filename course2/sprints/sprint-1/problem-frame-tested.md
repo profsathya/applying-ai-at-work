@@ -175,7 +175,7 @@ Think back to the last time it happened. For each person affected, restate what 
 
 Look at how people handle the problem now. What does that approach help them do, and where does it fall short? Say who sets limits or gives permission, what you checked and what’s still unknown.
 
-Go back to Part 5 (**What fixed would look like**) in Integrated Problem Document Section 1b. If your frame has an **It could** line instead, use that. Using a Restart brief? Find “what would look different if fixed” in the **Problem frame** section. Describe the result you want, not the tool. Is that still the change you want? Say what you’d keep or revise, and why.
+Go back to Part 5 (**What fixed would look like**) in Integrated Problem Document Section 1b or the **Problem frame** section of your Restart brief. If your 501 frame has an **It could** line instead, use that. Describe the result you want, not the tool. Is that still the change you want? Say what you’d keep or revise, and why.
 
 > **Pickup example.** The printed order lists the items but doesn’t show what made it into the bag. The shift lead sets staffing, and I don’t know whether anyone can help. I still want complete bags, but now I’d spell out that one person needs to catch missing items before sealing. On this shift, I was packing alone.
 
@@ -203,6 +203,8 @@ Will you keep, revise or switch problems? Name the finding that helped you decid
 
 A **requirement** says what any solution must do or must not disrupt. Start with Section 4a of your Integrated Problem Document or **Requirements and tradeoff** in your Restart brief. If you switched problems, use evidence from the new one.
 
+Using a Restart brief? Copy your requirements here, then add how you’ll test each one.
+
 List two to four requirements, one per row. For each, explain why it matters and how you’d test it. Leave unused rows blank. Instead of naming a fix like “use a checklist,” state what you need the fix to do.
 
 > **Pickup example.** Catch missing items before sealing: a customer had to wait for a correction. I’ll count how many sealed bags I have to reopen.
@@ -219,7 +221,7 @@ For **Complete**, show the cost, gap, dated check and starting point from the fi
 
 ## After you submit: your week 2 review
 
-**Required: get your week 2 review.** After you submit, [arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in). Message your instructor in Canvas Inbox to ask for written feedback or a 15-minute meeting. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?”
+**Required: get your week 2 review.** Took the catch-up route? This is a new review, separate from your readiness review. After you submit, [arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in). Message your instructor in Canvas Inbox to ask for written feedback or a 15-minute meeting. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?”
 
 Save the reply in your log. Which requirement will you keep or change, and why? Use the feedback in Options and direction.
 

@@ -94,7 +94,7 @@ guided_assignment:
 
 # Tested and revised problem frame
 
-Open the **cis502-restart-brief.docx** you saved in Week 1. Revise the first three sections and add the last two using [Get your readiness review](artifact:cis502-501-bridge-readiness-review). Edit the file in Word, or carry forward your answers below and export the revised file. Submit **one updated Word document**, not both versions. Use roles, not names, and leave out identifying details and original records.
+Open the **cis502-restart-brief.docx** you saved in Week 1. Your Week 1 answers won’t appear here. Copy each section from your Week 1 Word file into Steps 1–3 and revise it. Then complete Steps 4 and 5 using [Get your readiness review](artifact:cis502-501-bridge-readiness-review) and download the new file. Submit **one updated Word document**, not both versions. Use roles, not names, and leave out identifying details and original records. Your written answers are enough. Don’t add screenshots or links.
 
 After you submit, check the **submission comments on this assignment**. The upload completes the module requirement; it doesn’t clear your frame. Wait for your instructor to write **Ready for Sprint 1** before you use it in the shared project. If you get **Revise**, update the same file and resubmit here. You can finish setup or read ahead while you wait. This review does not count toward your course grade.
 
@@ -108,12 +108,12 @@ Keep your dated conversation by role. Separate what the person said from what yo
 
 ## Evidence and baseline
 
-Name the assumption, what would have changed your mind, and what you actually checked and when. Record what you observed before changing anything, apart from what you infer. Include a count with its unit and period or a dated observation you can repeat. Say what the check can’t tell you.
+Name the assumption, what would have changed your mind, and what you actually checked and when. Record what you observed before changing anything, apart from what you infer. Include a count with its unit and period or a dated observation you can repeat. Say what people already use and where it falls short. Say what the check can’t tell you.
 
 ## Requirements and tradeoff
 
-Keep two to four evidence-linked needs. What must any approach do, for whom and under what limit? Label a tradeoff you’ve seen or one you still need to check. You don’t have to choose a solution yet.
+Keep two to four evidence-linked needs. What must any approach do, for whom and under what limit? Mark each need **confirmed** or **inferred**, and say how you could tell it’s met. Label a tradeoff you’ve seen or one you still need to check. You don’t have to choose a solution yet.
 
 ## Readiness and next check
 
-Say whether to keep, update or switch the problem, and why. Pick one remaining unknown. Say where and when you’ll check it, and what evidence would change your mind.
+Start with your verdict: ready, ready with a condition, or not ready yet. Say whether to keep, update or switch the problem, and why. Pick one remaining unknown. Say where and when you’ll check it, and what evidence would change your mind.

@@ -10,14 +10,14 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "date",
-    "request": "Question: Date\nWhen did you make this check? Use the date you did it, even if that was during CIS 501.\nYour answer: (not entered)",
+    "request": "Question: Date\nWhen did you make this check? Use the date you did it, even if that was during CIS 501 or catch-up.\nYour answer: (not entered)",
     "withheld": false
   },
   {
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "occasion",
-    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or the next check you named in Readiness and next check in your Restart brief), and why? What did you actually do?\nYour answer: (not entered)",
+    "request": "Question: What you did this week\nWhich direction did you choose in your Readiness Report, Part 5: My direction (or which check from your Restart brief are you using), and why? What did you actually do?\nYour answer: (not entered)",
     "withheld": false
   },
   {

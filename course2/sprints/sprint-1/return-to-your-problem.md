@@ -21,7 +21,7 @@ learner_labels: true
 
 ## Turn your direction into a check
 
-At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**.
+At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Your catch-up Week 2 check counts if it still fits. If your reviewer gave you a condition, check that first.
 
 - **Already checked it, even during CIS 501?** Use that check and its original date.
 - **Haven’t checked it yet?** Make one check now.

@@ -18,6 +18,8 @@ Think of two different problems you’ve seen at work, while volunteering or in 
 
 In your private log, start one note called **Restart brief**. Give it five headings: **Problem frame**, **People and constraints**, **Evidence and baseline**, **Requirements and tradeoff**, and **Readiness and next check**. Today you’ll work on the first one.
 
+An **assumption** is something you believe but haven’t checked yet. A **baseline** is what happens now, before you change anything.
+
 **From CIS 501 (40 sec).** The clip calls this Sprint 1. Use the same first move here: name the gap and what it costs before you think of a fix.
 
 ```video
@@ -53,22 +55,22 @@ Start with parts 2–4, then write 5–7. Add the goal last. A line or two per p
 > 1. **Repairs have no clear next owner.**
 >
 >     - **Goal:** Open repairs keep moving across shifts.
->     - **Gap:** At handoff I could see which repairs were open, not who was supposed to act.
->     - **People and cost:** The incoming volunteer stopped work to ask twice; the person waiting for pickup didn’t know when to return.
->     - **Today:** The slip tracks repair status but can leave the next-owner field blank.
->     - **Fixed:** The incoming volunteer can tell who’s responsible before starting new work.
+>     - **Problem:** At handoff I could see which repairs were open, not who was supposed to act.
+>     - **Who and cost:** The incoming volunteer stopped work to ask twice; the person waiting for pickup didn’t know when to return.
+>     - **What happens today:** The slip tracks repair status but can leave the next-owner field blank.
+>     - **What fixed would look like:** The incoming volunteer can tell who’s responsible before starting new work.
 >     - **Assumptions:** Orders without a name are more likely to prompt a question. This happens on busy shifts, too. Both unverified; compare slips and ask an incoming volunteer.
->     - **Unknown:** What leaves the next owner unclear?
+>     - **Open questions:** What leaves the next owner unclear?
 >
 > 2. **Damaged tools go back into the rack.**
 >
 >     - **Goal:** Volunteers can tell which tools are safe to use.
->     - **Gap:** A cracked clamp came back to the rack after a shift.
->     - **People and cost:** A volunteer set it aside and stopped work to find another.
->     - **Today:** Volunteers report damage to the lead. I don’t know who tells the next shift.
->     - **Fixed:** Volunteers know which tools are out of service before starting work.
+>     - **Problem:** A cracked clamp came back to the rack after a shift.
+>     - **Who and cost:** A volunteer set it aside and stopped work to find another.
+>     - **What happens today:** Volunteers report damage to the lead. I don’t know who tells the next shift.
+>     - **What fixed would look like:** Volunteers know which tools are out of service before starting work.
 >     - **Assumptions:** Warnings miss some shifts. Volunteers rely on the rack alone. Both unverified; ask the coordinator.
->     - **Unknown:** What can I check safely about how damage gets reported?
+>     - **Open questions:** What can I check safely about how damage gets reported?
 
 ## Test, widen, then choose
 
