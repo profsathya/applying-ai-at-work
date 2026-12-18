@@ -108,11 +108,11 @@ guided_assignment:
     - id: baseline
       label: Baseline (or when you’ll get one)
       display_label: Baseline (or when you’ll get one)
-      display_question: What did you count or observe before making a change? Give the unit and period or the step you watched. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.
+      display_question: What did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.
       cells:
       - text: 'Baseline (or when you’ll get one)
 
-          What did you count or observe before making a change? Give the unit and period or the step you watched. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.'
+          What did you count or observe before making a change? Give the unit and period or the step you watched. Count it the same way later so you can compare. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.'
       - text: ''
         response: true
       guidance:
