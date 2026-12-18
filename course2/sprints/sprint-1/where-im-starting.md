@@ -137,9 +137,9 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 # Own your progress · Where I’m starting
 
-Find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
+If you need to jog your memory, find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness and next check** in your Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
 
-[See the pickup example](artifact:cis502-return-to-your-problem) if you’re unsure. This check-in is required because **Problem frame, tested** and the rest of the course build on it. It doesn’t count toward your grade.
+This check-in is required because **Problem frame, tested Canvas Walkthrough** and the rest of the course build on it. It doesn’t count toward your grade.
 
 ## Record your starting point
 
