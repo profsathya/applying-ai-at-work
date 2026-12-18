@@ -23,7 +23,9 @@ Start with your private project log. What do you still need to know? What have y
 
 ## Turn your direction into a check
 
-Suppose you had to reopen a pickup bag to add a missing item. Which question would change your mind about the problem? Use **one** direction that fits.
+At the end of CIS 501, you chose a direction for checking your problem. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose one that could show you’re wrong, such as whether the problem happens often enough to matter. It’s easier to change your problem now than after you’ve built a solution.
+
+Not sure what a check looks like? The table uses a fictional example: a pickup packer whose problem is that items get missed when they pack pickup orders, so they have to reopen sealed bags while customers wait. Each row shows what one direction could look like for that problem.
 
 | Direction from 501 | What you could do |
 |---|---|
@@ -33,24 +35,13 @@ Suppose you had to reopen a pickup bag to add a missing item. Which question wou
 | Watch and measure | Count how many bags you reopen on a normal shift. |
 | Try something small | With permission, retrace one practice order. Where could an item get missed? |
 
-Did you already try your direction after you chose it at the end of CIS 501? Retell that check here, with its original date. Don’t repeat it to get a newer date. Haven’t tried it yet, or has the problem changed? This is your chance: make one check outside your Dojo, with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
+Don’t repeat a check just to get a newer date. Make your check outside your Dojo, with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
 
-> **From the repair desk brief:** I chose to watch and measure. At two quiet handoffs on Jan 21 and 25, 2 of 8 open orders had no next owner. My reviewer asked about busy shifts. I haven’t checked Saturday yet.
+> **Pickup example:** I chose to watch and measure. On Tuesday, I reopened 2 of 5 bags to add a missing item. My reviewer asked whether it also happens on busy weekend shifts. I haven’t checked a weekend yet, so that’s my next step, not a finding.
 
-That’s a finding and a next step. Don’t report Saturday as something you’ve done.
+Report only what you actually checked. Anything you haven’t checked yet is a next step.
 
-## What goes in “Where I’m starting”?
-
-Here’s how the packer recorded the check:
-
-| Where I’m starting | What the worker can now say |
-|---|---|
-| **My problem** | When I pack pickup orders alone, items get missed, so I reopen sealed bags and customers wait. |
-| **Date** | Tuesday, Feb 2 |
-| **What you actually checked** | Watch and measure. I packed five orders as usual and marked each one I had to reopen to add a missing item. |
-| **What you found or what blocked you** | I reopened two of the five bags. Customer (paraphrased): They had to wait while I went back for an item. I don’t know why I missed it. |
-| **Keep, update or switch the problem** | Keep it. It happened twice on a normal shift. I want to catch missing items before I seal the bag. I’m not sure yet if a new slip would help. |
-| **Baseline or plan** | I reopened 2 of 5 bags on Tuesday. I’ll keep counting each order once, even if I reopen it twice. |
+You’ll record your check in the Where I’m starting walkthrough. Each row explains what goes there and shows how the pickup packer answered it.
 
 A **baseline** is what you observed before a change. Keep the same unit or repeat the observation at the same step later. No baseline yet? Say when you’ll start. If you switch problems, start a new baseline.
 
