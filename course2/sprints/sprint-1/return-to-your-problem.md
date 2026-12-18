@@ -30,7 +30,7 @@ Not sure which check fits? Each row shows when a direction fits and what you cou
 | Read up | There’s something about the problem you don’t understand yet. | Find a guide, policy, article or video that explains it. Keep going until you can explain it in your own words. |
 | Investigate what’s out there | You know of only a few things that already exist or have been tried. | Look at how others handle the same problem: other teams, places, routines or tools. |
 | Talk to someone | Key parts of your problem are still inferred. | Ask someone affected, someone who has solved something similar, or someone whose go-ahead you need. Ask about the last time it happened. |
-| Watch and measure | You need to know how often it happens, when, or how big it is. | Track it for a set time, like a week, and count each time it happens. This also gives you your starting count. |
+| Watch and measure | You need to know how often it happens, when, or how big it is. | Track it for a set time that fits your problem, such as an hour, a shift, a day or a week, and count each time it happens. This also gives you your starting count. |
 | Try something small | You know enough, and the only way to learn more is to see what happens. | With permission, change one quick step that’s easy to undo. Try it for a few days and note what happens. The point is to learn, not to fix it yet. |
 
 Don’t repeat a check just to get a newer date. Make your check outside your Dojo, with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
