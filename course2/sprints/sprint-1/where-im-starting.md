@@ -55,15 +55,15 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: At the volunteer desk, open requests get lost at shift change, so the incoming lead has to chase who is handling each one.
-        avoid: Stating a fix as the problem. "We need a handoff app" is a solution. "Open requests get lost at shift change" is the problem.
+        example: Items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait.
+        avoid: Stating a fix as the problem. "I need a checklist" is a solution. "Items get missed when I pack pickup orders" is the problem.
     - id: date
       label: Date
       feedback_enabled: false
       cells:
       - text: 'Date
 
-          When did you make this check?'
+          When did you make this check? If you made the check after CIS 501, keep that original date.'
       - text: ''
         response: true
     - id: occasion
@@ -78,8 +78,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Direction: watch and measure. I watched the Tuesday and Wednesday shift changes at the volunteer desk and counted follow-up messages.'
-        avoid: Naming the direction without an action. "Watch and measure" is the plan; counting the messages is what you did.
+        example: 'Direction: watch and measure. On Tuesday I packed five orders as usual and marked each one I had to reopen to add a missing item.'
+        avoid: Naming the direction without an action. "Watch and measure" is the plan. Marking each bag you reopened is what you did.
     - id: finding
       label: What you found or what blocked you
       reports_on_people: true
@@ -92,8 +92,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: On Tuesday the outgoing lead skipped the old checklist as the line grew. The incoming lead sent three messages about two open requests. I counted three more on Wednesday.
-        avoid: Writing your explanation as the finding. "The lead skipped the checklist" is what you saw; "the checklist is too long" is a guess about why.
+        example: 'I reopened two of the five bags. Customer (paraphrased): They had to wait while I went back for an item.'
+        avoid: Writing your explanation as the finding. "I reopened two bags" is what you saw. "I was rushing" is a guess about why.
     - id: decision
       label: Keep, update or switch the problem
       cells:
@@ -103,21 +103,21 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: I’ll keep this problem. The incoming lead still had to ask who was handling each request. I’ll check why the outgoing lead skipped the checklist before assuming it took too long.
+        example: Keep it. It happened twice on a normal shift, and a customer had to wait. I don’t know why yet, so I’ll check that before choosing a fix.
         avoid: Keeping the problem by default. Point to something you saw, or say what would make you update it.
     - id: baseline
-      label: What you'll count or watch next
-      display_label: Baseline or plan
-      display_question: What did you count or observe before making a change? Give the unit and period or the step you watched. No baseline yet? Say what you’ll check and when.
+      label: Baseline (or when you’ll get one)
+      display_label: Baseline (or when you’ll get one)
+      display_question: What did you count or observe before making a change? Give the unit and period or the step you watched. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.
       cells:
-      - text: 'What you''ll count or watch next
+      - text: 'Baseline (or when you’ll get one)
 
-          What will you count or watch, and in what unit? This is your baseline. If you have no count yet, say when you will start.'
+          What did you count or observe before making a change? Give the unit and period or the step you watched. No baseline yet? Say what you’ll check and when. A count can be items, incidents, times something went wrong, people who mentioned it, or minutes spent. You decide what’s worth counting.'
       - text: ''
         response: true
       guidance:
-        example: Six follow-up messages across two shifts, or three per shift. I’ll keep counting messages per shift and note unusually busy times.
-        avoid: A number with no unit or period. "Lots of messages" or "six messages" cannot be compared later; "three per shift" can.
+        example: 2 of 5 bags reopened on Tuesday, before I changed anything. I’ll keep counting each order once, even if I reopen it twice.
+        avoid: A number with no unit or period. "A few bags" can’t be compared later. "2 of 5 bags on Tuesday" can.
     criteria:
     - Restate your problem. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
   final_check:
@@ -145,7 +145,9 @@ Find the gap and direction in **Readiness Report Parts 4 and 5** or **Readiness 
 
 At the end of CIS 501, you chose a direction in Readiness Report Part 5 (or in Readiness and next check in your Restart brief). Now record what checking that direction showed you.
 
-“The lead skipped the checklist” is an observation. “The checklist was too long” is a guess until you check it.
+The examples in each row follow the fictional pickup packer from Check your starting point.
+
+“I reopened two of five bags” is an observation. “I was rushing” is a guess until you check it.
 
 Use a sentence or two per row. If you switched problems, state the new problem in the My problem row and label the new starting point. If you got stuck, say what you tried, what got in the way and what you can check next.
 
