@@ -226,7 +226,7 @@ Suppose the lead understood the card **after you pointed to it**. You still donâ
 
 Havenâ€™t tried a rough test yet? Leave those rows open, run a small, safe check and come back to finish.
 
-Use the last row for two signals. What will you watch someone do to check your riskiest assumption? What outcome will you compare with the baseline from **Problem frame, tested**? Date your prediction before the first real use. Use the same unit and a comparable period. If your rough test changed your prediction, explain why.
+Use the last row for two signals. What will you watch someone do to check your riskiest assumption? What outcome will you compare with the baseline from **Tested problem frame**? Date your prediction before the first real use. Use the same unit and a comparable period. If your rough test changed your prediction, explain why.
 
 **Quick check.** Can you answer both questions from your last row?
 

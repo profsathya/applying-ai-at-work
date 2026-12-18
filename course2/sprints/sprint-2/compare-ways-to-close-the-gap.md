@@ -16,7 +16,7 @@ learner_labels: true
 
 # Find two or three ways to close the gap
 
-Open **Problem frame, tested** and your Sprint 1 review notes. Which requirement did you keep or change after the review, and why? If that review is pending, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait.
+Open **Tested problem frame** and your Sprint 1 review notes. Which requirement did you keep or change after the review, and why? If that review is pending, [request another reviewer](artifact:cis502-schedule-a-15-minute-check-in) and sketch options while you wait.
 
 - **Requirements and tradeoff** in your Restart brief, or **Integrated Problem Document 4a and 4b**: What must any solution do? Which requirements compete?
 - **Evidence and baseline** in your brief, or **Integrated Problem Document 4c** and your Sprint 1 check: What already helps, where does it fail and what did you count before trying a change?

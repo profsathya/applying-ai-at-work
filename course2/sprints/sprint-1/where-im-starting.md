@@ -51,11 +51,11 @@ guided_assignment:
       cells:
       - text: 'My problem
 
-          What problem are you working on? Restate it in a sentence or two from Integrated Problem Document Section 1a (The problem) or the Problem frame section of your Restart brief. If you switched problems, state the new one.'
+          What problem are you working on? Restate it in a sentence or two from Integrated Problem Document Section 1a (The problem) or the Problem frame section of your Restart brief. What goal does solving it serve? Take it from Part 1 of your problem frame in Integrated Problem Document Section 1b or the Problem frame section of your Restart brief. If you switched problems, state the new one.'
       - text: ''
         response: true
       guidance:
-        example: Items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait.
+        example: 'Problem: Items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait. Goal: Every pickup order is complete when the customer collects it.'
         avoid: Stating a fix as the problem. "I need a checklist" is a solution. "Items get missed when I pack pickup orders" is the problem.
     - id: date
       label: Date
@@ -119,9 +119,9 @@ guided_assignment:
         example: 2 of 5 bags reopened on Tuesday, before I changed anything. I’ll keep counting each order once, even if I reopen it twice. If I hadn’t counted, I’d write, “On Tuesday, I reopened a sealed bag to add a missing drink while the customer waited.”
         avoid: A number with no unit or period. "A few bags" can’t be compared later. "2 of 5 bags on Tuesday" can.
     criteria:
-    - Restate your problem. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
+    - Restate your problem and the goal it serves. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
   final_check:
-  - I restated my problem.
+  - I restated my problem and its goal.
   - I named my direction and dated what I actually tried.
   - I said what I found or what blocked me, separate from my explanation.
   - I said whether I will keep, update or switch the problem, and why.
@@ -139,11 +139,11 @@ learning_goal: Decide whether to keep, update or switch your problem after your 
 
 If you need to jog your memory, find the gap and direction in **Readiness Report Parts 4 and 5** or **Evidence and baseline** and **Readiness and next check** in your Restart brief. Bring a dated check that still fits. Label a reviewer’s open question as a next step until you’ve checked it.
 
-This check-in is required because **Problem frame, tested Canvas Walkthrough** and the rest of the course build on it. It doesn’t count toward your grade.
+This check-in is required because **Tested problem frame Canvas Walkthrough** and the rest of the course build on it. It doesn’t count toward your grade.
 
 ## Record your starting point
 
-At the end of CIS 501, you chose a direction in Readiness Report Part 5. Now record what checking that direction showed you. Using a Restart brief? Record your catch-up Week 2 check if it still fits. If your reviewer gave you a condition, check that first.
+At the end of CIS 501, you chose a direction in Readiness Report Part 5. Now record what checking that direction showed you. Took the 502 onramp? Record your catch-up Week 2 check if it still fits. If your reviewer gave you a condition, check that first.
 
 The examples in each row follow the fictional pickup packer from Check your starting point.
 
@@ -153,7 +153,7 @@ Use a sentence or two per row. If you switched problems, state the new problem i
 
 When you report what someone said, label it as a paraphrase and leave out names. Use the checklist under the table for “What you found or what blocked you.” AI feedback is off for that row.
 
-Save the file for [Problem frame, tested](artifact:cis502-problem-frame-tested) in week 2.
+Save the file for [Tested problem frame](artifact:cis502-problem-frame-tested) in week 2.
 
 Your written answers are enough. Images and links are optional.
 

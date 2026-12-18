@@ -146,7 +146,7 @@ class TestedFramePath(unittest.TestCase):
     def test_readiness_gap_and_direction_lead_to_the_same_week_one_check(self):
         for slug, phrases in [
             ("prepare-for-your-kickoff", ("Part 4: What I still need to learn", "Part 5: My direction", "Restart brief")),
-            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Got Ready for Sprint 1?")),
+            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Took the 502 onramp?")),
         ]:
             for phrase in phrases:
                 self.assertIn(phrase, self.items[slug][2])
@@ -207,7 +207,7 @@ class TestedFramePath(unittest.TestCase):
         with zipfile.ZipFile(io.BytesIO(result.stdout)) as doc:
             text = " ".join(ET.fromstring(doc.read("word/document.xml")).itertext())
         for part in ("Requirement fit",
-                     "Which need from Problem frame, tested does each option meet, and which does it strain?",
+                     "Which need from Tested problem frame does each option meet, and which does it strain?",
                      "From my restart brief", "From my earlier frame"):
             self.assertIn(part, text)
         self.assertNotIn("Which 501 requirement it serves", text)
