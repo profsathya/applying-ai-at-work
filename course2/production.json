@@ -429,17 +429,17 @@
       "canvas_payload_hash": "6b3bc5ac538d70fd5c32d3d03ab8aaed104765a4aec646f76d74963717f65bb9",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "4fa60f3645190e2bb12cefa91e9807ae5437f2fa3c64e64c0dfa4e7ddd6a7b59",
+      "content_hash": "6c94b496263b444f8bb1a43fd164f353ce54461d040aa11e58ab483be3be8303",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "68760c8edd2e634f97a3844310bc24e52b23b0d43f275fd07f98106ba5c1b823",
-      "hosted_last_rendered": "2026-12-17T23:53:01+00:00",
+      "hosted_hash": "d8d0fbdca00bcafdd7683fced399a92e5dbc6c099accda846da70c076e0e92c1",
+      "hosted_last_rendered": "2026-12-18T20:17:44+00:00",
       "hosted_path": "course2/assignments/heres-my-first-version.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/heres-my-first-version.html",
-      "last_pushed": "2026-12-17T23:53:01+00:00",
+      "last_pushed": "2026-12-18T20:17:44+00:00",
       "local_path": "course2/sprints/sprint-3/heres-my-first-version.md",
       "position": 5,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "bcf60fbae3788dae85df15d502b0929a490524c0"
+      "source_commit": "d9c22516d71c40500bdbcc6f15e488023306ba6e"
     },
     "cis502-options-and-direction": {
       "artifact_id": "cis502-options-and-direction",
@@ -825,17 +825,17 @@
       "canvas_payload_hash": "f2c136541d3295644496f97931f157f1d313c2b9ad76082f7935d762907f95ac",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "ffeeb4b730990235be33aa2dcaddade09e03eb3ddd8c2d1fcb79b45c814a9abf",
+      "content_hash": "95cb951916d04131099d348935124d2639b735096d10b57e5d9202b49b9e7604",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "7127d586f0ded39f6c3729c50bed45dc25aef3a87101850905fb165e590deac6",
-      "hosted_last_rendered": "2026-12-16T22:52:14+00:00",
+      "hosted_hash": "37fd126b4674c3fa639327d1905cd9393bb5aaf00035dbc421ac5e5091bb263d",
+      "hosted_last_rendered": "2026-12-18T20:17:45+00:00",
       "hosted_path": "course2/assignments/the-story-and-the-reflection.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/the-story-and-the-reflection.html",
-      "last_pushed": "2026-12-16T22:52:14+00:00",
+      "last_pushed": "2026-12-18T20:17:45+00:00",
       "local_path": "course2/sprints/sprint-5/the-story-and-the-reflection.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "bf0b1e6a3a6fd77f516f9393670bd17f8e6e9e95"
+      "source_commit": "d9c22516d71c40500bdbcc6f15e488023306ba6e"
     },
     "cis502-try-the-first-version": {
       "artifact_id": "cis502-try-the-first-version",
@@ -884,17 +884,17 @@
       "canvas_payload_hash": "cda3bbb45860c39867a72cee96a7768ce43d2c0776001e43ee0d4e5ef8a84910",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "1a832bc564e1edaf1e8468bf208d548d5efe6f5018f8e13f1a3147bd7d81f2de",
+      "content_hash": "3eb1e4800b0cea07ed2b97f9a059b4be4ece93bd80aa1fe061566943db89eb76",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "477adbd1cd61669790a2542471153223e2e3a193896d60bd30f67a5b9297072e",
-      "hosted_last_rendered": "2026-12-17T23:53:03+00:00",
+      "hosted_hash": "52d827b34121e37e48b4f8198887623d24881137bc54c460befe2abf39efe4af",
+      "hosted_last_rendered": "2026-12-18T20:17:45+00:00",
       "hosted_path": "course2/assignments/what-i-changed-and-why.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/assignments/what-i-changed-and-why.html",
-      "last_pushed": "2026-12-17T23:53:03+00:00",
+      "last_pushed": "2026-12-18T20:17:45+00:00",
       "local_path": "course2/sprints/sprint-4/what-i-changed-and-why.md",
       "position": 5,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "bcf60fbae3788dae85df15d502b0929a490524c0"
+      "source_commit": "d9c22516d71c40500bdbcc6f15e488023306ba6e"
     },
     "cis502-where-im-starting": {
       "artifact_id": "cis502-where-im-starting",
@@ -946,5 +946,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-18T16:46:55+00:00"
+  "last_sync": "2026-12-18T20:17:45+00:00"
 }
