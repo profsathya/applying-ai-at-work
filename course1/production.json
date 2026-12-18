@@ -114,17 +114,17 @@
       "canvas_payload_hash": "98c742c4dc2acb3c2951c7b8ff409282d2a5522356061c2202b886678255e891",
       "canvas_type": "assignment",
       "completion_requirement": "must_submit",
-      "content_hash": "e1cb5c408b387780ab42d3a7766389e763a530e88953754ef99b304576cd4d6e",
+      "content_hash": "e1e81846c903cd84790f6fba5d7c03f8244bc7e3af1570b12063f233e8bc2ff0",
       "delivery_mode": "guided_assignment",
-      "hosted_hash": "74dc3513a6f7c33d8ebd22792229e3b5b9d61df5925b18fe90247451d5a5d326",
-      "hosted_last_rendered": "2026-10-05T23:43:03+00:00",
+      "hosted_hash": "2900469b26f37e285362aff43228ebca2375269c2eff55d153954228efff57de",
+      "hosted_last_rendered": "2026-12-18T15:29:26+00:00",
       "hosted_path": "course1/assignments/dojo-lab-test-widen-choose.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course1/assignments/dojo-lab-test-widen-choose.html",
-      "last_pushed": "2026-10-05T23:43:03+00:00",
+      "last_pushed": "2026-12-18T15:29:26+00:00",
       "local_path": "course1/sprints/sprint-14/dojo-lab-test-widen-choose.md",
       "position": 8,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "978aa9ff6f90c4ededde304d8faa9cadc4fb2593"
+      "source_commit": "89f1ed6968e85c0d31a17f0b2b9aa188001041dc"
     },
     "course1-sprints-sprint-14-first-frames": {
       "artifact_id": "course1-sprints-sprint-14-first-frames",
@@ -1469,5 +1469,5 @@
     "name": "production",
     "term": "Fall 2026"
   },
-  "last_sync": "2026-11-18T07:40:50+00:00"
+  "last_sync": "2026-12-18T15:29:26+00:00"
 }
