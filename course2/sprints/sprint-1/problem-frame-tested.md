@@ -155,7 +155,7 @@ guided_assignment:
 Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Then make a decision, list your requirements and plan what to check next.
 
 - **Bringing 501 work?** Use the relevant parts of your Integrated Problem Document and Stakeholder Map. Follow up on the gap from Readiness Report Parts 4 and 5.
-- **Using a cleared Restart brief?** Bring all five sections: Problem frame, People and constraints, Evidence and baseline, Requirements and tradeoff, and Readiness and next check. Update what the reviewer flagged.
+- **Using a Restart brief?** Bring all five sections: Problem frame, People and constraints, Evidence and baseline, Requirements and tradeoff, and Readiness and next check. Update what the reviewer flagged.
 
 What still holds? What changed? Keep any check that still fits. If you switch to your backup, use evidence about that problem. Can’t check safely? Say what got in the way and ask for help. Turn in this walkthrough only, not the earlier files.
 
@@ -171,7 +171,7 @@ Think back to the last time it happened. For each person affected, restate what 
 
 Look at how people handle the problem now. What does that approach help them do, and where does it fall short? Say who sets limits or gives permission, what you checked and what’s still unknown.
 
-Go back to the **It could** line or Part 5 (**What fixed would look like**) in your CIS 501 frame, or the better state in your Restart brief. Is that still the change you want? Say what you’d keep or revise, and why.
+Go back to the **It could** line or Part 5 (**What fixed would look like**) in Integrated Problem Document Section 1b, or “what would look different if fixed” in the **Problem frame** section of your Restart brief. Is that still the change you want? Say what you’d keep or revise, and why.
 
 > **Pickup example.** The printed order lists the items but doesn’t show what made it into the bag. The shift lead sets staffing, and I don’t know whether anyone can help. I still want complete bags, but now I’d spell out that one person needs to catch missing items before sealing. On this shift, I was packing alone.
 
@@ -207,7 +207,7 @@ List two to four requirements, one per row. For each, explain why it matters and
 
 ## Plan your next check
 
-A solution may meet some of your requirements but make others harder to meet. Which two of your requirements might work against each other? Of everything you still don’t know, what’s most important to check before you compare solutions in Sprint 2? Say what you’ll check and when.
+Start with the conflict in Integrated Problem Document Section 4b or the tradeoff in **Requirements and tradeoff** in your Restart brief. A solution may meet some of your requirements but make others harder to meet. Which two of your requirements might work against each other? Of everything you still don’t know, what’s most important to check before you compare solutions in Sprint 2? Say what you’ll check and when.
 
 > **Pickup example.** Checking every item alone might make customers wait longer. I’ll time the next five pickups to see how much time I have.
 
