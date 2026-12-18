@@ -21,21 +21,21 @@ learner_labels: true
 
 ## Turn your direction into a check
 
-At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose one that could show you’re wrong, such as whether the problem happens often enough to matter. It’s easier to change your problem now than after you’ve built a solution.
+At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose a check that tests whether your problem frame still holds. If you can, pick the riskiest part: the one that would change your problem most if it turned out to be wrong. It’s easier to catch that now than after you’ve built a solution.
 
-Not sure what a check looks like? The table uses a fictional example: a pickup packer whose problem is that items get missed when they pack pickup orders, so they have to reopen sealed bags while customers wait. Each row shows what one direction could look like for that problem.
+Not sure which check fits? Each row shows when a direction fits and what you could do.
 
-| Direction | What you could do |
-|---|---|
-| Read up | Read the approved packing guide. When should someone check the order? |
-| Investigate what’s out there | Compare the printed order and pickup receipt. What can each tell you? |
-| Talk to someone | Ask a packer to walk you through the last order they reopened. |
-| Watch and measure | Count how many bags you reopen on a normal shift. |
-| Try something small | With permission, retrace one practice order. Where could an item get missed? |
+| Direction | Choose this if… | What you could do |
+|---|---|---|
+| Read up | There’s something about the problem you don’t understand yet. | Find a guide, policy, article or video that explains it. Keep going until you can explain it in your own words. |
+| Investigate what’s out there | You know of only a few things that already exist or have been tried. | Look at how others handle the same problem: other teams, places, routines or tools. |
+| Talk to someone | Key parts of your problem are still inferred. | Ask someone affected, someone who has solved something similar, or someone whose go-ahead you need. Ask about the last time it happened. |
+| Watch and measure | You need to know how often it happens, when, or how big it is. | Track it for a set time, like a week, and count each time it happens. This also gives you your starting count. |
+| Try something small | You know enough, and the only way to learn more is to see what happens. | With permission, change one quick step that’s easy to undo. Try it for a few days and note what happens. The point is to learn, not to fix it yet. |
 
 Don’t repeat a check just to get a newer date. Make your check outside your Dojo, with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
 
-> **Pickup example:** I chose to watch and measure. On Tuesday, I reopened 2 of 5 bags to add a missing item. My reviewer asked whether it also happens on busy weekend shifts. I haven’t checked a weekend yet, so that’s my next step, not a finding.
+> **Pickup example:** In this fictional example, items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait. I chose to watch and measure. On Tuesday, I reopened 2 of 5 bags to add a missing item. My reviewer asked whether it also happens on busy weekend shifts. I haven’t checked a weekend yet, so that’s my next step, not a finding.
 
 Report only what you actually checked. Anything you haven’t checked yet is a next step.
 
