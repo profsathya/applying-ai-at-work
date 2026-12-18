@@ -122,8 +122,8 @@ guided_assignment:
     - Explain a decision that was yours, a tradeoff and where your ideas came from, including a moment you and AI
       differed or you changed course, and what you would take on next.
   final_check:
-  - My story follows one real use from the original need to the result. If I recorded it, I said what to watch for.
-  - I connected two or three pieces of evidence to specific claims. I included each item in the Word file or checked that my instructor can open its link.
+  - My story follows one real use from the original need to the result. I compared the result with my starting measure and prediction or explained why I couldn’t. If I recorded it, I said what to watch for.
+  - I connected two or three pieces of evidence to specific claims. I wrote each item in its row, inserted it in the Word file or checked that my instructor can open its link.
   - I wrote my own reflection. I explained what changed, what someone said or I noticed, and what is still open.
   - I traced one decision to my sources, explained a tradeoff and a moment I disagreed with AI or changed course, and said what I’d take on next.
   - I labeled paraphrases and removed identifying details, including my own name.
