@@ -139,7 +139,7 @@ class WinterRoute(TestCase):
         self.assertIn("it doesn’t clear your frame", tested)
         self.assertIn("update the same file and resubmit here", tested)
         self.assertIn("before you use it in the shared project", tested)
-        self.assertIn("Got Ready for Sprint 1?", self.items["return-to-your-problem"][2])
+        self.assertIn("Took the 502 onramp?", self.items["return-to-your-problem"][2])
 
     def test_bridge_teaches_both_candidate_frames_and_a_real_current_practice(self):
         lesson = self.items[WEEK1[0]][2]

@@ -89,7 +89,7 @@ modules:
   support_milestone: Week 4 plan challenge
   open: false
   goal: Choose an approach in week 3. In week 4, ask your Dojo and then your instructor to question your plan. Try a small test.
-  prereq: Bring your week 2 file (Problem frame, tested), review notes and project log.
+  prereq: Bring your week 2 file (Tested problem frame), review notes and project log.
   groups:
   - label: Work through these in order
     items:

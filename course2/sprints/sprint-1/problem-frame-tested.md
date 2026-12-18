@@ -1,6 +1,6 @@
 ---
 type: assignment
-title: Problem frame, tested Canvas Walkthrough
+title: Tested problem frame Canvas Walkthrough
 slug: problem-frame-tested
 artifact_id: cis502-problem-frame-tested
 sprint: 1
@@ -29,7 +29,7 @@ guided_assignment:
     and your instructor, not the AI feedback service.
   export_filename: cis502-s1-problem-frame-tested.docx
   document_prefix:
-  - CIS 502, Sprint 1 · Problem frame, tested. Bring your baseline, your requirements and your next question to Options and direction.
+  - CIS 502, Sprint 1 · Tested problem frame. Bring your baseline, your requirements and your next question to Options and direction.
   tasks:
   - id: cost
     kind: response
@@ -75,7 +75,7 @@ guided_assignment:
     prompt: Decide which problem to work on
     instruction_section: Decide which problem to work on
     criteria:
-    - A decision to keep, revise or switch problems, tied to a finding.
+    - A decision to keep, revise or switch problems, tied to a finding, and whether the goal is still the same.
     feedback_enabled: false
     feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
       and your instructor, not the AI feedback service.
@@ -150,14 +150,14 @@ guided_assignment:
   - I removed identifying details, including my own name.
 ---
 
-# Problem frame, tested
+# Tested problem frame
 
 Open [Where I’m starting](artifact:cis502-where-im-starting). What do you know now that you didn’t know when you picked the problem? Use a sentence or two for each check. Then make a decision, list your requirements and plan what to check next.
 
 Steps 3, 4 and 5 build on Where I’m starting. Copy the answers that fit, then add anything you’ve learned since.
 
-- **Bringing 501 work?** Use the relevant parts of your Integrated Problem Document and Stakeholder Map. Follow up on the gap from Readiness Report Parts 4 and 5.
-- **Using a Restart brief?** Bring all five sections: Problem frame, People and constraints, Evidence and baseline, Requirements and tradeoff, and Readiness and next check. Update what the reviewer flagged.
+- **Completed CIS 501?** Use the relevant parts of your Integrated Problem Document and Stakeholder Map. Follow up on the gap from Readiness Report Parts 4 and 5.
+- **Took the 502 onramp?** Bring all five sections of your Restart brief: Problem frame, People and constraints, Evidence and baseline, Requirements and tradeoff, and Readiness and next check. Update what the reviewer flagged.
 
 What still holds? What changed? Keep any check that still fits. If you switch problems, use evidence about the new one. Can’t check safely? Say what got in the way and ask for help. Turn in this walkthrough only, not the earlier files.
 
@@ -195,15 +195,15 @@ Record a count with its unit and time period or a dated observation you can repe
 
 ## Decide which problem to work on
 
-Will you keep, revise or switch problems? Name the finding that helped you decide.
+Will you keep, revise or switch problems? Name the finding that helped you decide. Is it still the same goal? If your check changed it, say how.
 
-> **Pickup example.** I’ll keep the problem. I reopened two of five bags during one shift, so it wasn’t just one missed item.
+> **Pickup example.** I’ll keep the problem. I reopened two of five bags during one shift, so it wasn’t just one missed item. The goal is still the same: every pickup order is complete when the customer collects it.
 
 ## List what any solution must do
 
 A **requirement** says what any solution must do or must not disrupt. Start with Section 4a of your Integrated Problem Document or **Requirements and tradeoff** in your Restart brief. If you switched problems, use evidence from the new one.
 
-Using a Restart brief? Copy your requirements here, then add how you’ll test each one.
+Took the 502 onramp? Copy your requirements here, then add how you’ll test each one.
 
 List two to four requirements, one per row. For each, explain why it matters and how you’d test it. Leave unused rows blank. Instead of naming a fix like “use a checklist,” state what you need the fix to do.
 
@@ -221,7 +221,7 @@ For **Complete**, show the cost, gap, dated check and starting point from the fi
 
 ## After you submit: your week 2 review
 
-**Required: get your week 2 review.** Took the catch-up route? This is a new review, separate from your readiness review. After you submit, [arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in). Message your instructor in Canvas Inbox to ask for written feedback or a 15-minute meeting. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?”
+**Required: get your week 2 review.** Took the 502 onramp? This is a new review, separate from your readiness review. After you submit, [arrange your week 2 review](artifact:cis502-schedule-a-15-minute-check-in). Message your instructor in Canvas Inbox to ask for written feedback or a 15-minute meeting. Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?”
 
 Save the reply in your log. Which requirement will you keep or change, and why? Use the feedback in Options and direction.
 

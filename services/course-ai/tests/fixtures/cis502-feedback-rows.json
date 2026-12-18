@@ -3,7 +3,7 @@
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
     "row": "problem",
-    "request": "Question: My problem\nWhat problem are you working on? Restate it in a sentence or two from Integrated Problem Document Section 1a (The problem) or the Problem frame section of your Restart brief. If you switched problems, state the new one.\nYour answer: (not entered)",
+    "request": "Question: My problem\nWhat problem are you working on? Restate it in a sentence or two from Integrated Problem Document Section 1a (The problem) or the Problem frame section of your Restart brief. What goal does solving it serve? Take it from Part 1 of your problem frame in Integrated Problem Document Section 1b or the Problem frame section of your Restart brief. If you switched problems, state the new one.\nYour answer: (not entered)",
     "withheld": false
   },
   {
@@ -164,7 +164,7 @@
     "activity": "cis502-options-and-direction",
     "checkpoint": "options",
     "row": "requirement",
-    "request": "Question: Which 501 requirement it serves\nWhich requirement from your tested Problem Frame does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
+    "request": "Question: Which 501 requirement it serves\nWhich requirement from your Tested problem frame does it meet, and which does it strain?\nOption 1: (not entered)\nOption 2: (not entered)\nOption 3 (optional): (not entered)",
     "withheld": false
   },
   {
