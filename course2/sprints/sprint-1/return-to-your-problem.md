@@ -21,7 +21,7 @@ learner_labels: true
 
 ## Turn your direction into a check
 
-At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose one that could show you’re wrong, such as whether the problem happens often enough to matter. It’s easier to change your problem now than after you’ve built a solution.
+At the end of CIS 501, you chose a direction for checking your problem. Using a Restart brief? Use the next check you named in **Readiness and next check**. Did you already try it? Use that check and its original date. Haven’t tried it yet? Make one check now. Choose a check that tests whether your problem frame still holds. If you can, pick the riskiest part: the one that would change your problem most if it turned out to be wrong. It’s easier to catch that now than after you’ve built a solution.
 
 Not sure which check fits? Each row shows when a direction fits and what you could do.
 
