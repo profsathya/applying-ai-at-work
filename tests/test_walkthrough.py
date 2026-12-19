@@ -150,6 +150,32 @@ class WalkthroughChecks(unittest.TestCase):
                  '<ul><li>Section A is done.</li><li>Their &lt;own&gt; words.</li></ul></details>')
         self.assertIn(final + '\n<section class="walk-finish">', html)
 
+    def test_after_submit_section_renders_once_below_download_and_is_not_exported(self):
+        artifact = ROOT / 'course2/sprints/sprint-1/problem-frame-tested.md'
+        self.assertEqual(validate_artifact(artifact), [])
+        fm, body = parse_frontmatter(artifact)
+        manifest_path = ROOT / 'course2/manifests/production.json'
+        manifest = load_json(manifest_path)
+        news = fm['guided_assignment']['after_submit_section']
+        html = render_artifact_document(fm, body, manifest,
+                                        artifact_hosted_info(artifact, manifest_path, manifest, fm))
+        heading = f'<h2 id="after-you-submit-your-week-2-review">{news}</h2>'
+        self.assertEqual(html.count(heading), 1)
+        self.assertLess(html.index('id="walk-download"'), html.index(heading))
+        self.assertIn('data-walk-answer="requirements"', html)
+        self.assertIn('data-walk-answer="requirement-table.requirement-4.test"', html)
+        self.assertEqual(html.count('data-walk-feedback='), 0)
+        config = json.loads(html.split('id="guided-config">', 1)[1].split('</script>', 1)[0])
+        self.assertNotIn(news, json.dumps(config))
+        self.assertEqual([t['id'] for t in config['tasks']][:5],
+                         ['cost', 'gap', 'assumption', 'baseline', 'requirements'])
+        fm['guided_assignment']['after_submit_section'] = 'Missing heading'
+        self.assertTrue(any('must match exactly one' in err
+                            for err in validate_guided_assignment(artifact, fm, body)))
+        fm['guided_assignment']['after_submit_section'] = fm['guided_assignment']['tasks'][0]['instruction_section']
+        self.assertTrue(any('may be referenced by only one' in err
+                            for err in validate_guided_assignment(artifact, fm, body)))
+
     def test_release_requires_pair_and_assessment_parity(self):
         with tempfile.TemporaryDirectory() as directory:
             source_path = Path(directory) / 'source.md'

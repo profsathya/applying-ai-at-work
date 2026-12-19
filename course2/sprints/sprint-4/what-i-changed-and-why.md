@@ -21,13 +21,14 @@ guided_assignment:
   purpose: Use evidence from a real trial to judge the assumption and explain a change or a decision to keep the
     version.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   feedback_protocol: walkthrough-v1
   export_filename: cis502-s4-what-i-changed-and-why.docx
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
   - 'CIS 502 · Sprint 4 graded submission: Here’s what I changed and why.'
-  - Date the last real use. Compare both signals with your Sprint 2 notes, including your baseline and prediction. Show the version you’d use now.
+  - Date the most recent real use. Judge your assumption separately from the outcome. Compare the outcome with your Sprint 2 baseline and prediction. Show the version you’d use now.
   tasks:
   - id: trial
     kind: response
@@ -115,14 +116,11 @@ guided_assignment:
     - Make the decision traceable to trial evidence, which can be the use you reported in Here’s my first version.
       Show the working version or its operation, and clearly label any change that has not yet been tried.
   final_check:
-  - I dated my most recent real use and said whether it came before or after I submitted Here’s my first version,
-    or explained why there has been no new use.
-  - In Here’s my first version or in this submission, I documented at least one real use, even one that went badly.
-  - I copied my Sprint 2 assumption signal, baseline and prediction as written, or wrote "none recorded."
-  - I labeled my paraphrase, captioned one piece of evidence and left out names, including my own.
-  - I judged the riskiest assumption separately from the outcome and stated the limits of the comparison.
-  - I showed my version and decision, identified what remains untested, and kept the evidence or accessible link
-    inside this DOCX.
+  - I dated the most recent real use. I said whether it came before or after Here’s my first version, or explained why there hasn’t been a newer use. If I reused that trial, I explained what I kept or changed because of it.
+  - I described what someone did, labeled any paraphrase and removed names, including my own. My caption says what one piece of evidence can and can’t show.
+  - I copied my Sprint 2 signals, baseline and prediction as written or marked a missing entry “none recorded.”
+  - I explained whether the assumption held, failed or is still unclear. I compared the outcome in the same unit or explained why I couldn’t, and named one limit.
+  - I showed the version, tied my decision to the evidence and labeled any untested change. My evidence or a link my instructor can open is in this DOCX.
 points: 50
 grading_type: pass_fail
 allowed_extensions:
@@ -139,7 +137,7 @@ Look back at Step 2 of **Here’s my first version**, your **Revision update** a
 
 Give the date, the task, the version you tried and what the person did. If you’re the only user, describe what you did. Say whether that date falls before or after you submitted **Here’s my first version**.
 
-Still working from the trial you reported there? Say so and explain what you changed because of it. That evidence counts; it is not a second trial, so do not present it as a new one. If nobody has tried it yet, explain what got in the way and when you could try it.
+Still working from the trial you reported there? Keep its original date and explain what you kept or changed because of it. That evidence counts; it is not a second trial, so do not present it as a new one. If nobody has tried it yet, explain what got in the way and when you could try it.
 
 At least once across Sprints 3 and 4, show a real use, the person’s reaction and what you learned about your riskiest assumption. Compare the result with your Sprint 2 baseline and prediction. Include this evidence in **Here’s my first version** or, at the latest, in this submission. A use that went badly counts. A demo or rehearsal does not.
 
@@ -147,14 +145,14 @@ Label your paraphrase (for example, “Incoming lead (paraphrased): …”) and 
 
 Caption one piece of evidence, such as a dated note, count or redacted photo. What does it show? What can’t it tell you?
 
-**Example caption.** “Shift tally, week 7. On both shifts after we moved the card to the cover, the incoming lead read it before asking a question. We also had fewer requests. I can’t tell how much that mattered.”
+**Example caption.** “Shift tally, week 7. On both shifts after we moved the card to the cover, the incoming lead read it before asking a question. We logged three follow-ups, down from six over two shifts before the card. The tally can’t tell me whether the card caused the drop.”
 
 ## Compare the two signals
 
-Open **Draft solution design**, Step 3, “The two signals for the first real use.” Copy the original entries into **Your Sprint 2 prediction, copied**. Do not rewrite either to fit the result.
+Open **Draft solution design**, Step 3, “The two signals for the first real use.” Copy the original entries into **Your Sprint 2 prediction, copied**. Include the baseline with the prediction in the Outcome row. Do not rewrite either to fit the result.
 
 - **Riskiest assumption:** Did people use it as expected? Say whether the assumption held, failed or is still unclear. Separate what you **confirmed** by watching or checking a record from what you **inferred**. “Both leads read the card” is an observation. “They read it because I moved it” is an inference.
-- **Outcome:** Compare the baseline, prediction and result in the same unit. A change in the count alone can’t explain why it changed.
+- **Outcome:** Compare the baseline, prediction and result in the same unit. If you can’t compare the two counts, say why. Name one limit. For example, fewer messages on a quieter shift might have nothing to do with the card.
 
 If you made no prediction, write “none recorded” and name your starting point. If there has been no real use, write “not used yet” under **What you observed**. That note doesn’t replace a real use. If you can’t try it safely, contact your instructor now.
 
@@ -165,3 +163,5 @@ Show what you’d use now and explain what you kept or changed. Copy the fields 
 The volunteer kept the card on the cover because both incoming leads read it there. Next, they’ll see if that holds on a busy shift.
 
 If you haven’t tried your change yet, show the last version you used. Label the proposed change and say when you can test it. Keep your notes and caption in your log for Sprint 5.
+
+For **Complete**, show what happened on one real occasion and when. Judge your assumption and compare the outcome with your plan. Caption your evidence and show how it informed the version you’d use now. The same use you reported in Sprint 3 counts.

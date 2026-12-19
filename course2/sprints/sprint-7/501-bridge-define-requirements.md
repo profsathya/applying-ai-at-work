@@ -16,7 +16,7 @@ learning_goal: 'Use evidence to define what a solution must do and pick one gap 
 
 # Decide what needs to change
 
-Open **Requirements and tradeoff** and **Readiness and next check** in your Restart brief. Plan 60–75 minutes. Keep your dated evidence and stakeholder notes beside you.
+Open **Requirements and tradeoff** and **Readiness and next check** in your Restart brief. Plan 60–75 minutes. Keep your dated evidence and stakeholder notes beside you. **Stakeholder notes** are what you wrote down from talking with people the problem affects or who set limits.
 
 ## Write requirements without picking a fix
 

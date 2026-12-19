@@ -16,45 +16,36 @@ learner_labels: true
 
 # Check your starting point
 
-Start with your private project log. What do you still need to know? What have you already checked?
-
-- **Passed CIS 501?** Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you wrote “not ready yet,” that was a judgment about the problem. You still skip catch-up. Check what got in the way or switch to a workable problem.
-- **Missing files or starting over after 501?** Use any evidence that still fits. Name one gap and choose a way to check it below.
-- **Got Ready for Sprint 1?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
-- **Still waiting or asked to revise?** Check your [Week 2 submission comments](artifact:cis502-501-bridge-tested-problem-frame). You can read ahead, but don’t use the frame in your Sprint 1 project until your instructor writes **Ready for Sprint 1**.
+- **Completed CIS 501?** Follow this bullet, whatever verdict you wrote in your Readiness Report. Open **Readiness Report Parts 4 and 5**. Pair the gap you named with the direction you chose. If you named more than one gap, pick the one that would change your problem most if you’re wrong. If you wrote “not ready yet,” you still skip catch-up. Check what got in the way or switch to a workable problem.
+- **Took the 502 onramp?** Open **Evidence and baseline** and **Readiness and next check** in your Restart brief. Keep any condition from your reviewer in view.
 
 ## Turn your direction into a check
 
-Suppose you had to reopen a pickup bag to add a missing item. Which question would change your mind about the problem? Use **one** direction that fits.
+At the end of CIS 501, you chose a direction for checking your problem. Took the 502 onramp? Your catch-up Week 2 check counts if it still fits. If your reviewer gave you a condition, check that first.
 
-| Direction from 501 | What you could do |
-|---|---|
-| Read up | Read the approved packing guide. When should someone check the order? |
-| Investigate what’s out there | Compare the printed order and pickup receipt. What can each tell you? |
-| Talk to someone | Ask a packer to walk you through the last order they reopened. |
-| Watch and measure | Count how many bags you reopen on a normal shift. |
-| Try something small | With permission, retrace one practice order. Where could an item get missed? |
+- **Already checked it, even during CIS 501?** Use that check and its original date.
+- **Haven’t checked it yet?** Make one check now.
 
-Use a dated check that still fits. Don’t repeat it to get a newer date. If the problem changed or you have only a plan, make one check outside your Dojo with permission. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
+Choose a check that tests whether your problem frame still holds. If you can, pick the riskiest part: the one that would change your problem most if it turned out to be wrong. It’s easier to catch that now than after you’ve built a solution.
 
-> **From the repair desk brief:** I chose to watch and measure. At two quiet handoffs on Jan 21 and 25, 2 of 8 open orders had no next owner. My reviewer asked about busy shifts. I haven’t checked Saturday yet.
+Not sure which check fits? Each row shows when a direction fits and what you could do.
 
-That’s a finding and a next step. Don’t report Saturday as something you’ve done.
+| Direction | Choose this if… | What you could do |
+|---|---|---|
+| Read up | There’s something about the problem you don’t understand yet. | Find a guide, policy, article or video that explains it. Keep going until you can explain it in your own words. |
+| Investigate what’s out there | You know of only a few things that already exist or have been tried. | Look at how others handle the same problem: other teams, places, routines or tools. |
+| Talk to someone | Key parts of your problem are still inferred. | Ask someone affected, someone who has solved something similar, or someone whose go-ahead you need. Ask about the last time it happened. |
+| Watch and measure | You need to know how often it happens, when, or how big it is. | Track it for a set time that fits your problem, such as an hour, a shift, a day or a week, and count each time it happens. This also gives you your starting count. |
+| Try something small | You know enough, and the only way to learn more is to see what happens. | Change one small, low-risk step. If it affects other people or your workplace, get permission first. Try it and note what happens. The point is to learn, not to fix it yet. |
 
-## What goes in “Where I’m starting”?
+Don’t repeat a check just to get a newer date. Make your check outside your Dojo. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
 
-Here’s how the packer recorded the check:
+> **Pickup example:** In this fictional example, items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait. I chose to watch and measure. On Tuesday, I reopened 2 of 5 bags to add a missing item. My reviewer asked whether it also happens on busy weekend shifts. I haven’t checked a weekend yet, so that’s my next step, not a finding.
 
-| Where I’m starting | What the worker can now say |
-|---|---|
-| **Date** | Tuesday, Feb 2 |
-| **What you actually checked** | Watch and measure. I packed five orders as usual and marked each one I had to reopen to add a missing item. |
-| **What you found or what blocked you** | I reopened two of the five bags. Customer (paraphrased): They had to wait while I went back for an item. I don’t know why I missed it. |
-| **Keep, update or switch the problem** | Keep it. It happened twice on a normal shift. I want to catch missing items before I seal the bag. I’m not sure yet if a new slip would help. |
-| **Baseline or plan** | I reopened 2 of 5 bags on Tuesday. I’ll keep counting each order once, even if I reopen it twice. |
+Report only what you actually checked. Anything you haven’t checked yet is a next step.
 
-A **baseline** is what you observed before a change. Keep the same unit or repeat the observation at the same step later. No baseline yet? Say when you’ll start. If you switch problems, start a new baseline.
+You’ll record your check in the Where I’m starting walkthrough. Each row explains what goes there and shows how the pickup packer answered it.
 
 Use [Where I’m starting Canvas Walkthrough](artifact:cis502-where-im-starting) to record what you tried and whether you'll keep, update or switch the problem. Submit the exported **cis502-s1-where-im-starting.docx** in Canvas and keep a copy.
 
-For [Problem frame, tested](artifact:cis502-problem-frame-tested) in week 2, bring two to four needs from **Integrated Problem Document Section 4a** or **Requirements and tradeoff** in your Restart brief. If you’re starting over, use your new evidence.
+For [Tested problem frame](artifact:cis502-problem-frame-tested) in week 2, bring two to four needs from **Integrated Problem Document Section 4a** or **Requirements and tradeoff** in your Restart brief.

@@ -20,12 +20,13 @@ guided_assignment:
   stacked_tables: true
   purpose: Choose a direction you can try and explain why it fits your evidence and constraints.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   feedback_protocol: walkthrough-v1
-  export_filename: cis502-s1-options-and-direction.docx
+  export_filename: cis502-s2-options-and-direction.docx
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 2, week 3: Options and direction. Use the needs and starting measure from Problem frame, tested. Keep this file for your week 4 plan.'
+  - 'CIS 502, Sprint 2, week 3: Options and direction. Use the requirements and baseline from Tested problem frame. Keep this file for your week 4 plan.'
   tasks:
   - id: options
     kind: table
@@ -81,11 +82,11 @@ guided_assignment:
     - id: requirement
       label: Which 501 requirement it serves
       display_label: Requirement fit
-      display_question: Which need from Problem frame, tested does each option meet, and which does it strain?
+      display_question: Which need from Tested problem frame does each option meet, and which does it strain?
       cells:
       - text: 'Which 501 requirement it serves
 
-          Which requirement from your tested Problem Frame does it meet, and which does it strain?'
+          Which requirement from your Tested problem frame does it meet, and which does it strain?'
       - text: ''
         response: true
       - text: ''
@@ -177,10 +178,11 @@ guided_assignment:
     - Explain a feasible choice over a named alternative using the requirement that mattered most, what you give up, the
       resources you have and a starting count with its unit, a dated observation or when you will get one.
   final_check:
-  - I compared at least two genuinely different options and said where each came from and how I checked it.
-  - I named the requirement that decided my choice, what I give up and the resources I have.
-  - I recorded my baseline with its unit, or when and how I will get one.
-  - I left out names, including my own.
+  - I compared two or three different ways to close the same gap. I said how each works, where I found it and how I checked it.
+  - I named a requirement each option meets, one it strains and who pays the cost.
+  - I explained which requirement decided my choice, what I give up and what I have to try it.
+  - I included my starting count with its unit and time period, a dated observation or a plan for when and how to get one.
+  - I labeled paraphrases and removed names, including my own.
 points: 50
 grading_type: pass_fail
 allowed_extensions:
@@ -190,7 +192,7 @@ learning_goal: Choose a direction you can try and explain why it fits your evide
 
 # Options and direction
 
-Open **Problem frame, tested**. Use the needs you checked, including any you changed after review. If a reply is pending, say so and [ask for a backup](artifact:cis502-schedule-a-15-minute-check-in). By the end of week 3, choose one way to close the gap. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
+Open **Tested problem frame** and your review notes. Use the feedback to decide which requirements to keep or change. Still waiting? Mark the review pending, [ask for a backup reviewer](artifact:cis502-schedule-a-15-minute-check-in) and keep drafting. Your week 3 goal is to choose one way to close the gap. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
 
 ## Compare two or three options
 
@@ -200,14 +202,16 @@ For each, name a source or observation you checked in your setting, your field o
 
 In the volunteer handoff example, the incoming lead needs to know who’s handling each request. The outgoing lead has little time to write. A café worker’s order slip gave the volunteer one idea: a binder card with two fields. A nearby volunteer group gave them another: spend two minutes talking through open requests at shift change. Sending the same two fields in a chat message would still be the first idea.
 
-In **Requirement fit**, name one need each option meets and one it strains. Who benefits and who takes on extra work? Use the needs you updated in **Requirements and tradeoff** in your Restart brief or **501 Section 4a**.
+Use the same two to four requirements from **Tested problem frame** for every option. In **Requirement fit**, name a need each option meets and one it strains. For example, a spoken handoff takes no writing, but the next lead may miss the update if shifts don’t overlap.
 
 ## Choose a direction
 
-Which requirement tipped the decision? Explain what you give up by choosing this option. Check what you can actually use this week: time, materials, permission and help. If you need someone’s agreement, separate “they said yes” from “I still need to ask.”
+Which requirement tipped the decision? Explain what you give up by choosing this option. Check what you can actually use this week: time, materials, permission and help.
+
+If both leads said yes, their agreement is **confirmed**. If you think they’ll agree but haven’t asked, it’s still **inferred**.
 
 Copy your week 2 baseline with its unit and time period, or your dated observation. If you switched problems, explain why and use the new starting point. Still missing evidence? Say when and how you’ll get it. Don’t invent a count.
 
 The volunteer chose the card. They already had a binder and two leads willing to try it. Filling in two fields would be quick, but the incoming lead would lose the chance to ask a question on the spot. Right now, the lead sends three follow-up messages per shift. In week 4, the volunteer needs to check whether the next lead will even see the card.
 
-Turn in the Word file here in **Options and direction**, Sprint 2, even though the filename starts with `cis502-s1`. Keep a copy for your plan.
+For **Complete**, show how you checked two or three different options against the same requirements. Explain which requirement decided your choice, what you have to try it, what you give up and where you’re starting. Keep **cis502-s2-options-and-direction.docx** for your plan.

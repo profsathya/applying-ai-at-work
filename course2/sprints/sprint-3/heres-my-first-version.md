@@ -26,6 +26,7 @@ guided_assignment:
     watch next.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   export_filename: cis502-s3-first-version.docx
   guidance_labels:
     avoid: Trap to avoid
@@ -135,29 +136,28 @@ guided_assignment:
     - If you only have a demo or rehearsal, describe it, mark the use rows “not used yet” and name the next real occasion. Report real-use evidence by the end of week 8.
     feedback_enabled: true
   final_check:
-  - My DOCX shows the version in words, as embedded evidence or through a tested link.
-  - I showed how I used both challenges and my rough test to keep or change a decision from my week 4 plan.
-  - I described an observation, its limits and a next check.
-  - I reported a real use, even one that went badly, or said that I have only a demo or rehearsal so far and named
-    the next real occasion.
-  - I left out names, including my own.
+  - I showed the version I tried and the requirement it addresses. My instructor can open any link I used.
+  - I explained one decision using my week 4 plan, the Dojo question, the reviewer’s question and my rough test.
+  - For a real use, I dated the occasion and described what someone did. I checked my assumption separately from the outcome and compared the outcome with my baseline and prediction.
+  - If I only rehearsed, I said what I learned, marked the use rows “not used yet” and named the next real occasion.
+  - I noted what I still can’t tell and what I’ll check next. I labeled paraphrases and removed names, including my own.
 allowed_extensions:
 - docx
 ---
 
 # Here’s my first version
 
-In week 6, your grade covers both your plan and what you tried. Have **Draft solution design**, your **First trial update** and your project log handy. Turn in just this walkthrough. You don’t need to upload your week 4 file again.
+Put your week 4 plan, **Draft solution design**, next to the version you tried. What stayed the same? What changed? Use your **First trial update** and project log to explain one decision. Turn in just this walkthrough. The plan is a reference, not a second graded file.
 
 ## Identify one design decision
 
 Show the wording of your card, the steps of your routine or the part of your solution someone used. Describe it here, link to a copy your instructor can open or insert a redacted image into the DOCX after export.
 
-What need were you trying to meet? What did your week 4 plan ask someone to do? Explain one decision you kept or changed after the Dojo challenge, your instructor’s review and the rough test. What difference did that decision make when you tried it?
+Which requirement did this version address? What did your week 4 plan ask someone to do? Explain one decision you kept or changed after the Dojo challenge, your instructor’s review and the rough test. What difference did that decision make when you tried it?
 
 Use your own words. Leave out names, quotes and private comments. Save people’s reactions for the next step.
 
-In the volunteer example, “call back” became “call the donor about Friday pickup” after a practice handoff. The next shift gave the volunteer a chance to check something else: would anyone find the card?
+> **Volunteer example.** The Dojo suggested adding instructions. My reviewer asked where the next lead would look. In the rough test, the lead understood the card once I pointed it out. I kept it to two fields so the outgoing lead could fill it in quickly. On the next shift, I watched to see if anyone found it without help.
 
 ## Read your first trial note
 
@@ -167,4 +167,4 @@ Find “The two signals for the first real use” in Step 3 of **Draft solution 
 
 At least once across Sprints 3 and 4, show what someone did or said in **real use**, including your own experience if you’re the only user. Include both comparisons above. Report it here or in **Here’s what I changed and why** at the end of week 8. A use that went badly counts. A demo or rehearsal does not. If you’ve only rehearsed, say what it showed, write “not used yet” in the use rows and name your next real occasion.
 
-Save this file and the version you tried. You’ll use them in Sprint 4 to decide what to change or keep.
+For **Complete**, show your version and the requirement it addresses. Use the Dojo challenge, reviewer’s question and rough test to explain one decision. For real use, date the occasion, compare the outcome with your baseline and prediction, and say separately what you saw about your assumption. If you’ve only rehearsed, say what the rehearsal showed, mark the use rows “not used yet” and name the next real occasion. In either case, say what you’ll check next. Keep this file and the version for Sprint 4.

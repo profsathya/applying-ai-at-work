@@ -60,4 +60,4 @@ Before Sprint 1, make sure you can describe the cost, point to evidence outside 
 
 ## Start Sprint 1
 
-Open **Modules → Sprint 1 → Check your starting point**. Use your dated check in **Where I’m starting**. Bring the same evidence to **Problem frame, tested** and your [first required review](schedule-a-15-minute-check-in.html). Don’t upload the brief or book a separate review for it.
+Open **Modules → Sprint 1 → Check your starting point**. Use your dated check in **Where I’m starting**. Bring the same evidence to **Tested problem frame** and your [first required review](schedule-a-15-minute-check-in.html). Don’t upload the brief or book a separate review for it.

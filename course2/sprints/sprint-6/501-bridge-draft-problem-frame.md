@@ -71,13 +71,13 @@ guided_assignment:
 
 # Draft problem frame
 
-Bring your notes from [Use evidence to revise your frame](artifact:cis502-501-bridge-revise-your-frame). Put the parts you already wrote into one Restart brief. Rough writing is fine. Use roles instead of names and leave out original records, screenshots and identifying details.
+Bring your notes from [Use evidence to revise your frame](artifact:cis502-501-bridge-revise-your-frame). Put the parts you already wrote into one Restart brief. Rough writing is fine. Use roles instead of names and leave out original records, screenshots and identifying details. Your written answers are enough. Don’t add screenshots or links.
 
 Turn in this draft at the end of Week 1. It’s required for catch-up, but it doesn’t count toward your course grade. Keep the Word file. In Week 2 you’ll revise **this same document**. You can start Week 2 as soon as you submit the draft; you don’t need to wait for comments.
 
 ## Problem frame
 
-Write your seven short parts: the goal, what’s going wrong, who pays the cost, how people handle it now, what would look different if fixed, your assumptions and open questions. If you don’t know a part yet, say so. Name a backup and why you’re pursuing this problem first. Describe the gap, not a tool you want to build.
+Write your seven short parts: goal, problem, who and cost, what happens today, what fixed would look like, assumptions and open questions. If you don’t know a part yet, say so. Name a backup and why you’re pursuing this problem first. Describe the gap, not a tool you want to build.
 
 ## People and constraints
 

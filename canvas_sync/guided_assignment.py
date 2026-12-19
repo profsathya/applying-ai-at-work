@@ -60,8 +60,10 @@ def load_dojo_transcript_prompt(version: str) -> str:
     return text
 
 
-def render_guided_body(frontmatter: dict, instructions_html: str, *, task_sections: dict[str, str] | None = None, canvas_url: str | None = None) -> str:
-    document = _render_guided_body(frontmatter, instructions_html, task_sections=task_sections, canvas_url=canvas_url)
+def render_guided_body(frontmatter: dict, instructions_html: str, *, task_sections: dict[str, str] | None = None,
+                       canvas_url: str | None = None, after_submit_html: str = '') -> str:
+    document = _render_guided_body(frontmatter, instructions_html, task_sections=task_sections,
+                                   canvas_url=canvas_url, after_submit_html=after_submit_html)
     if frontmatter.get('_assignment_copy_ui', True):
         return document
     # Only generator-owned response-copy controls; transcript-prompt copying is retained.
@@ -80,11 +82,13 @@ def render_guided_body(frontmatter: dict, instructions_html: str, *, task_sectio
     return document
 
 
-def _render_guided_body(frontmatter: dict, instructions_html: str, *, task_sections: dict[str, str] | None = None, canvas_url: str | None = None) -> str:
+def _render_guided_body(frontmatter: dict, instructions_html: str, *, task_sections: dict[str, str] | None = None,
+                        canvas_url: str | None = None, after_submit_html: str = '') -> str:
     config = frontmatter['guided_assignment']
     if config.get('presentation') == 'walkthrough':
         from canvas_sync.walkthrough import render_walkthrough_body
-        return render_walkthrough_body(frontmatter, instructions_html, task_sections or {})
+        return render_walkthrough_body(frontmatter, instructions_html, task_sections or {},
+                                       after_submit_html=after_submit_html)
     if frontmatter.get('dojo_submission', {}).get('mode') == 'transcript':
         return render_dojo_transcript_body(frontmatter, instructions_html, canvas_url)
     if config.get('presentation') == 'interleaved':
