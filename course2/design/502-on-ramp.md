@@ -1,6 +1,6 @@
 ---
 purpose: Work order for the CIS 502 on-ramp (the module shown only to students who enter 502 without 501) and for the Sprint 1 pages that move out of Jeremy's two-week bridge; written for the agents that build the course, so every page has a source, a destination, keep and cut lists, fixed text, mechanics stated as facts, do-not lines, and done-when checks
-status: v0.3 work order, 16 December 2026 (Leslie with Claude). Pinned to course2 as of commit 1fbcf2a (16 December, "add the two catch-up Word submission checkpoints"). Shape agreed with Leslie 16 December; merge of our skeleton with the content of Jeremy's bridge proposed for the 9:30 check-in. v0.2 (one module, pass or no pass) 16 December; v0.1 (two modules, 50 points) 15 December.
+status: v0.4 edit list, 19 December 2026 (Leslie with Claude), prepended as section 0a; sections 1 to 5 are the v0.3 work order the prototype was built from and stay for reference. v0.3 work order, 16 December 2026 (Leslie with Claude). Pinned to course2 as of commit 1fbcf2a (16 December, "add the two catch-up Word submission checkpoints"). Shape agreed with Leslie 16 December; merge of our skeleton with the content of Jeremy's bridge proposed for the 9:30 check-in. v0.2 (one module, pass or no pass) 16 December; v0.1 (two modules, 50 points) 15 December.
 depends_on: course1/sprints/sprint-14 (first-frames-walk-through.md, dojo-lab-test-widen-choose.md, problem-frame.md); course1/dojo/dojo-labs.txt; course1/design/sprint-1-self-checks.md (v0.4.1); course1/design/self-check-guide.md; course2/design/502-build-brief.md (PR #320) for voice, exemplar moves, and 501 grading findings; course2/sprints/sprint-6 and sprint-7 (Jeremy's bridge, commits 35da316, c1ddc8b, 1fbcf2a)
 ---
 
@@ -20,6 +20,42 @@ The student's path, both kinds:
 | On-ramp module | Not shown (Assign To). | Four items, ending in a Problem Frame, pass or no pass. Sprint 1 is locked until it passes. No set length. |
 | Sprint 1 | As built, plus the three moved teaching pages, plus the paste-your-frame task on the week 2 walkthrough. | Same pages. |
 | Sprints 2 to 5 | As built. | Same. |
+
+## 0a. v0.4: edits to the prototype that exists (read this before section 1)
+
+Jeremy's agent built section 1 as the unpublished Canvas module "PR #326 prototype: Frame a problem before Sprint 1" (four items, rendered HTML staged in Common-Curriculum at deanza/course2/review/pr326-on-ramp-20261217, 17 December). The team keeps that module. This section is the list of edits to it, based on Melisa's "CIS 502 Sprint 1: what learners need to bring" (18 December), which sets the bare minimum the on-ramp must produce: the goal, a problem statement, who it costs and how, the current routine and who sets limits, what fixed looks like, a direction (one assumption and which of the five ways), two to four requirements, and one tradeoff. The prototype produces the first five. The edits add the last three and make five smaller fixes.
+
+Edit the existing Markdown. Do not regenerate pages from section 1. If the four .md files are not in the repo, commit them first, unchanged, then apply these edits.
+
+### Problem Frame walkthrough (item 1.4): two new steps after the pasted frame
+
+- **New step: Requirements and tradeoff.** Two to four things any solution must do, without naming a fix, each with where it came from (something seen, read, or said by someone involved). Then one place where two of them pull against each other. Lead-in paragraph taken from the bridge page "Decide what needs to change" (course2/sprints/sprint-7), which already teaches this; shorten, do not rewrite.
+- **New step: Your next check.** One assumption about the problem that could be wrong, and which of the five ways the student will check it: read up, investigate what's out there, talk to someone, watch and measure, try something small. Choosing only. Sprint 1 week 1 does the check.
+- Add both to the final "what to check in your work" list. Remove the backup problem from that list; keep question 4 in Step 1 as a question (Sprint 1 never uses the backup).
+- The step titles "Requirements and tradeoff" and "Your next check" are what Sprint 1 pages will point at. Keep them stable.
+
+### First frames walkthrough (item 1.2)
+
+- Part 4 guidance: add "and who sets the limits or gives permission," so the current-routine row covers who can say yes.
+- Remove "at least four assumptions" from the Part 6 guidance, the criteria and the final checks. Ask for the assumptions the student has, each with the part it comes from and who could check it. (The 501 team stopped holding students to a count.)
+
+### All four pages
+
+- "Ready" / "Revise" becomes "Pass" / "Needs resubmission" everywhere, per the 18 December grading decision. No points shown.
+- The repair desk example is replaced by the course's running example once the team settles it (Monday 22 December). Until then leave it as is.
+- Item 1.4's closing line "does not unlock Sprint 1 automatically" is replaced by a sentence saying what actually happens, once the Canvas gate mechanism is decided.
+
+### Then retire
+
+- The two bridge modules (course2/sprints/sprint-6, sprint-7) go to publish: false, artifact ids kept, as section 3 says. Their teaching pages stay in the repo as sources.
+- Sprint 0 and Sprint 1 pointers to "Restart brief," "catch-up" and "readiness review" are a follow-up with Melisa, since Sprint 1 is hers. Target wording for the carried document: "your starting document (your Integrated Problem Document or Problem Frame)" in week 1; "Tested Problem Frame" from week 2 on.
+
+### Done when (v0.4)
+
+1. The four prototype pages are in the repo as Markdown and the edits above are visible in them, with no other wording changed.
+2. A newcomer finishing the module has all eight of Melisa's items in one Word file.
+3. "Ready" and "Revise" appear nowhere in the module.
+4. The two bridge modules are unpublished and nothing published links to them.
 
 ## 1. The on-ramp module
 
