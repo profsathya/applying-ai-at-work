@@ -33,7 +33,7 @@ Keep the change small enough to try on a normal day. A checklist, a message temp
 
 | When | What you'll do |
 |---|---|
-| Weeks 1–2 | Check what happens now. In week 2, submit **Problem frame, tested** and review it with a member of the teaching team. |
+| Weeks 1–2 | Check what happens now. In week 2, submit **Tested problem frame** and review it with a member of the teaching team. |
 | Week 3 | Compare options and submit **Options and direction**. |
 | Week 4 | Sketch a plan in your log. Ask your Dojo what might go wrong, then ask your instructor. Try a small test and submit **Draft solution design**. |
 | Weeks 5–6 | Post your first trial update. In **Here’s my first version**, compare your plan with what you tried. |

@@ -514,16 +514,19 @@ def render_artifact_document(
     sections = _wrap_sections(rendered, overview=not reading_mode)
     if frontmatter.get("delivery_mode") == "guided_assignment":
         from canvas_sync.guided_assignment import render_guided_body
-        from canvas_sync.instruction_sections import partition_instruction_sections
+        from canvas_sync.instruction_sections import partition_guided_sections
         canvas_url = _canvas_item_url(manifest, frontmatter, state_entry or {})
         if frontmatter.get('guided_assignment', {}).get('presentation') == 'interleaved':
             sections = render_guided_body(frontmatter, rendered, canvas_url=canvas_url)
         else:
-            remaining, task_sections = partition_instruction_sections(rendered, frontmatter['guided_assignment']['tasks'])
+            config = frontmatter['guided_assignment']
+            remaining, task_sections, after_submit = partition_guided_sections(
+                rendered, config['tasks'], after_submit_section=config.get('after_submit_section'),
+            )
             sections = render_guided_body(
-                frontmatter, _wrap_sections(remaining, overview=not reading_mode) if remaining else '', task_sections=task_sections,
-                canvas_url=canvas_url,
-            ) if task_sections else render_guided_body(frontmatter, sections, canvas_url=canvas_url)
+                frontmatter, _wrap_sections(remaining, overview=not reading_mode) if remaining else '',
+                task_sections=task_sections, canvas_url=canvas_url, after_submit_html=after_submit,
+            ) if task_sections or after_submit else render_guided_body(frontmatter, sections, canvas_url=canvas_url)
     title = html_lib.escape(frontmatter["title"])
     module = html_lib.escape(frontmatter["module"])
     course_key_value = str(hosted_info["hosted_path"]).split("/", 1)[0]

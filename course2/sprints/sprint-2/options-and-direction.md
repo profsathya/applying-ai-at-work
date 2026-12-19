@@ -20,12 +20,13 @@ guided_assignment:
   stacked_tables: true
   purpose: Choose a direction you can try and explain why it fits your evidence and constraints.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   feedback_protocol: walkthrough-v1
   export_filename: cis502-s2-options-and-direction.docx
   guidance_labels:
     avoid: Trap to avoid
   document_prefix:
-  - 'CIS 502, Sprint 2, week 3: Options and direction. Use the requirements and baseline from Problem frame, tested. Keep this file for your week 4 plan.'
+  - 'CIS 502, Sprint 2, week 3: Options and direction. Use the requirements and baseline from Tested problem frame. Keep this file for your week 4 plan.'
   tasks:
   - id: options
     kind: table
@@ -81,11 +82,11 @@ guided_assignment:
     - id: requirement
       label: Which 501 requirement it serves
       display_label: Requirement fit
-      display_question: Which need from Problem frame, tested does each option meet, and which does it strain?
+      display_question: Which need from Tested problem frame does each option meet, and which does it strain?
       cells:
       - text: 'Which 501 requirement it serves
 
-          Which requirement from your tested Problem Frame does it meet, and which does it strain?'
+          Which requirement from your Tested problem frame does it meet, and which does it strain?'
       - text: ''
         response: true
       - text: ''
@@ -191,7 +192,7 @@ learning_goal: Choose a direction you can try and explain why it fits your evide
 
 # Options and direction
 
-Open **Problem frame, tested** and your review notes. Use the feedback to decide which requirements to keep or change. Still waiting? Mark the review pending, [ask for a backup reviewer](artifact:cis502-schedule-a-15-minute-check-in) and keep drafting. Your week 3 goal is to choose one way to close the gap. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
+Open **Tested problem frame** and your review notes. Use the feedback to decide which requirements to keep or change. Still waiting? Mark the review pending, [ask for a backup reviewer](artifact:cis502-schedule-a-15-minute-check-in) and keep drafting. Your week 3 goal is to choose one way to close the gap. [See the pickup comparison](artifact:cis502-compare-ways-to-close-the-gap).
 
 ## Compare two or three options
 
@@ -201,7 +202,7 @@ For each, name a source or observation you checked in your setting, your field o
 
 In the volunteer handoff example, the incoming lead needs to know who’s handling each request. The outgoing lead has little time to write. A café worker’s order slip gave the volunteer one idea: a binder card with two fields. A nearby volunteer group gave them another: spend two minutes talking through open requests at shift change. Sending the same two fields in a chat message would still be the first idea.
 
-Use the same two to four requirements from **Problem frame, tested** for every option. In **Requirement fit**, name a need each option meets and one it strains. For example, a spoken handoff takes no writing, but the next lead may miss the update if shifts don’t overlap.
+Use the same two to four requirements from **Tested problem frame** for every option. In **Requirement fit**, name a need each option meets and one it strains. For example, a spoken handoff takes no writing, but the next lead may miss the update if shifts don’t overlap.
 
 ## Choose a direction
 

@@ -26,6 +26,7 @@ guided_assignment:
     watch next.
   feedback_protocol: walkthrough-v1
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   export_filename: cis502-s3-first-version.docx
   guidance_labels:
     avoid: Trap to avoid
@@ -166,4 +167,4 @@ Find “The two signals for the first real use” in Step 3 of **Draft solution 
 
 At least once across Sprints 3 and 4, show what someone did or said in **real use**, including your own experience if you’re the only user. Include both comparisons above. Report it here or in **Here’s what I changed and why** at the end of week 8. A use that went badly counts. A demo or rehearsal does not. If you’ve only rehearsed, say what it showed, write “not used yet” in the use rows and name your next real occasion.
 
-For **Complete**, show your version, explain one decision using the two challenges and the rough test, and use your dated note to explain what you learned and what you’ll check next. Keep this file and the version for Sprint 4.
+For **Complete**, show your version and the requirement it addresses. Use the Dojo challenge, reviewer’s question and rough test to explain one decision. For real use, date the occasion, compare the outcome with your baseline and prediction, and say separately what you saw about your assumption. If you’ve only rehearsed, say what the rehearsal showed, mark the use rows “not used yet” and name the next real occasion. In either case, say what you’ll check next. Keep this file and the version for Sprint 4.

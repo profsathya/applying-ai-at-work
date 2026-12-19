@@ -27,7 +27,7 @@ The nine walkthroughs and four independent sprint reflections each take one Word
 
 | Week | Graded file | What to look for |
 |---|---|---|
-| 2 | Problem frame, tested | Cost, gap, a dated real check, a baseline and two to four needs grounded in evidence. Reuse relevant 501 work or the cleared Restart brief; check again only if dated evidence no longer fits. |
+| 2 | Tested problem frame | Cost, gap, a dated real check, a baseline and two to four needs grounded in evidence. Reuse relevant 501 work or the cleared Restart brief; check again only if dated evidence no longer fits. |
 | 3 | Options and direction | Different approaches, a choice tied to needs and constraints, and the starting measure carried forward. |
 | 6 | Here’s my first version | Compare the plan with the version. Check one choice against the Dojo challenge, the human review and the rough test. Then check the dated outcome separately from evidence of use. Don’t collect the plan again. A labeled rehearsal needs a next occasion. |
 | 8 | Here’s what I changed and why | One real use in week 6 or 8, even a failed attempt. A second look at the same use is not a second trial. If a safe trial is unavailable, bring the case to the teaching team rather than inventing evidence or a substitute. |

@@ -23,6 +23,7 @@ guided_assignment:
   stacked_tables: true
   purpose: Use a challenge and a rough test to decide which first version to put into real use.
   feedback_endpoint: https://cti-course-ai.netlify.app/.netlify/functions/walkthrough-feedback
+  feedback_availability: Then, if you would like additional help, select Get AI feedback on one response and decide what to revise in your own words.
   feedback_protocol: walkthrough-v1
   export_filename: cis502-s2-draft-solution-design.docx
   guidance_labels:
@@ -201,7 +202,7 @@ allowed_extensions:
 
 # Draft solution design
 
-Bring your private plan, review notes and rough test results. Submit one Word file before the first real use. This week 4 check-in is required but doesn’t count toward your grade.
+Bring your private plan, review notes and rough test results. Submit one Word file before the first real use. This week 4 check-in is required because the next steps in the course build on it. It doesn’t count toward your grade.
 
 Plan that first use now. When could you safely try this in someone’s usual routine? Leave yourself time to learn from it and make a change.
 
@@ -225,7 +226,7 @@ Suppose the lead understood the card **after you pointed to it**. You still don�
 
 Haven’t tried a rough test yet? Leave those rows open, run a small, safe check and come back to finish.
 
-Use the last row for two signals. What will you watch someone do to check your riskiest assumption? What outcome will you compare with the baseline from **Problem frame, tested**? Date your prediction before the first real use. Use the same unit and a comparable period. If your rough test changed your prediction, explain why.
+Use the last row for two signals. What will you watch someone do to check your riskiest assumption? What outcome will you compare with the baseline from **Tested problem frame**? Date your prediction before the first real use. Use the same unit and a comparable period. If your rough test changed your prediction, explain why.
 
 **Quick check.** Can you answer both questions from your last row?
 

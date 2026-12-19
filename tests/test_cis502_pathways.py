@@ -68,9 +68,12 @@ class TestedFramePath(unittest.TestCase):
         config = fm["guided_assignment"]
         self.assertFalse(config.get("feedback_endpoint"))
         self.assertEqual([task["id"] for task in config["tasks"]],
-                         ["cost", "gap", "assumption", "baseline", "requirements"])
+                         ["cost", "gap", "assumption", "baseline", "requirements", "requirement-table", "next-check"])
+        self.assertEqual(config["tasks"][4]["kind"], "response")  # Preserve the existing saved answer key.
+        self.assertEqual(config["tasks"][5]["kind"], "table")
+        self.assertEqual(len(config["tasks"][5]["rows"]), 4)
         self.assertTrue(all(task["feedback_enabled"] is False for task in config["tasks"]))
-        for text in ("Restart brief", "Readiness Report", "No baseline yet?", "two to four needs"):
+        for text in ("Restart brief", "Readiness Report", "No baseline yet?", "two to four requirements"):
             self.assertIn(text, body)
         _, _, first_version = self.items["heres-my-first-version"]
         self.assertIn("week 4 plan", first_version)
@@ -111,7 +114,9 @@ class TestedFramePath(unittest.TestCase):
                 self.assertNotIn("Canvas Walkthrough", html)
                 for phrase in ("without AI", "File Upload", "Submit Assignment", "including your own"):
                     self.assertIn(phrase, html)
-                self.assertIn("artifact:cis502-welcome-to-cis-502", body)
+                # Sprint 1 plays the submission video on the page; later reflections link to it.
+                self.assertTrue("submit-a-canvas-walkthrough.mp4" in body
+                                or "artifact:cis502-welcome-to-cis-502" in body)
                 self.assertIn("Sprint 5", body)
         _, _, guide = self.items["pick-the-story-evidence"]
         self.assertIn("Your Sprint 1–4 reflections and project log", guide)
@@ -141,12 +146,12 @@ class TestedFramePath(unittest.TestCase):
     def test_readiness_gap_and_direction_lead_to_the_same_week_one_check(self):
         for slug, phrases in [
             ("prepare-for-your-kickoff", ("Part 4: What I still need to learn", "Part 5: My direction", "Restart brief")),
-            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Missing files")),
+            ("return-to-your-problem", ("Readiness Report Parts 4 and 5", "Readiness and next check", "Took the 502 onramp?")),
         ]:
             for phrase in phrases:
                 self.assertIn(phrase, self.items[slug][2])
         for slug in ["where-im-starting", "problem-frame-tested"]:
-            self.assertIn("artifact:cis502-welcome-to-cis-502", self.items[slug][2])
+            self.assertIn("submit-a-canvas-walkthrough.mp4", self.items[slug][2])
         welcome = self.items["welcome-to-cis-502"][2]
         self.assertIn("submit-a-canvas-walkthrough.mp4", welcome)
         self.assertIn("Leave your name out", welcome)
@@ -202,7 +207,7 @@ class TestedFramePath(unittest.TestCase):
         with zipfile.ZipFile(io.BytesIO(result.stdout)) as doc:
             text = " ".join(ET.fromstring(doc.read("word/document.xml")).itertext())
         for part in ("Requirement fit",
-                     "Which need from Problem frame, tested does each option meet, and which does it strain?",
+                     "Which need from Tested problem frame does each option meet, and which does it strain?",
                      "From my restart brief", "From my earlier frame"):
             self.assertIn(part, text)
         self.assertNotIn("Which 501 requirement it serves", text)

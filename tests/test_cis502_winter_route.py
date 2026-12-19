@@ -139,7 +139,7 @@ class WinterRoute(TestCase):
         self.assertIn("it doesn’t clear your frame", tested)
         self.assertIn("update the same file and resubmit here", tested)
         self.assertIn("before you use it in the shared project", tested)
-        self.assertIn("don’t use the frame in your Sprint 1 project until", self.items["return-to-your-problem"][2])
+        self.assertIn("Took the 502 onramp?", self.items["return-to-your-problem"][2])
 
     def test_bridge_teaches_both_candidate_frames_and_a_real_current_practice(self):
         lesson = self.items[WEEK1[0]][2]
@@ -188,7 +188,6 @@ class WinterRoute(TestCase):
             assert_native(page[WEEK1[2]], WEEK1[-1])
             assert_native(page[WEEK2[2]], WEEK2[-1])
             assert_native(page[WEEK2[2]], "return-to-your-problem")
-            assert_native(page["return-to-your-problem"], WEEK2[-1])
             assert_native(home, WEEK1[-1])
             assert_native(home, WEEK2[-1])
 

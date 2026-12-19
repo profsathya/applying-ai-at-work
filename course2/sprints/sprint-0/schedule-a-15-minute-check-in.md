@@ -27,7 +27,7 @@ Arrange these when you reach each step. If you’re catching up, share your [sug
 
 ### Week 2 · Check the problem
 
-Use [Problem frame, tested](artifact:cis502-problem-frame-tested) for this review. **Submit, then get your review. Use the feedback in Options and direction.**
+Use [Tested problem frame](artifact:cis502-problem-frame-tested) for this review. **Submit, then get your review. Use the feedback in Options and direction.**
 
 Ask, “Did I miss a need, or is there anything that would make you reconsider this problem?” In your project log, save the reply and explain which requirement you’ll keep or change.
 

@@ -30,7 +30,7 @@ Walk your reader through one time someone used your solution. Where did it fit i
 
 If recording or sharing the file is difficult, you can write the story instead.
 
-**At 0:33, skip the instruction to request feedback on your reflection.** Use the checklists for your story and reflection. Optional AI feedback is available only on the evidence rows. Use your own evidence in place of the sample tally.
+Write your own reflection, then use the checklists to review your story and reflection. Optional AI feedback is available only on the evidence rows. Use your own evidence in place of the sample tally.
 
 ```video
 {"src":"assets/record-story.mp4","title":"Record and submit a short evidence story","captions":"assets/record-story.vtt"}
