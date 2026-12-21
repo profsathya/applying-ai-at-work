@@ -20,7 +20,7 @@ Sam's goal: every form is logged the day it arrives.
 
 **Sprint 3.** Sam tries the AI draft on one week of forms. Two signals: forms still unlogged at the end of each day, and tracker lines Sam had to correct.
 
-**Sprint 4.** The AI draft gets the site wrong whenever a form is forwarded by someone other than the sender. Sam changes one thing: the draft now reads the site from the form itself, not the email. Sam watches the same two signals for another week.
+**Sprint 4.** The week of evidence shows the AI draft gets the site wrong whenever a form is forwarded by someone other than the sender. Sam now has a number to show, and makes one small ask of the sites: put the site name and form type in the subject line. With that, the draft has less to guess. Sam watches the same two signals for another week. The two options were never rivals. One fixes the input and the other fixes the work.
 
 **Sprint 5.** Sam has a before count, an after count, and a record of what AI got wrong and what changed because of it.
 
