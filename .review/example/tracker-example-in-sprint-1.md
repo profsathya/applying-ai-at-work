@@ -14,9 +14,9 @@ Sam's goal: every form is logged the day it arrives.
 
 ## How it shows up in this course
 
-**Sprint 1.** The problem is easy to state and easy to count. It costs the finance lead time, the sites a wait, and Sam double work. Sam can change their own process but cannot change how five sites send forms, which gives the frame a real limit. The reviewer's question is whether this happens on ordinary days or only at the end of the month.
+**Sprint 1.** The problem is easy to state and easy to count. It costs the finance lead time, the sites a wait, and Sam double work. Sam can change their own process right away. Changing how five sites send forms is also possible, but it means asking five groups to adopt a habit, which is a cost the frame has to name. The reviewer's question is whether this happens on ordinary days or only at the end of the month.
 
-**Sprint 2.** Three ways to close the gap: a fixed subject line the sites fill in, saving and logging once a day in a batch, or having AI read each email and draft the tracker line for Sam to confirm. They are genuinely different, and "nothing new for the sites to do" rules one out. The assumption that could undo the AI option is that email subjects are consistent enough to read the fields from. That is a small test Sam can run on ten old emails.
+**Sprint 2.** Three ways to close the gap: ask the sites to use a fixed subject line so the tracker can be filled from it, save and log once a day in a batch, or have AI read each email and draft the tracker line for Sam to confirm. They are genuinely different, and each has a cost someone pays: the sites change a habit, the finance lead waits until the batch, or Sam checks every draft. Sam picks the AI draft to try first because it works today without anyone else changing, and keeps the subject line as a possible second step once there is evidence to show the sites. The assumption that could undo the AI option is that emails carry enough consistent information to read the fields from. That is a small test Sam can run on ten old emails.
 
 **Sprint 3.** Sam tries the AI draft on one week of forms. Two signals: forms still unlogged at the end of each day, and tracker lines Sam had to correct.
 
