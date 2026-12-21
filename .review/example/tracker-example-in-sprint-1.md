@@ -4,9 +4,9 @@ Draft for the team, 22 December. Fictional. The setting is a nonprofit.
 
 ## The example
 
-Sam works in the central office of a nonprofit with five program sites. When someone at a site signs a form, such as an expense reimbursement or a volunteer agreement, Sam gets an email. For each one, Sam adds a line to a shared tracker spreadsheet, downloads the signed PDF, and saves it to the shared drive. The finance lead uses the tracker to see which reimbursements need her review.
+Sam works in the central office of a nonprofit with five program sites. Sam is responsible for processing all of the administrative paperwork from all five sites: travel requests, invoices for payment, hiring requests, and so on. Right now, Sam receives all of this via email. For each new item, Sam adds a line to a shared tracker spreadsheet, downloads the signed PDF, and saves it to the shared drive. The finance lead uses the tracker to see which items need her review and signature.
 
-On busy days Sam falls behind. Forms sit in the inbox unlogged, the finance lead cannot see them, and sites email to ask where their form is.
+On busy days (or sometimes weeks or months) Sam falls behind. Forms sit in the inbox unlogged, the finance lead cannot see them, and sites get frustrated wondering where their form is.
 
 On Tuesday, 14 forms came in. At the end of the day, 6 were still not logged.
 
