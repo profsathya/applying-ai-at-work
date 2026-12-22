@@ -6,7 +6,7 @@ artifact_id: cis502-sprint-1-reflection
 sprint: 1
 week: 2
 module: Sprint 1 · Choose a direction
-position: 5
+position: 6
 publish: true
 delivery_mode: guided_assignment
 submission_type: file_upload

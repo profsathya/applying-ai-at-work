@@ -6,7 +6,7 @@ artifact_id: cis502-where-im-starting
 sprint: 1
 week: 1
 module: Sprint 1 · Choose a direction
-position: 3
+position: 4
 publish: true
 delivery_mode: guided_assignment
 submission_type: file_upload
