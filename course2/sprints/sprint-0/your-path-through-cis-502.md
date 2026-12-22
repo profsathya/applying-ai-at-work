@@ -24,7 +24,7 @@ Start with the shared setup. In Canvas, select **Next** for **Set up your 502 Do
 
 ### I’ve passed CIS 501
 
-Bring your **Readiness Report** (Parts 4 and 5), **Integrated Problem Document** and **Stakeholder Map**. Once you set up your Dojo, open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1 · Choose a direction**. Skip both catch-up modules and the readiness review. Missing a file or starting a new project? Bring what still fits and make one current check in Sprint 1. There’s no catch-up review for you.
+Bring your **Readiness Report** (Parts 4 and 5), **Integrated Problem Document** and **Stakeholder Map**. Once you set up your Dojo, open [Introduction: Choose a direction](artifact:cis502-introduction-choose-a-direction) in **Modules → Sprint 1 · Choose a direction**. Skip both catch-up modules and the readiness review. Missing a file or starting a new project? Bring what still fits and make one current check in Sprint 1. There’s no catch-up review for you.
 
 ### I haven’t passed CIS 501 and I’m staying in 502
 

@@ -24,6 +24,9 @@ WEEK1 = ("501-bridge-find-a-problem", "501-bridge-listen-to-stakeholders", "501-
          "501-bridge-draft-problem-frame")
 WEEK2 = ("501-bridge-test-baseline", "501-bridge-define-requirements", "501-bridge-readiness-review",
          "501-bridge-tested-problem-frame")
+INTRO = "introduction-choose-a-direction"
+CHECK = "return-to-your-problem"
+HANDOFFS = (SPRINT0[1], SPRINT0[2], SPRINT0[3], SPRINT0[5], WEEK2[2])
 WEEK_TITLES = ("If you didn’t take 501, start here · Week 1: Frame a real problem",
                "If you didn’t take 501, start here · Week 2: Test your frame")
 RETIRED = ("frame-the-problem", "check-what-you-know")
@@ -118,12 +121,14 @@ class WinterRoute(TestCase):
             self.assertIn(phrase, route)
         returning, newcomer = route.split("### I’ve passed CIS 501")[1].split(
             "### I haven’t passed CIS 501 and I’m staying in 502")
-        self.assertIn("artifact:cis502-return-to-your-problem", returning)
+        self.assertIn(f"artifact:cis502-{INTRO}", returning)
+        self.assertNotIn(f"artifact:cis502-{INTRO}", newcomer)
         self.assertNotIn("artifact:cis502-501-bridge", returning)
         self.assertLess(newcomer.index("artifact:cis502-501-bridge-find-a-problem"),
                         newcomer.index("artifact:cis502-501-bridge-test-baseline"))
         self.assertNotIn("artifact:cis502-501-bridge-readiness-review", newcomer)
         kickoff = self.items["prepare-for-your-kickoff"][2]
+        self.assertEqual(self.items["prepare-for-your-kickoff"][1]["completion_requirement"], "must_view")
         self.assertIn("kickoff is optional", kickoff)
         self.assertIn("nothing to upload", kickoff)
         self.assertIn("written feedback", kickoff)
@@ -131,6 +136,7 @@ class WinterRoute(TestCase):
         for phrase in ("**submission comments**", "Don’t send a second copy in Inbox",
                        "Revise", "Ready for Sprint 1", "not a decision", "backup reviewer"):
             self.assertIn(phrase, review)
+        self.assertIn(f"artifact:cis502-{INTRO}", review.partition("Once cleared,")[2])
         draft = self.items[WEEK1[-1]][2]
         self.assertIn("this same document", draft)
         self.assertIn("as soon as you submit", draft)
@@ -139,7 +145,20 @@ class WinterRoute(TestCase):
         self.assertIn("it doesn’t clear your frame", tested)
         self.assertIn("update the same file and resubmit here", tested)
         self.assertIn("before you use it in the shared project", tested)
-        self.assertIn("Took the 502 onramp?", self.items["return-to-your-problem"][2])
+        self.assertIn("Took the 502 onramp?", self.items[CHECK][2])
+
+    def test_both_routes_enter_sprint_one_at_the_introduction(self):
+        # Canvas supplies Next from the published module order.
+        pages = sorted((fm["position"], fm["slug"]) for _, fm, _ in self.items.values()
+                       if fm["sprint"] == 1 and fm["type"] != "module_header" and fm["publish"])
+        self.assertEqual(pages[:2], [(2, INTRO), (3, CHECK)])
+        intro = self.items[INTRO][1]
+        self.assertEqual(intro["completion_requirement"], "must_view")
+        for slug in HANDOFFS:
+            with self.subTest(slug=slug):
+                body = self.items[slug][2]
+                self.assertEqual(body.count(f"[{intro['title']}](artifact:{intro['artifact_id']})"), 1)
+                self.assertNotIn(f"artifact:cis502-{CHECK}", body)
 
     def test_bridge_teaches_both_candidate_frames_and_a_real_current_practice(self):
         lesson = self.items[WEEK1[0]][2]
@@ -164,7 +183,7 @@ class WinterRoute(TestCase):
 
     def test_native_routes_render_from_state_and_keep_work_private(self):
         # Deterministic fixture IDs only. The real release must resolve them from Canvas.
-        slugs = (*SPRINT0, *WEEK1, *WEEK2, "return-to-your-problem")
+        slugs = (*SPRINT0, *WEEK1, *WEEK2, INTRO, CHECK)
         fake_ids = {slug: 80000+i for i, slug in enumerate(slugs)}
         st = {"artifacts": {self.items[slug][1]["artifact_id"]: {
             "canvas_type": self.items[slug][1]["type"], "canvas_module_item_id": fake_ids[slug], "canvas_page_url": slug
@@ -178,16 +197,21 @@ class WinterRoute(TestCase):
             home = Page(folder / "home.html")
 
             def assert_native(source, dest):
-                link = next(a for a in source.links if a.get("data-canvas-href", "").endswith(
-                    "/modules/items/" + str(fake_ids[dest])))
+                native = f"https://cti-courses.instructure.com/courses/286/modules/items/{fake_ids[dest]}"
+                link = next((a for a in source.links if a.get("data-canvas-href") == native), None)
+                self.assertIsNotNone(link, f"Missing native link to {dest}")
                 self.assertEqual(link["data-canvas-target"], "_top")
-                self.assertTrue(urlsplit(link["href"]).path.endswith(dest + ".html"))
+                fallback = urlsplit(link["href"])
+                self.assertTrue(fallback.path.endswith(f"{section(dest)}/{dest}.html"))
+                self.assertEqual(fallback.query, "context=web")
             assert_native(home, SPRINT0[0])
-            assert_native(page[SPRINT0[1]], "return-to-your-problem")
-            assert_native(page[SPRINT0[1]], WEEK1[0])
+            for slug in HANDOFFS:
+                with self.subTest(slug=slug):
+                    assert_native(page[slug], INTRO)
+                    if slug in SPRINT0:
+                        assert_native(page[slug], WEEK1[0])
             assert_native(page[WEEK1[2]], WEEK1[-1])
             assert_native(page[WEEK2[2]], WEEK2[-1])
-            assert_native(page[WEEK2[2]], "return-to-your-problem")
             assert_native(home, WEEK1[-1])
             assert_native(home, WEEK2[-1])
 

@@ -29,4 +29,4 @@ Open the [Restart brief template](501-bridge-readiness-review.html#restart-brief
 
 “What could I check on my next shift to see if this happens often?” For a 15-minute kickoff or written feedback, see [Schedule a 15-minute check-in](artifact:cis502-schedule-a-15-minute-check-in).
 
-**Next:** Passed 501? Open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1**. Otherwise, open [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem) in **If you didn’t take 501, start here · Week 1**.
+**Next:** Passed 501? Open [Introduction: Choose a direction](artifact:cis502-introduction-choose-a-direction) in **Modules → Sprint 1**. Otherwise, open [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem) in **If you didn’t take 501, start here · Week 1**.
