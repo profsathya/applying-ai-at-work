@@ -55,8 +55,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Problem: Items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait. Goal: Every pickup order is complete when the customer collects it.'
-        avoid: Stating a fix as the problem. "I need a checklist" is a solution. "Items get missed when I pack pickup orders" is the problem.
+        example: 'Sam’s answer: Problem: On busy days, forms from the five sites sit in my inbox unlogged, so the finance lead can’t see them and sites don’t know where their form is. Goal: The finance lead can review every form on time, and sites always know where their form is.'
+        avoid: Stating a fix as the problem. "I need a form system" is a solution. "Forms sit in my inbox unlogged" is the problem.
     - id: date
       label: Date
       feedback_enabled: false
@@ -78,8 +78,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'Direction: watch and measure. On Tuesday I packed five orders as usual and marked each one I had to reopen to add a missing item.'
-        avoid: Naming the direction without an action. "Watch and measure" is the plan. Marking each bag you reopened is what you did.
+        example: 'Sam’s answer: Direction: watch and measure. On Tuesday I counted every form that came in and checked how many were still unlogged at the end of the day.'
+        avoid: Naming the direction without an action. "Watch and measure" is the plan. Counting the forms left unlogged is what you did.
     - id: finding
       label: What you found or what blocked you
       reports_on_people: true
@@ -92,8 +92,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 'I reopened two of the five bags. Customer (paraphrased): They had to wait while I went back for an item.'
-        avoid: Writing your explanation as the finding. "I reopened two bags" is what you saw. "I was rushing" is a guess about why.
+        example: 'Sam’s answer: 14 forms came in, and 6 were still unlogged at the end of the day. Site lead (paraphrased): They emailed twice asking where their travel request was.'
+        avoid: Writing your explanation as the finding. "6 forms weren’t logged" is what you saw. "I was too busy" is a guess about why.
     - id: decision
       label: Keep, update or switch the problem
       cells:
@@ -103,7 +103,7 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: Keep it. It happened twice on a normal shift, and a customer had to wait. I don’t know why yet, so I’ll check that before choosing a fix.
+        example: 'Sam’s answer: Keep it. Tuesday was a normal day, yet 6 of 14 forms were left unlogged and a site had to follow up. I don’t know yet which days are worst, so I’ll check that before choosing a fix.'
         avoid: Keeping the problem by default. Point to something you saw, or say what would make you update it.
     - id: baseline
       label: Baseline (or when you’ll get one)
@@ -116,8 +116,8 @@ guided_assignment:
       - text: ''
         response: true
       guidance:
-        example: 2 of 5 bags reopened on Tuesday, before I changed anything. I’ll keep counting each order once, even if I reopen it twice. If I hadn’t counted, I’d write, “On Tuesday, I reopened a sealed bag to add a missing drink while the customer waited.”
-        avoid: A number with no unit or period. "A few bags" can’t be compared later. "2 of 5 bags on Tuesday" can.
+        example: 'Sam’s answer: 6 of 14 forms unlogged at the end of the day on Tuesday, before I changed anything. I’ll count each form once. If I hadn’t counted, I’d write, “On Tuesday, a site emailed about a hiring request I hadn’t logged.”'
+        avoid: A number with no unit or period. "A lot of forms" can’t be compared later. "6 of 14 forms on Tuesday" can.
     criteria:
     - Restate your problem and the goal it serves. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
   final_check:
@@ -145,9 +145,9 @@ This check-in is required because **Tested problem frame Canvas Walkthrough** an
 
 At the end of CIS 501, you chose a direction in Readiness Report Part 5. Now record what checking that direction showed you. Took the 502 onramp? Record your catch-up Week 2 check if it still fits. If your reviewer gave you a condition, check that first.
 
-The examples in each row follow the fictional pickup packer from Check your starting point.
+The examples in each row follow Sam, the fictional paperwork example from Check your starting point.
 
-“I reopened two of five bags” is an observation. “I was rushing” is a guess until you check it.
+“6 of 14 forms weren’t logged by the end of the day” is an observation. “I was too busy” is a guess until you check it.
 
 Use a sentence or two per row. If you switched problems, state the new problem in the My problem row and label the new starting point. If you got stuck, say what you tried, what got in the way and what you can check next.
 

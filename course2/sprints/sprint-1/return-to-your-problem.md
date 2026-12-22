@@ -40,11 +40,13 @@ Not sure which check fits? Each row shows when a direction fits and what you cou
 
 Don’t repeat a check just to get a newer date. Make your check outside your Dojo. If you’re blocked, record what you tried and [ask for help](artifact:cis502-schedule-a-15-minute-check-in).
 
-> **Pickup example:** In this fictional example, items get missed when I pack pickup orders, so I have to reopen sealed bags while customers wait. I chose to watch and measure. On Tuesday, I reopened 2 of 5 bags to add a missing item. My reviewer asked whether it also happens on busy weekend shifts. I haven’t checked a weekend yet, so that’s my next step, not a finding.
+> **Paperwork example.** In this fictional example, Sam processes paperwork for five program sites. Forms arrive by email, and Sam logs each one in a shared tracker so the finance lead can review and sign it. On busy days, forms sit in the inbox unlogged.
+>
+> **Sam’s answer:** “I chose to watch and measure. On Tuesday, a normal day with about the usual 12 to 15 forms, 14 came in and 6 were still unlogged at the end of the day. My supervisor asked whether month end is worse. I haven’t checked month end yet, so that’s my next step, not a finding.”
 
 Report only what you actually checked. Anything you haven’t checked yet is a next step.
 
-You’ll record your check in the Where I’m starting walkthrough. Each row explains what goes there and shows how the pickup packer answered it.
+You’ll record your check in the Where I’m starting walkthrough. Each row explains what goes there and shows how Sam answered it.
 
 Use [Where I’m starting Canvas Walkthrough](artifact:cis502-where-im-starting) to record what you tried and whether you'll keep, update or switch the problem. Submit the exported **cis502-s1-where-im-starting.docx** in Canvas and keep a copy.
 

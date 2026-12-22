@@ -163,13 +163,13 @@ What still holds? What changed? Keep any check that still fits. If you switch pr
 
 Your written answers are enough. Images and links are optional.
 
-The pickup examples are fictional. Use your own observations.
+The examples follow Sam, a fictional office worker who processes paperwork for five program sites. Use your own observations.
 
 ## What did the problem cost someone?
 
 Think back to the last time it happened. For each person affected, restate what that instance cost them: time, money, extra work or stress. Include your own cost if you were affected. Use roles, not names, and label anything you paraphrase.
 
-> **Pickup example.** Cost to the customer: time waiting. They had to wait while I reopened a sealed bag to add a missing item. Customer (paraphrased): They were in a hurry and needed to leave. Cost to me: time. Fixing it delayed my next order.
+> **Sam’s answer.** Cost to the site: waiting, and emailing to ask where their form was. Cost to the finance lead: she couldn’t see the form to review and sign it. Cost to me: time, because answering follow-ups put me further behind.
 
 ## What already helps, and where does it fall short?
 
@@ -177,7 +177,7 @@ Look at how people handle the problem now. What does that approach help them do,
 
 Go back to Part 5 (**What fixed would look like**) in Integrated Problem Document Section 1b or the **Problem frame** section of your Restart brief. If your 501 frame has an **It could** line instead, use that. Describe the result you want, not the tool. Is that still the change you want? Say what you’d keep or revise, and why.
 
-> **Pickup example.** The printed order lists the items but doesn’t show what made it into the bag. The shift lead sets staffing, and I don’t know whether anyone can help. I still want complete bags, but now I’d spell out that one person needs to catch missing items before sealing. On this shift, I was packing alone.
+> **Sam’s answer.** The tracker shows the finance lead what needs her signature, but only after I log it. Forms still in my inbox are invisible to her. My supervisor decides whether anyone can help with logging. I still want every form logged the day it arrives. Now I’d add that no form should wait without the finance lead and the site knowing it’s there.
 
 ## What could make you change your mind?
 
@@ -185,19 +185,19 @@ Pick one assumption that would make you switch problems if it turned out to be w
 
 An assumption is something you believe but haven’t checked yet. It’s **confirmed** when something you saw, read or were told by someone involved backs it up. Until then, it’s **inferred**. The same check can give you your starting count.
 
-> **Example.** My assumption: missed items happen often, not just once. If this was a one-time mistake, I’d look at a different problem. On Tuesday, I had to reopen two of five bags. That confirms it happened more than once. I suspect interruptions played a part, but that’s still inferred.
+> **Sam’s answer.** My assumption: I fall behind on normal days too, not just in rare busy weeks. If it only happens in busy weeks, I’d look at a different problem. Tuesday had about the usual number of forms, and some were still in my inbox at closing. One site emailed twice about its travel request. That confirms it happens on a normal day. I suspect month end is worse, but that’s still inferred.
 
 ## Where are you starting?
 
 Record a count with its unit and time period or a dated observation you can repeat. No baseline yet? Say what’s missing, how and when you’ll check it, and ask for help before trying a change.
 
-> **Example.** On Tuesday, before changing anything, I reopened 2 of 5 bags to add a missing item. I counted each order once, even if I reopened it twice.
+> **Sam’s answer.** On Tuesday, before changing anything, 6 of 14 forms were still unlogged at the end of the day. I counted each form once.
 
 ## Decide which problem to work on
 
 Will you keep, revise or switch problems? Name the finding that helped you decide. Is it still the same goal? If your check changed it, say how.
 
-> **Pickup example.** I’ll keep the problem. I reopened two of five bags during one shift, so it wasn’t just one missed item. The goal is still the same: every pickup order is complete when the customer collects it.
+> **Sam’s answer.** I’ll keep the problem. It happened on a normal day, not just in a busy week. The goal is still the same: the finance lead can review every form on time, and sites always know where their form is.
 
 ## List what any solution must do
 
@@ -207,15 +207,15 @@ Took the 502 onramp? Copy your requirements here, then add how you’ll test eac
 
 List two to four requirements, one per row. For each, explain why it matters and how you’d test it. Leave unused rows blank. Instead of naming a fix like “use a checklist,” state what you need the fix to do.
 
-> **Pickup example.** Catch missing items before sealing: a customer had to wait for a correction. I’ll count how many sealed bags I have to reopen.
+> **Sam’s answer.** Log every form the day it arrives: a site had to email twice about its travel request. I’ll count unlogged forms at the end of each day.
 >
-> Work with one packer: I usually work pickup alone. I’ll note each time I need someone else to step in.
+> Work with one processor: I’m the only one who logs forms. I’ll note each time I need someone else to step in.
 
 ## Plan your next check
 
 Start with the conflict in Integrated Problem Document Section 4b or the tradeoff in **Requirements and tradeoff** in your Restart brief. A solution may meet some of your requirements but make others harder to meet. Which two of your requirements might work against each other? Of everything you still don’t know, what’s most important to check before you compare solutions in Sprint 2? Say what you’ll check and when.
 
-> **Pickup example.** Checking every item alone might make customers wait longer. I’ll time the next five pickups to see how much time I have.
+> **Sam’s answer.** Logging every form the same day might leave less time for processing payments. I’ll time how long logging takes over the next five days.
 
 For **Complete**, show the cost, gap, dated check and starting point from the first four steps. Use that evidence to explain your decision and two to four testable requirements. A check that changed your mind counts.
 
