@@ -451,16 +451,16 @@
       "canvas_payload_hash": "02f925144bb47833c0f972f59c499eb8f8142b7a80198591ff66ed5ae4f65a8c",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "46438b987d3718304695436023e487ea5c02ce3f5cc03e429200b48c8f0ebb17",
-      "hosted_hash": "021e9aaca8fef09d6773e3dc32018c2066e14d919b1d68c843d2dd2dc474a9a2",
-      "hosted_last_rendered": "2026-12-22T02:04:17+00:00",
+      "content_hash": "5e95fad2e1670641fe5713468eda564edf48ab760967ed945996bc0b975622c1",
+      "hosted_hash": "9b5bfe5278b1e3b239b1ecb4fd7c654bc2cd0417ce2170b4957c6b6e2283db06",
+      "hosted_last_rendered": "2026-12-22T17:54:32+00:00",
       "hosted_path": "course2/activities/introduction-choose-a-direction.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/introduction-choose-a-direction.html",
-      "last_pushed": "2026-12-22T02:04:17+00:00",
+      "last_pushed": "2026-12-22T17:54:32+00:00",
       "local_path": "course2/sprints/sprint-1/introduction-choose-a-direction.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "c2fd8872c997c97df62715894889599b9aff8640"
+      "source_commit": "06d6d328e5f360bd5ed32dea6d1dc64777c1babd"
     },
     "cis502-options-and-direction": {
       "artifact_id": "cis502-options-and-direction",
@@ -967,5 +967,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-22T02:04:24+00:00"
+  "last_sync": "2026-12-22T17:54:32+00:00"
 }
