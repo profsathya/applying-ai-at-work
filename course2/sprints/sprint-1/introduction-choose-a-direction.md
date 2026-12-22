@@ -38,7 +38,7 @@ The examples throughout follow Sam, a fictional office worker who logs paperwork
 **Week 1**
 
 1. Read the Introduction.
-2. **Check your starting point.** Pick the riskiest part of your problem, test your pick with your Dojo, then check it in real life.
+2. **Check your starting point.** Turn the direction you chose at the end of CIS 501 into a check. If you already checked it, use that check. If not, make one check now.
 3. **Where I’m starting.** Record what you checked, what you found, your starting count, and whether you’ll keep, update or switch your problem. (Required check-in, not graded.)
 
 **Week 2**
