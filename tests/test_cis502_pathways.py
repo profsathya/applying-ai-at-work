@@ -68,7 +68,7 @@ class TestedFramePath(unittest.TestCase):
         config = fm["guided_assignment"]
         self.assertFalse(config.get("feedback_endpoint"))
         self.assertEqual([task["id"] for task in config["tasks"]],
-                         ["cost", "gap", "assumption", "baseline", "requirements", "requirement-table", "next-check"])
+                         ["cost", "gap", "assumption", "baseline", "requirements", "requirement-table", "dojo-test", "next-check"])
         self.assertEqual(config["tasks"][4]["kind"], "response")  # Preserve the existing saved answer key.
         self.assertEqual(config["tasks"][5]["kind"], "table")
         self.assertEqual(len(config["tasks"][5]["rows"]), 4)

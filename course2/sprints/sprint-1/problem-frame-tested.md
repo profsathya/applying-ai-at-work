@@ -132,6 +132,15 @@ guided_assignment:
         response: true
       - text: ''
         response: true
+  - id: dojo-test
+    kind: response
+    prompt: Test your frame with your Dojo
+    instruction_section: Test your frame with your Dojo
+    criteria:
+    - What the Dojo raised, and what you changed or kept, with a reason.
+    feedback_enabled: false
+    feedback_omission_reason: The frame draws on real people and private observations. Review it with the checklist
+      and your instructor, not the AI feedback service.
   - id: next-check
     kind: response
     prompt: Plan your next check
@@ -147,6 +156,7 @@ guided_assignment:
   - I gave a starting count with its unit and time period or a dated observation I can repeat. I flagged any missing evidence.
   - I explained why I’ll keep, revise or switch problems. For each of my two to four requirements, I named the source and how I’ll test it.
   - I noted where requirements might compete and what I’ll check next.
+  - I included my Dojo transcript and said what I changed or kept after my Dojo exchange, and why.
   - I removed identifying details, including my own name.
 ---
 
@@ -211,6 +221,12 @@ List two to four requirements, one per row. For each, explain why it matters and
 >
 > Work with one processor: I’m the only one who logs forms. I’ll note each time I need someone else to step in.
 
+## Test your frame with your Dojo
+
+Give your Dojo your answers to Steps 1 and 6, with no names. Ask, “Who else might this problem cost? Does any requirement name a fix instead of what it must do? Which two might work against each other?” Then decide what to change.
+
+> **Sam’s answer.** My Dojo asked whether staff at the program sites lose time too. I added them in Step 1. It also flagged that one draft requirement, “use a shared inbox,” named a fix, so I kept “Log every form the day it arrives” instead.
+
 ## Plan your next check
 
 Start with the conflict in Integrated Problem Document Section 4b or the tradeoff in **Requirements and tradeoff** in your Restart brief. A solution may meet some of your requirements but make others harder to meet. Which two of your requirements might work against each other? Of everything you still don’t know, what’s most important to check before you compare solutions in Sprint 2? Say what you’ll check and when.
@@ -218,6 +234,8 @@ Start with the conflict in Integrated Problem Document Section 4b or the tradeof
 > **Sam’s answer.** Logging every form the same day might leave less time for processing payments. I’ll time how long logging takes over the next five days.
 
 For **Complete**, show the cost, gap, dated check and starting point from the first four steps. Use that evidence to explain your decision and two to four testable requirements. A check that changed your mind counts.
+
+After you download, paste your full Dojo transcript, covering both Sprint 1 Dojo exchanges, at the end of the Word file before you upload it.
 
 ## After you submit: your week 2 review
 
