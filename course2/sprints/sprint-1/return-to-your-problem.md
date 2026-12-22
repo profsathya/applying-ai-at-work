@@ -28,6 +28,8 @@ At the end of CIS 501, you chose a direction for checking your problem. Took the
 
 Choose a check that tests whether your problem frame still holds. If you can, pick the riskiest part: the one that would change your problem most if it turned out to be wrong. It’s easier to catch that now than after you’ve built a solution.
 
+**Before you check: test your pick with your Dojo (5 minutes).** Write down the assumption you plan to check first. Then give your Dojo an anonymous summary of your problem and ask, “Which of my assumptions, if wrong, would change this problem most? What check could show it?” If it names a riskier one, decide which to check. You’ll paste a line or two from this exchange in Where I’m starting.
+
 Not sure which check fits? Each row shows when a direction fits and what you could do.
 
 | Direction | Choose this if… | What you could do |

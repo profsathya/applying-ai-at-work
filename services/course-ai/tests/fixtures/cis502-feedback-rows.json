@@ -23,6 +23,13 @@
   {
     "activity": "cis502-where-im-starting",
     "checkpoint": "starting-point",
+    "row": "dojo",
+    "request": "Question: What your Dojo raised\nPaste one or two lines from your Dojo exchange. Did it change which assumption you checked? Why or why not?\nYour answer: (not entered)",
+    "withheld": false
+  },
+  {
+    "activity": "cis502-where-im-starting",
+    "checkpoint": "starting-point",
     "row": "finding",
     "request": "Question: What you found or what blocked you\nWhat did you see, hear or read? If you could not check, what did you try and what stopped you?\nYour answer: (not entered)",
     "withheld": true

@@ -80,6 +80,17 @@ guided_assignment:
       guidance:
         example: 'Sam’s answer: Direction: watch and measure. On Tuesday I counted every form that came in and checked how many were still unlogged at the end of the day.'
         avoid: Naming the direction without an action. "Watch and measure" is the plan. Counting the forms left unlogged is what you did.
+    - id: dojo
+      label: What your Dojo raised
+      cells:
+      - text: 'What your Dojo raised
+
+          Paste one or two lines from your Dojo exchange. Did it change which assumption you checked? Why or why not?'
+      - text: ''
+        response: true
+      guidance:
+        example: 'Sam’s answer: My Dojo asked, “What if month end is the real problem and normal days are fine?” I kept my Tuesday check, because it shows whether normal days are a problem too, and made month end my next step.'
+        avoid: Pasting the exchange without a decision. Say what you kept or changed, and why.
     - id: finding
       label: What you found or what blocked you
       reports_on_people: true
@@ -119,10 +130,11 @@ guided_assignment:
         example: 'Sam’s answer: 6 of 14 forms unlogged at the end of the day on Tuesday, before I changed anything. I’ll count each form once. If I hadn’t counted, I’d write, “On Tuesday, a site emailed about a hiring request I hadn’t logged.”'
         avoid: A number with no unit or period. "A lot of forms" can’t be compared later. "6 of 14 forms on Tuesday" can.
     criteria:
-    - Restate your problem and the goal it serves. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
+    - Restate your problem and the goal it serves. Name the direction you chose at the end of CIS 501, what you wanted to explore and why, and what you actually tried. If you hadn’t tried it yet, make the check now. Say what your Dojo raised and what you decided. Keep findings separate from explanations. Say why you’ll keep, update or switch the problem. Give a count with a unit and period, a repeatable observation or a plan to get one.
   final_check:
   - I restated my problem and its goal.
   - I named my direction and dated what I actually tried.
+  - I tested my pick with my Dojo and said what I decided.
   - I said what I found or what blocked me, separate from my explanation.
   - I said whether I will keep, update or switch the problem, and why.
   - I gave a starting count or observation, or said what I’ll check and when.
