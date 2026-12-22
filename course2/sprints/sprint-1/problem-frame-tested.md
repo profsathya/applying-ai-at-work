@@ -6,7 +6,7 @@ artifact_id: cis502-problem-frame-tested
 sprint: 1
 week: 2
 module: Sprint 1 · Choose a direction
-position: 4
+position: 5
 publish: true
 learner_labels: true
 points: 50

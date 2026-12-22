@@ -6,7 +6,7 @@ artifact_id: cis502-return-to-your-problem
 sprint: 1
 week: 1
 module: Sprint 1 · Choose a direction
-position: 2
+position: 3
 publish: true
 submission_type: none
 page_presentation: reading
