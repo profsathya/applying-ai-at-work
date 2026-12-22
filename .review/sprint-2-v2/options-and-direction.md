@@ -143,7 +143,6 @@ guided_assignment:
           who does it, or a place where it already works is a reason.
     - id: requirement
       label: Requirement fit
-        strain?
       cells:
       - text: 'Requirement fit
 
