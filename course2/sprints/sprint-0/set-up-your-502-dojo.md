@@ -53,7 +53,7 @@ When AI shapes a decision, save a short, anonymous excerpt with that entry. Keep
 
 If you want a kickoff, select **Next** in Canvas for **Prepare for your kickoff**. Otherwise, choose your route:
 
-- **Passed CIS 501?** Open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1**.
+- **Passed CIS 501?** Open [Introduction: Choose a direction](artifact:cis502-introduction-choose-a-direction) in **Modules → Sprint 1**.
 - **No CIS 501 Pass?** Open [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem) in **Modules → If you didn’t take 501, start here · Week 1**. Complete both modules and wait for the readiness decision before Sprint 1.
 
 [Continue to Prepare for your kickoff](prepare-for-your-kickoff.html){.back-link}

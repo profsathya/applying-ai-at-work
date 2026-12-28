@@ -56,4 +56,4 @@ Look for a written decision in the **submission comments** on that assignment. *
 
 **No reply?** Ask your instructor in Canvas Inbox to check the assignment or connect you with a backup reviewer. Don’t attach the brief again. Finish Sprint 0, read ahead or improve the brief while you wait.
 
-Once cleared, keep the comment and any next check in your private log. Open [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1 · Choose a direction** and reuse your evidence if it still fits.
+Once cleared, keep the comment and any next check in your private log. Open [Introduction: Choose a direction](artifact:cis502-introduction-choose-a-direction) in **Modules → Sprint 1 · Choose a direction** and reuse your evidence if it still fits.

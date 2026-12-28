@@ -30,4 +30,4 @@ If your Dojo gives you a long list or jumps straight to a fix, show it what woul
 
 Save your updated note for Sprint 1. Paste it into a new Dojo chat when you need it. If the Dojo slips back into giving you long lists, remind it which line to follow. Keep names, employer documents and other people's messages out of your tests.
 
-There’s nothing to turn in. Passed 501? Use [Check your starting point](artifact:cis502-return-to-your-problem) in **Modules → Sprint 1**. Otherwise, start [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem) in **If you didn’t take 501, start here · Week 1**. Wait for your readiness decision before starting Sprint 1.
+There’s nothing to turn in. Passed 501? Use [Introduction: Choose a direction](artifact:cis502-introduction-choose-a-direction) in **Modules → Sprint 1**. Otherwise, start [Find a problem worth solving](artifact:cis502-501-bridge-find-a-problem) in **If you didn’t take 501, start here · Week 1**. Wait for your readiness decision before starting Sprint 1.
