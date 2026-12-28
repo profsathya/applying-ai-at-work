@@ -884,16 +884,16 @@
       "canvas_payload_hash": "578a45e03796e23661984cbb61381e9bb6ac28337d78b9b3607cbf81e057080a",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "301001ac6aca3b8c390fd573872ee97cb49c9a9bac974c9d9231440787c4d416",
-      "hosted_hash": "89519e0fada3168b9f05ba6a4bfbd0a3e7fed8c320f7b27b18101b399580c1a5",
-      "hosted_last_rendered": "2026-12-18T22:04:08+00:00",
+      "content_hash": "7e0f6eca79ca4134b7daf8b69baf91c555d85cf35df93044d4600942794e7be4",
+      "hosted_hash": "5269043e237870f4ec93ad6a0f6aeed565b981ba6e63b838ace99b412207d869",
+      "hosted_last_rendered": "2026-12-28T23:24:53+00:00",
       "hosted_path": "course2/activities/welcome-to-cis-502.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/welcome-to-cis-502.html",
-      "last_pushed": "2026-12-18T22:04:08+00:00",
+      "last_pushed": "2026-12-28T23:24:53+00:00",
       "local_path": "course2/sprints/sprint-0/welcome-to-cis-502.md",
       "position": 2,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "7d765bfdd26f15e9b56ff2955951649ecf4dfbb3"
+      "source_commit": "3ef4999dd061b98d6be099ba403c768226592b20"
     },
     "cis502-what-i-changed-and-why": {
       "artifact_id": "cis502-what-i-changed-and-why",
@@ -967,5 +967,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-28T22:53:49+00:00"
+  "last_sync": "2026-12-28T23:24:53+00:00"
 }
