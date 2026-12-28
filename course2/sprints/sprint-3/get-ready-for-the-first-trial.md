@@ -6,7 +6,7 @@ artifact_id: cis502-get-ready-for-the-first-trial
 sprint: 3
 week: 5
 module: Sprint 3 · Try the first version
-position: 3
+position: 2
 publish: true
 learner_labels: true
 submission_type: none

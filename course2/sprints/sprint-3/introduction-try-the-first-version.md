@@ -6,7 +6,7 @@ artifact_id: cis502-introduction-try-the-first-version
 sprint: 3
 week: 5
 module: Sprint 3 · Try the first version
-position: 2
+position: 1
 publish: true
 submission_type: none
 page_presentation: reading

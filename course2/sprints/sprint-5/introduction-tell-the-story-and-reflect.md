@@ -6,7 +6,7 @@ artifact_id: cis502-introduction-tell-the-story-and-reflect
 sprint: 5
 week: 9
 module: Sprint 5 · Tell the story and reflect
-position: 2
+position: 1
 publish: true
 submission_type: none
 page_presentation: reading

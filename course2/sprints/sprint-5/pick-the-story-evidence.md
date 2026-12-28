@@ -6,7 +6,7 @@ artifact_id: cis502-pick-the-story-evidence
 sprint: 5
 week: 9
 module: Sprint 5 · Tell the story and reflect
-position: 3
+position: 2
 publish: true
 learner_labels: true
 page_presentation: reading

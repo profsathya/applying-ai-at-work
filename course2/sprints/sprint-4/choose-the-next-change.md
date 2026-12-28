@@ -6,7 +6,7 @@ artifact_id: cis502-choose-the-next-change
 sprint: 4
 week: 8
 module: Sprint 4 · Change the solution using evidence
-position: 5
+position: 4
 publish: true
 submission_type: none
 page_presentation: reading
