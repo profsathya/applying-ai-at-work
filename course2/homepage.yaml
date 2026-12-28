@@ -118,6 +118,8 @@ modules:
   groups:
   - label: Work through these in order
     items:
+    - slug: introduction-try-the-first-version
+      meta: Weeks 5–6 · Start here
     - slug: get-ready-for-the-first-trial
       meta: Week 5 · Prepare for real use and flag obstacles
     - slug: own-your-progress-first-trial-update
@@ -139,6 +141,8 @@ modules:
   groups:
   - label: Work through these in order
     items:
+    - slug: introduction-change-the-solution-using-evidence
+      meta: Weeks 7–8 · Start here
     - slug: compare-the-trial-with-your-plan
       meta: Week 7 · Review the evidence for your update
     - slug: revision-update
@@ -160,6 +164,8 @@ modules:
   groups:
   - label: Work through these in order
     items:
+    - slug: introduction-tell-the-story-and-reflect
+      meta: Weeks 9–10 · Start here
     - slug: pick-the-story-evidence
       meta: Week 9 · Optional story review, live or in writing
     - slug: share-your-story
