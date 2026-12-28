@@ -6,7 +6,7 @@ artifact_id: cis502-follow-the-first-real-use
 sprint: 3
 week: 5
 module: Sprint 3 · Try the first version
-position: 4
+position: 5
 publish: true
 learner_labels: true
 submission_type: none

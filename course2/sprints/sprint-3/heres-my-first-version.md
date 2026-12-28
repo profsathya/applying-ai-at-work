@@ -6,7 +6,7 @@ artifact_id: cis502-heres-my-first-version
 sprint: 3
 week: 6
 module: Sprint 3 · Try the first version
-position: 5
+position: 6
 publish: true
 learner_labels: true
 points: 50

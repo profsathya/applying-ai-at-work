@@ -6,7 +6,7 @@ artifact_id: cis502-compare-the-trial-with-your-plan
 sprint: 4
 week: 7
 module: Sprint 4 · Change the solution using evidence
-position: 2
+position: 3
 publish: true
 submission_type: none
 page_presentation: reading

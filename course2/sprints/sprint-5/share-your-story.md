@@ -6,7 +6,7 @@ artifact_id: cis502-share-your-story
 sprint: 5
 week: 9
 module: Sprint 5 · Tell the story and reflect
-position: 3
+position: 4
 publish: true
 learner_labels: true
 page_presentation: reading

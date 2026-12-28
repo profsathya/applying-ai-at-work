@@ -6,7 +6,7 @@ artifact_id: cis502-revision-update
 sprint: 4
 week: 7
 module: Sprint 4 · Change the solution using evidence
-position: 3
+position: 4
 publish: true
 delivery_mode: guided_assignment
 submission_type: file_upload
