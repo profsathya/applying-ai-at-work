@@ -42,7 +42,9 @@ Keep the change small enough to try on a normal day. A checklist, a message temp
 
 [Arrange the two shared reviews](artifact:cis502-schedule-a-15-minute-check-in) for weeks 2 and 4. Meet for 15 minutes or ask for written feedback. These are separate from the newcomer readiness review. A kickoff, extra help during the trial and a week 9 story review are optional.
 
-To pass CIS 502, earn **Complete** on all five graded files (weeks **2, 3, 6, 8 and 10**). Canvas shows **Incomplete** if you need to revise one. You’ll also turn in progress updates in weeks 1, 4, 5 and 7 and a reflection at the end of each of the first four sprints. These are required but don’t count toward your grade.
+To pass CIS 502, earn a **Pass** on all five graded files (weeks **2, 3, 6, 8 and 10**). For **Needs resubmission**, use your instructor’s feedback in **Submission Details** to revise the file and submit it again.
+
+You’ll also turn in progress updates in weeks 1, 4, 5 and 7 and a reflection at the end of each of the first four sprints. These are required but don’t count toward your grade.
 
 ## How to turn in a Canvas Walkthrough
 

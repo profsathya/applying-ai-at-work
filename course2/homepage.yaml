@@ -74,6 +74,8 @@ modules:
   groups:
   - label: Work through these in order
     items:
+    - slug: introduction-choose-a-direction
+      meta: Week 1 · What to bring and what you’ll do in Sprint 1
     - slug: return-to-your-problem
       meta: Week 1 · Reuse a dated check that still fits, or make a new one
     - slug: where-im-starting

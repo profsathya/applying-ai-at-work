@@ -156,6 +156,30 @@ class TestedFramePath(unittest.TestCase):
         self.assertIn("submit-a-canvas-walkthrough.mp4", welcome)
         self.assertIn("Leave your name out", welcome)
 
+    def test_welcome_explains_the_five_graded_files_without_point_values(self):
+        welcome = self.items["welcome-to-cis-502"][2]
+        self.assertIn("**Pass**", welcome)
+        self.assertIn("**Needs resubmission**", welcome)
+        self.assertIn("2, 3, 6, 8 and 10", welcome)
+        self.assertNotRegex(welcome, r"\*\*(?:Complete|Incomplete)\*\*|\b\d+ points?\b")
+
+    def test_sprint_one_card_follows_the_published_module_order(self):
+        ordered = sorted((fm["position"], slug) for slug, (_, fm, _) in self.items.items()
+                         if fm["sprint"] == 1 and fm["publish"])
+        slugs = [slug for _, slug in ordered]
+        self.assertEqual(slugs[:2], ["introduction-choose-a-direction", "return-to-your-problem"])
+        with tempfile.TemporaryDirectory() as tmp:
+            render_hosted_files(MANIFEST, Path(tmp), [])
+            root = Path(tmp) / "deanza/course2"
+            for name in ("home.html", "index.html", "sprint-1.html"):
+                with self.subTest(page=name):
+                    page = (root / name).read_text()
+                    links = [f'/{slug}.html?context=web"' for slug in slugs]
+                    for link in links:
+                        self.assertEqual(page.count(link), 1, link)
+                    self.assertEqual(sorted(links, key=page.index), links)
+            self.assertNotIn("Additional items", (root / "sprint-1.html").read_text())
+
     def test_active_maps_skip_the_archived_upload_even_on_partial_render(self):
         slug = "first-draft-of-the-plan"
         path, archived, _ = self.items[slug]
