@@ -95,16 +95,16 @@
       "canvas_payload_hash": "bef6a8820c805a3dd781f088fd25a3c16c7490f7e6d64ca2bb80aecbf90dd856",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "05c7562551ac2b3850aae0253a46e3f59361d26db7da53ca0054905ede57500b",
-      "hosted_hash": "26d4332f61d287387bd1eb9dfff42de6fd2d9076d7bb12c640dc15c6342d0c97",
-      "hosted_last_rendered": "2026-12-18T16:46:55+00:00",
+      "content_hash": "ec1b910c484a47f2f734f0847324018725e19880d7945591a65b522df7bfcdde",
+      "hosted_hash": "12915240480479e4449ae32aeb0234d8f30fea0eecf70be2e556e51b3b3f9b55",
+      "hosted_last_rendered": "2026-12-28T22:53:49+00:00",
       "hosted_path": "course2/activities/501-bridge-readiness-review.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/501-bridge-readiness-review.html",
-      "last_pushed": "2026-12-18T16:46:55+00:00",
+      "last_pushed": "2026-12-28T22:53:49+00:00",
       "local_path": "course2/sprints/sprint-7/501-bridge-readiness-review.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "9cdbbea574fdb85edcbee91b36dad4f2ddb65154"
+      "source_commit": "9f289cb08d171ad0f73ef99a4ca73ee535d1fd24"
     },
     "cis502-501-bridge-revise-your-frame": {
       "artifact_id": "cis502-501-bridge-revise-your-frame",
@@ -515,16 +515,16 @@
       "canvas_page_url": "personalize-your-ai-coach",
       "canvas_payload_hash": "ae0873917c435ca6b2d80f2496d55b3b4a8879cf76174abaa17b0925ff18adfb",
       "canvas_type": "page",
-      "content_hash": "498aa523bb1ce079a52c2406a4e2db85622adfebed10252fb7f3967a1151b019",
-      "hosted_hash": "1e91c07ef33d7dc3846ceac918fbc6cef470db918b9bb368a28a7f1f1af253f2",
-      "hosted_last_rendered": "2026-12-15T23:35:18+00:00",
+      "content_hash": "2af11c0cef58ce8de5d2e5a8a07fedb116137b27aa6ee386689ddd406ccdf017",
+      "hosted_hash": "dba9f69ca47810e52edba1b9d15771041f00bf0b4abd0d34536038960c772847",
+      "hosted_last_rendered": "2026-12-28T22:53:46+00:00",
       "hosted_path": "course2/activities/personalize-your-ai-coach.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/personalize-your-ai-coach.html",
-      "last_pushed": "2026-12-15T23:35:18+00:00",
+      "last_pushed": "2026-12-28T22:53:46+00:00",
       "local_path": "course2/sprints/sprint-0/personalize-your-ai-coach.md",
       "position": 7,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "9f289cb08d171ad0f73ef99a4ca73ee535d1fd24"
     },
     "cis502-pick-the-story-evidence": {
       "artifact_id": "cis502-pick-the-story-evidence",
@@ -594,16 +594,16 @@
       "canvas_payload_hash": "91404f51999eb167302fbedb77f54ef12a4b23279be145c703b7fffc3e3df9c3",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "a9b2ebf74fffaaa269e87cdd65d848050bb7480a359206e542877c4e27a1bd9a",
-      "hosted_hash": "cef322d37bc6875779bc7f8223006f1031904069995585090c197c5cfc6ef083",
-      "hosted_last_rendered": "2026-12-15T23:35:18+00:00",
+      "content_hash": "95c8dca9d3e08de6691362433be3298525a77ba8132b9328273e3046d2363645",
+      "hosted_hash": "c0c564d695c197e62e0f52adcb9bdb8d36907ebec8c971d3119798bc2d0c37de",
+      "hosted_last_rendered": "2026-12-28T22:53:47+00:00",
       "hosted_path": "course2/activities/prepare-for-your-kickoff.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/prepare-for-your-kickoff.html",
-      "last_pushed": "2026-12-15T23:35:18+00:00",
+      "last_pushed": "2026-12-28T22:53:47+00:00",
       "local_path": "course2/sprints/sprint-0/prepare-for-your-kickoff.md",
       "position": 5,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "9f289cb08d171ad0f73ef99a4ca73ee535d1fd24"
     },
     "cis502-problem-frame-tested": {
       "artifact_id": "cis502-problem-frame-tested",
@@ -700,16 +700,16 @@
       "canvas_payload_hash": "b81bd96386753adb498778a360a6b5ddb43056b41ee0d0cf67e7b576a6dc62d3",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "334e2371c3e064bcc1fc6c92790532414ea32bd5a0a4d6aa176c055d8d08019a",
-      "hosted_hash": "c670868bdea79fd4824cb073c6740ba0f9498815ae7a7cd57cd9932fa0f4d6ee",
-      "hosted_last_rendered": "2026-12-15T23:35:20+00:00",
+      "content_hash": "3ce70d87189ca055e846f6c3772311ae8ce93144234f483db07bec27488033f6",
+      "hosted_hash": "70867a3cbecef004a3c780dee3466f1c0a65cf76f203e27627fc79a2f5fea07e",
+      "hosted_last_rendered": "2026-12-28T22:53:48+00:00",
       "hosted_path": "course2/activities/set-up-your-502-dojo.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/set-up-your-502-dojo.html",
-      "last_pushed": "2026-12-15T23:35:20+00:00",
+      "last_pushed": "2026-12-28T22:53:48+00:00",
       "local_path": "course2/sprints/sprint-0/set-up-your-502-dojo.md",
       "position": 4,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "35da3167df5540a3379b6b2c3dbf4928881b9ab4"
+      "source_commit": "9f289cb08d171ad0f73ef99a4ca73ee535d1fd24"
     },
     "cis502-share-your-story": {
       "artifact_id": "cis502-share-your-story",
@@ -949,16 +949,16 @@
       "canvas_payload_hash": "fc3c7cba2f6028e68372dfc8ca8e36871db69d58ea1472139cc54375c4b57188",
       "canvas_type": "page",
       "completion_requirement": "must_view",
-      "content_hash": "9960f22aebc6d3b8ba2a8ec29975569f53b85a133dbb2a65b9268f646495e92f",
-      "hosted_hash": "7b6a00aa48b741b050588d1b821a765e3e08d1b575f0102f6e915cbd822e8962",
-      "hosted_last_rendered": "2026-12-16T17:12:25+00:00",
+      "content_hash": "5ff973ec57b07d36750a8277eb3bd47c5399f1b4e9fb7e39605d7c6353647b8d",
+      "hosted_hash": "c085750542f26357c76a17e319c01247e32183e728d05682c19f2441e89fbe05",
+      "hosted_last_rendered": "2026-12-28T22:53:48+00:00",
       "hosted_path": "course2/activities/your-path-through-cis-502.html",
       "hosted_url": "https://profsathya.github.io/Common-Curriculum/deanza/course2/activities/your-path-through-cis-502.html",
-      "last_pushed": "2026-12-16T17:12:25+00:00",
+      "last_pushed": "2026-12-28T22:53:48+00:00",
       "local_path": "course2/sprints/sprint-0/your-path-through-cis-502.md",
       "position": 3,
       "rubric_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-      "source_commit": "1fbcf2a61ecf97e508929bb4ab266a5b5227d6c1"
+      "source_commit": "9f289cb08d171ad0f73ef99a4ca73ee535d1fd24"
     }
   },
   "instance": {
@@ -967,5 +967,5 @@
     "name": "production",
     "term": "Winter 2027"
   },
-  "last_sync": "2026-12-22T17:54:32+00:00"
+  "last_sync": "2026-12-28T22:53:49+00:00"
 }
